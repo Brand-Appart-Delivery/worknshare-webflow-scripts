@@ -26,11 +26,6 @@ $vert-100: var(--_work-n-share---color--vert--100, #eefc96);
     border-color: $vert-700;
     color: $vert-100;
   }
-
-  &:has(input:focus-visible) {
-    outline: 2px solid $vert-700;
-    outline-offset: 2px;
-  }
 }
 
 .visit-block_select {

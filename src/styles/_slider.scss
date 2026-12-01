@@ -143,13 +143,6 @@ $arrow-marine: ".slider_arrow.w-variant-886e7ed1-74bf-8965-57da-2d3ff684bc74";
   }
 }
 
-[data-slider-prev]:focus-visible,
-[data-slider-next]:focus-visible,
-.slider_dot:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .slider_dot {
     transition: none;

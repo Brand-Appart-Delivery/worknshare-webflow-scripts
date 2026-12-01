@@ -509,18 +509,7 @@ html body #tarteaucitronRoot {
     margin: 0 !important;
   }
 
-  // Focus clavier dans la partie blanche
-  .tarteaucitronBorder button:focus-visible,
-  #tarteaucitronSave button:focus-visible {
-    outline-color: $vert !important;
-  }
-
-  // Focus clavier bien visible
-  button:focus-visible,
-  a:focus-visible {
-    outline: 2px solid $citron !important;
-    outline-offset: 3px !important;
-  }
+  // Focus clavier : fond teinté commun à tout le site (_focus.scss)
 
   @media screen and (max-width: 767px) {
     #tarteaucitronAlertBig {

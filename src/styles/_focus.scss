@@ -1,0 +1,56 @@
+// Focus clavier, pour tout le site : jamais de contour (outline), l'élément
+// atteint au clavier prend un fond légèrement teinté de la couleur de son
+// texte. Fonctionne sur fond clair comme sur fond foncé, et suit les coins
+// arrondis de l'élément. Importé en dernier dans main.scss.
+//
+// - Boutons (.button, .w-button) : teinte à l'intérieur seulement (pas de
+//   double bordure avec le contour du bouton).
+// - Liens, onglets, flèches… : teinte à l'intérieur + 4 px autour, pour que le
+//   texte ne touche pas le bord de la teinte.
+// - Cartes, FAQ, pastilles : voir plus bas (le focus est sur un élément caché
+//   ou sur un champ, c'est le bloc parent qui se teinte).
+
+:root {
+  // Teinte calculée sur l'élément qui l'utilise (currentColor = sa couleur de texte)
+  --focus-tint: color-mix(in srgb, currentColor 14%, transparent);
+}
+
+// Aucun contour, nulle part (Webflow, navigateur, bandeau cookies)
+:focus-visible {
+  outline: none !important;
+}
+
+// :where = priorité nulle : les règles plus précises ci-dessous (et celles des
+// composants) l'emportent toujours
+:where(a, button, summary, [role="button"], [role="tab"], [tabindex]:not([tabindex="-1"])):focus-visible {
+  box-shadow:
+    inset 0 0 0 100vmax var(--focus-tint),
+    0 0 0 4px var(--focus-tint);
+}
+
+// Coins arrondis par défaut pour les liens texte (les classes qui fixent déjà
+// un arrondi, comme les boutons pilule, gardent le leur : :where = priorité nulle)
+:where(a:focus-visible, button:focus-visible, [role="button"]:focus-visible, [role="tab"]:focus-visible, [tabindex]:focus-visible) {
+  border-radius: 4px;
+}
+
+// Boutons : teinte à l'intérieur seulement
+:is(.button, .w-button):focus-visible {
+  box-shadow: inset 0 0 0 100vmax var(--focus-tint);
+}
+
+// Liens qui couvrent une carte entière, et question de FAQ : c'est la carte
+// qui montre le focus (_card-link.scss, _card-zoom.scss, _faq.scss)
+:is(.space-card_link, .card-link_anchor, .faq_question):focus-visible {
+  box-shadow: none;
+}
+
+// ---------- Blocs dont un élément intérieur a le focus ----------
+
+// Pastilles de choix (bouton radio invisible) : formulaire de contact, visite
+.contact-motif_option:has(.contact-motif_input:focus-visible),
+.visit-block_chip:has(input:focus-visible),
+// Champ du comparateur (pastille entière)
+.offices-calc_input.has-input:focus-within {
+  box-shadow: inset 0 0 0 100vmax var(--focus-tint);
+}

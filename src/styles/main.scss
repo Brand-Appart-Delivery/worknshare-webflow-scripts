@@ -44,6 +44,7 @@
 @use "legal";
 @use "not-found";
 @use "button-arrow";
+@use "button-label";
 @use "lightbox";
 @use "visit-form";
 @use "comparateur";
@@ -64,3 +65,4 @@
 @use "press";
 @use "bento-cms";
 @use "logo-strip";
+@use "focus"; // en dernier : focus clavier de tout le site

@@ -284,6 +284,16 @@ function initSearch(block) {
     true,
   );
 
+  // Focus clavier qui sort de la recherche (Tab, Maj + Tab) : on ferme. Sans
+  // élément de destination (clic dans le vide, autre fenêtre), le clic en
+  // dehors ci-dessus décide : un clic sur la barre de défilement de la liste
+  // ne doit pas la fermer.
+  block.addEventListener("focusout", (e) => {
+    const next = e.relatedTarget;
+    if (!next || block.contains(next) || panel.contains(next)) return;
+    close();
+  });
+
   // ---------- Calcul des suggestions ----------
   async function update() {
     const query = input.value.trim();

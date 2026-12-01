@@ -39,11 +39,7 @@
   }
 }
 
-// Focus clavier visible sur la pastille entière
-.offices-calc_input.has-input:focus-within {
-  outline: 2px solid var(--_work-n-share---color--bleu--300, #a3c4ff);
-  outline-offset: 2px;
-}
+// Focus clavier sur la pastille entière : _focus.scss
 
 .offices-calc_input.has-input:has([aria-invalid="true"]) {
   border-color: var(--_work-n-share---color--rose--300, #ffa7e0);

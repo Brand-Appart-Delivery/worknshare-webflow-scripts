@@ -168,11 +168,6 @@ $beige-50: var(--_work-n-share---color--beige--50, #fffbe7);
   line-height: 1.2;
   white-space: nowrap;
   cursor: pointer;
-
-  &:focus-visible {
-    outline: 2px solid $bordeaux-900;
-    outline-offset: 2px;
-  }
 }
 
 .room-plan-switch .segmented-indicator {

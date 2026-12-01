@@ -1,0 +1,7 @@
+// Bouton à deux libellés qui se suivent (ex. « Voir les salles de » + nom du
+// lieu relié au CMS, template Espaces) : le .button de Webflow espace ses
+// enfants de 8 px (gap) ; entre deux libellés, on revient à une espace de mot.
+
+.button_label + .button_label {
+  margin-left: calc(0.25em - var(--_work-n-share---space--8, 8px));
+}

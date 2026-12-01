@@ -97,10 +97,6 @@
   font: inherit;
   appearance: none;
 
-  &:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-  }
 
   // Point actif : fond translucide, rempli en rose au fil du temps passé sur
   // la photo (.place-carousel_progress, styles dans _spaces-map.scss)

@@ -481,16 +481,7 @@ $burger-turn: 0.35s;
   transform: rotate(180deg);
 }
 
-// Focus clavier visible
-[data-mega-trigger]:focus-visible,
-[data-nav-toggle]:focus-visible,
-.mega-menu_link:focus-visible,
-.mega-menu_city:focus-visible,
-.mega-menu_entry:focus-visible,
-.mega-menu_banner:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-}
+// Focus clavier : fond teinté commun à tout le site (_focus.scss)
 
 // Mouvement réduit : pas d'animation
 @media (prefers-reduced-motion: reduce) {
@@ -645,8 +636,6 @@ $nav-themes: (
 
   &:focus-visible {
     transform: none;
-    outline: 2px solid var(--_work-n-share---color--vert--700, #3b400f);
-    outline-offset: 3px;
   }
 }
 

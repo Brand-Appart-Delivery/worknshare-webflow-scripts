@@ -1,7 +1,7 @@
 // Cartes entières cliquables (components/card-link.js).
 // Le lien ajouté dans la carte est caché à l'écran (lu par les lecteurs
-// d'écran, atteint au clavier) ; quand il a le focus, c'est la carte entière
-// qui s'entoure.
+// d'écran, atteint au clavier) ; quand il a le focus, c'est la carte qui le
+// montre (photo assombrie et zoomée, _card-zoom.scss ; focus : _focus.scss).
 
 .is-card-link {
   cursor: pointer;
@@ -16,19 +16,33 @@
   white-space: nowrap;
 }
 
-.is-card-link:has(.card-link_anchor:focus-visible) {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
-}
-
 // Carte espace (composant « Carte espace ») : la carte est un div, un lien vide
 // (.space-card_link, posé dans Webflow en absolute sur toute la carte) passe
-// devant le contenu. Au focus clavier, c'est la carte entière qui s'entoure.
-.space-card_link:focus-visible {
-  outline: none;
+// devant le contenu. Au focus clavier : pas de contour, un fond teinté arrondi
+// qui déborde un peu de la carte (pseudo-élément : la mise en page ne bouge
+// pas), en plus du zoom de la photo (_card-zoom.scss).
+.space-card {
+  isolation: isolate; // le fond (z-index -1) reste derrière le contenu de la carte
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
+    z-index: -1;
+    border-radius: var(--_work-n-share---radius--m, 16px);
+    background-color: color-mix(in srgb, currentColor 8%, transparent);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+  }
+
+  &:has(> .space-card_link:focus-visible)::before {
+    opacity: 1;
+  }
 }
 
-.space-card:has(> .space-card_link:focus-visible) {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
+@media (prefers-reduced-motion: reduce) {
+  .space-card::before {
+    transition: none;
+  }
 }

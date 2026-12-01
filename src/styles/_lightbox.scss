@@ -85,10 +85,6 @@ html.is-lightbox-open body {
     color: $lb-bg;
   }
 
-  &:focus-visible {
-    outline: 2px solid $lb-accent;
-    outline-offset: 3px;
-  }
 
   &[hidden] {
     display: none;
@@ -198,11 +194,6 @@ html.is-lightbox-open body {
 
   &.is-active {
     border-color: $lb-accent;
-  }
-
-  &:focus-visible {
-    outline: 2px solid $lb-accent;
-    outline-offset: 2px;
   }
 }
 

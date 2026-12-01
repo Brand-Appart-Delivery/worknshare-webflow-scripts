@@ -179,10 +179,6 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     background-color: $beige-50;
   }
 
-  &:focus-visible {
-    outline: 2px solid $vert-900;
-    outline-offset: 1px;
-  }
 
   // Jours du mois précédent / suivant
   &.is-outside {
@@ -255,10 +251,6 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     background-color: $beige-50;
   }
 
-  &:focus-visible {
-    outline: 2px solid $vert-900;
-    outline-offset: -2px;
-  }
 
   &.is-selected {
     font-weight: 500;

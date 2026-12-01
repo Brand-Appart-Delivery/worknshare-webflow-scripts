@@ -90,10 +90,6 @@ $rose-300: var(--_work-n-share---color--rose--300, #ffa7e0);
     color: $bordeaux-900;
   }
 
-  .map-pin:focus-visible {
-    outline-color: $bordeaux-900;
-  }
-
   // Pin actif : maison rose cerclée bordeaux, nom en pastille bordeaux
   .map-pin.is-active {
     .map-pin_house {

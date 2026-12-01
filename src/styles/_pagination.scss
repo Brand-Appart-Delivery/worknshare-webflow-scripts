@@ -52,11 +52,6 @@ $size: 56px;
     background-color 0.25s m.$ease-out,
     border-color 0.25s m.$ease-out,
     color 0.25s m.$ease-out;
-
-  &:focus-visible {
-    outline: 2px solid $vert-700;
-    outline-offset: 2px;
-  }
 }
 
 a.pagination_item:not(.is-current, .is-arrow):hover {

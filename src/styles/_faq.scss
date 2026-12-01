@@ -9,6 +9,16 @@
   color: inherit;
 }
 
+// Focus clavier : pas de rectangle autour de la question, le fond de la carte
+// se teinte légèrement (couleur du texte mêlée au fond de carte)
+.faq_item {
+  transition: background-color 0.2s ease;
+}
+
+.faq_item:has(.faq_question:focus-visible) {
+  background-color: color-mix(in srgb, currentColor 7%, var(--_work-n-share---surface--carte, #fff));
+}
+
 .faq_item.is-open .faq_toggle {
   background-color: var(--_work-n-share---color--vert--700, #3b400f);
   color: var(--_work-n-share---color--vert--100, #eefc96);
@@ -26,6 +36,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .faq_item,
   .faq_toggle,
   .faq_toggle-icon {
     transition: none;

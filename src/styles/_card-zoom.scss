@@ -30,7 +30,9 @@ $radius: var(--_work-n-share---radius--m, 16px);
 .space-gallery_more > *,
 .bento-card.is-card-link .bento-card_image,
 .events-mosaic_item .bento-card_image {
-  transition: transform $duration $ease;
+  transition:
+    transform $duration $ease,
+    filter $duration $ease;
 }
 
 // Carte bento : chiffre CMS vide (ex. nombre de salles non renseigné) masqué,
@@ -44,10 +46,10 @@ $radius: var(--_work-n-share---radius--m, 16px);
   overflow: hidden;
   cursor: pointer;
 
-  // Focus clavier sur le lien caché de la carte (card-link.js)
-  &:has(.card-link_anchor:focus-visible) {
-    outline: 2px solid var(--_work-n-share---color--rose--300, #ffa7e0);
-    outline-offset: 3px;
+  // Focus clavier sur le lien caché de la carte (card-link.js) : photo
+  // légèrement assombrie (en plus du zoom), pas de contour (_focus.scss)
+  &:has(.card-link_anchor:focus-visible) .bento-card_image {
+    filter: brightness(0.7);
   }
 }
 
@@ -153,9 +155,12 @@ $radius: var(--_work-n-share---radius--m, 16px);
   }
 }
 
-// Carte de la mosaïque Événementiel : contour au focus clavier
+// Carte de la mosaïque Événementiel (la carte est le lien) : au focus clavier,
+// photo légèrement assombrie comme les bentos, pas de fond teinté (_focus.scss)
 .events-mosaic_item:focus-visible {
-  outline: 2px solid var(--_work-n-share---color--rose--300, #ffa7e0);
-  outline-offset: 3px;
-  border-radius: var(--_work-n-share---radius--l, 24px);
+  box-shadow: none;
+
+  .bento-card_image {
+    filter: brightness(0.7);
+  }
 }

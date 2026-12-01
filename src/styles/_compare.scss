@@ -87,8 +87,3 @@
   }
 }
 
-// Focus clavier sur la zone qui défile
-.compare_scroller:focus-visible {
-  outline: 2px solid var(--_work-n-share---color--vert--700, #3b400f);
-  outline-offset: 4px;
-}

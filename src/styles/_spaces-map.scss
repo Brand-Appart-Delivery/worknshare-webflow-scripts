@@ -175,9 +175,8 @@ $blanc: var(--_work-n-share---color--blanc, #ffffff);
   }
 }
 
+// Focus clavier : fond teinté (_focus.scss), arrondi autour du pin
 .map-pin:focus-visible {
-  outline: 2px solid $vert-700;
-  outline-offset: 4px;
   border-radius: 8px;
 }
 
@@ -244,11 +243,6 @@ $blanc: var(--_work-n-share---color--blanc, #ffffff);
 
   &:hover {
     background-color: var(--_work-n-share---color--beige--50, #fffbe7);
-  }
-
-  &:focus-visible {
-    outline: 2px solid $vert-700;
-    outline-offset: 2px;
   }
 }
 
@@ -380,10 +374,6 @@ $blanc: var(--_work-n-share---color--blanc, #ffffff);
   font: inherit;
   appearance: none;
 
-  &:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-  }
 
   // Point actif : même fond translucide que les autres, rempli en rose au fil
   // du temps passé sur la photo (scaleX animé par place-carousel.js)

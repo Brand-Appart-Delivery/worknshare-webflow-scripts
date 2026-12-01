@@ -1,0 +1,202 @@
+{
+ "collection": "Espaces 6ae9133a82664ff73e573da9",
+ "champ": "ordre (39cbdfcbd133b88436906fde9a604776)",
+ "items": [
+  {
+   "id": "6ae927aab71194d345adc441",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "nanterre",
+   "name": "Nanterre",
+   "ordre": 6
+  },
+  {
+   "id": "6ae9274c2d2afb91f79ab483",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "colombes",
+   "name": "Colombes",
+   "ordre": 2
+  },
+  {
+   "id": "6ae9286d82229bf3ee7b5810",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "villejuif",
+   "name": "Villejuif",
+   "ordre": 14
+  },
+  {
+   "id": "6ae9286d82229bf3ee7b580a",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "saint-ouen",
+   "name": "Saint-Ouen",
+   "ordre": 11
+  },
+  {
+   "id": "6ae9280a7a97882afbb974d1",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "suresnes",
+   "name": "Suresnes",
+   "ordre": 9
+  },
+  {
+   "id": "6ae9280a7a97882afbb974cf",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "saint-cloud",
+   "name": "Saint-Cloud",
+   "ordre": 8
+  },
+  {
+   "id": "6ae9286d82229bf3ee7b580e",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "val-de-fontenay",
+   "name": "Val de Fontenay",
+   "ordre": 13
+  },
+  {
+   "id": "6ae9286d82229bf3ee7b580c",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "cachan",
+   "name": "Cachan",
+   "ordre": 12
+  },
+  {
+   "id": "6ae927aab71194d345adc43f",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "levallois-perret",
+   "name": "Levallois-Perret",
+   "ordre": 5
+  },
+  {
+   "id": "6ae927aab71194d345adc43d",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "la-defense",
+   "name": "La Défense",
+   "ordre": 4
+  },
+  {
+   "id": "6ae9280a7a97882afbb974d3",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "saint-denis",
+   "name": "Saint-Denis",
+   "ordre": 10
+  },
+  {
+   "id": "6ae9280a7a97882afbb974cd",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "rueil-malmaison",
+   "name": "Rueil-Malmaison",
+   "ordre": 7
+  },
+  {
+   "id": "6ae927aab71194d345adc43b",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "issy-les-moulineaux",
+   "name": "Issy-les-Moulineaux",
+   "ordre": 3
+  },
+  {
+   "id": "6ae91849a1be7ba7205931b5",
+   "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+   "slug": "clichy",
+   "name": "Clichy",
+   "ordre": 1
+  },
+  {
+   "id": "6ae9286d82229bf3ee7b5810",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "villejuif",
+   "name": "Villejuif",
+   "ordre": 14
+  },
+  {
+   "id": "6ae9286d82229bf3ee7b580e",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "val-de-fontenay",
+   "name": "Val de Fontenay",
+   "ordre": 13
+  },
+  {
+   "id": "6ae9286d82229bf3ee7b580c",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "cachan",
+   "name": "Cachan",
+   "ordre": 12
+  },
+  {
+   "id": "6ae9286d82229bf3ee7b580a",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "saint-ouen",
+   "name": "Saint-Ouen",
+   "ordre": 11
+  },
+  {
+   "id": "6ae9280a7a97882afbb974d3",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "saint-denis",
+   "name": "Saint-Denis",
+   "ordre": 10
+  },
+  {
+   "id": "6ae9280a7a97882afbb974d1",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "suresnes",
+   "name": "Suresnes",
+   "ordre": 9
+  },
+  {
+   "id": "6ae9280a7a97882afbb974cf",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "saint-cloud",
+   "name": "Saint-Cloud",
+   "ordre": 8
+  },
+  {
+   "id": "6ae9280a7a97882afbb974cd",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "rueil-malmaison",
+   "name": "Rueil-Malmaison",
+   "ordre": 7
+  },
+  {
+   "id": "6ae927aab71194d345adc441",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "nanterre",
+   "name": "Nanterre",
+   "ordre": 6
+  },
+  {
+   "id": "6ae927aab71194d345adc43f",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "levallois-perret",
+   "name": "Levallois-Perret",
+   "ordre": 5
+  },
+  {
+   "id": "6ae927aab71194d345adc43d",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "la-defense",
+   "name": "La Défense",
+   "ordre": 4
+  },
+  {
+   "id": "6ae927aab71194d345adc43b",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "issy-les-moulineaux",
+   "name": "Issy-les-Moulineaux",
+   "ordre": 3
+  },
+  {
+   "id": "6ae9274c2d2afb91f79ab483",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "colombes",
+   "name": "Colombes",
+   "ordre": 2
+  },
+  {
+   "id": "6ae91849a1be7ba7205931b5",
+   "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+   "slug": "clichy",
+   "name": "Clichy",
+   "ordre": 1
+  }
+ ]
+}
