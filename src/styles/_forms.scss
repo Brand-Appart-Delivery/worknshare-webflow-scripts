@@ -8,3 +8,30 @@ form > div:has(> div > input[name="cf-turnstile-response"]),
 form > div:has(input[name="cf-turnstile-response"]):not(:has(input:not([type="hidden"]), select, textarea, button)) {
   position: absolute;
 }
+
+// Zones de texte : la hauteur suit le texte (components/textarea-autosize.js),
+// entre un mini et un maxi ; au-delà, la zone défile.
+form textarea:not([data-native-textarea]) {
+  min-height: 7.5rem;
+  max-height: 18rem;
+  overflow-y: auto;
+  resize: none;
+}
+
+// Collection Lists CMS qui remplissent les listes déroulantes
+// (components/cms-select-options.js) : jamais affichées
+[data-select-options-source] {
+  display: none !important;
+}
+
+// Pastilles « Restauration sur place » (devis-form.js) : sans fond, « Non »
+// se perdait sur le fond de la page. Rail blanc façon interrupteur, le fond
+// glissant marque le choix.
+[data-devis-restauration].is-segmented {
+  width: max-content;
+  max-width: 100%;
+  padding: 4px;
+  gap: 4px;
+  border-radius: 999px;
+  background-color: var(--_work-n-share---color--blanc, #fff);
+}

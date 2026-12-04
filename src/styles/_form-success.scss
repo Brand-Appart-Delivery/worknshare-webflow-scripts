@@ -1,0 +1,44 @@
+// Message de succès « comme la page Contact » des autres formulaires
+// (components/form-success.js). Classes contact-success_* / contact-recap_*
+// stylées dans Webflow ; ici : fond neutre et badge animé.
+
+// Le bloc Webflow (gris par défaut, ou carte verte de la visite) devient neutre
+.w-form-done.form-success {
+  padding: 0;
+  background-color: transparent;
+  text-align: center;
+}
+
+.form-success {
+  .contact-recap {
+    margin-inline: auto;
+    text-align: left;
+  }
+
+  .contact-recap[hidden] {
+    display: none;
+  }
+
+  // Coordonnées : nom, e-mail, téléphone l'un sous l'autre
+  .contact-recap_value > span {
+    display: block;
+  }
+
+  // Badge : le rond apparaît, puis la coche se dessine (keyframes : _contact-form.scss)
+  &.is-shown .contact-success_badge {
+    animation: contact-badge-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  }
+
+  &.is-shown .contact-success_check path {
+    animation: contact-check-draw 0.45s cubic-bezier(0.65, 0, 0.35, 1) 0.3s both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .form-success.is-shown {
+    .contact-success_badge,
+    .contact-success_check path {
+      animation: none;
+    }
+  }
+}

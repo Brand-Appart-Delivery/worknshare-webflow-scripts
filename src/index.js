@@ -51,7 +51,12 @@ import { initPaginations } from "./components/pagination.js";
 import { initContactForms } from "./components/contact-form.js";
 import { initDevisForms } from "./components/devis-form.js";
 import { initHubspotForms } from "./components/hubspot-forms.js";
+import { initFormSuccess } from "./components/form-success.js";
+import { initFormNoRedirect } from "./components/form-no-redirect.js";
 import { initFormLabels } from "./utils/form-labels.js";
+import { initCmsSelectOptions } from "./components/cms-select-options.js";
+import { initPhoneFields } from "./components/phone-field.js";
+import { initTextareaAutosize } from "./components/textarea-autosize.js";
 import { initHouseShapes } from "./components/house-shape.js";
 import { initCustomSelects } from "./components/custom-select.js";
 import { initDatePickers } from "./components/date-picker.js";
@@ -97,9 +102,12 @@ onReady(() => {
   initBlogFilters(); // page Blog : filtre par rubrique
   initPaginations(); // listes CMS paginées (blog)
   initFormLabels(); // libellés reliés à leurs champs (tous les formulaires)
+  initCmsSelectOptions(); // listes d'espaces remplies depuis le CMS (avant les pré-remplissages)
   initContactForms(); // page Nous contacter
   initDevisForms(); // formulaire de devis (Événementiel + pages lieux)
   initHubspotForms(); // formulaires [data-hubspot-form] : copie envoyée à HubSpot
+  initFormSuccess(); // formulaires [data-form-success] : succès + récap comme la page Contact
+  initFormNoRedirect(); // formulaires [data-form-no-redirect] : succès Webflow, pas de redirection
   initHouseShapes(); // formes maison aux angles arrondis
   initFormulas();
   initCompare();
@@ -125,6 +133,8 @@ onReady(() => {
   initSpaceSearch();
   initMiniMaps(); // carte du mega menu « Nos espaces »
   initDatePickers(); // champs date des formulaires : calendrier du site
+  initPhoneFields(); // champs téléphone : indicatif + mise en forme (avant les listes)
+  initTextareaAutosize(); // zones de texte : hauteur qui suit le texte
   initCustomSelects(); // en dernier : lit les valeurs pré-remplies des formulaires
 });
 

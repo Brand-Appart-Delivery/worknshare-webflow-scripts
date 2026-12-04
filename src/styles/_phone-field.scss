@@ -1,0 +1,55 @@
+// Champs téléphone : indicatif + numéro (components/phone-field.js).
+// Les deux champs se touchent et forment un seul bloc : indicatif à gauche
+// (largeur de son contenu, chevron rapproché), trait fin, numéro à droite.
+// Le bouton d'indicatif reprend les classes Webflow du champ (même aspect).
+
+.phone-field {
+  display: flex;
+  gap: 0;
+  width: 100%;
+
+  > .custom-select {
+    position: relative;
+    flex: none;
+    width: auto;
+
+    // Trait de séparation entre indicatif et numéro
+    &::after {
+      content: "";
+      position: absolute;
+      top: 25%;
+      right: 0;
+      bottom: 25%;
+      z-index: 2;
+      width: 1px;
+      background-color: currentColor;
+      opacity: 0.15;
+      pointer-events: none;
+    }
+  }
+
+  // Indicatif : coins droits côté numéro, chevron à 12 px du texte
+  .custom-select_button {
+    padding-right: 36px !important;
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+
+    &::after {
+      right: 14px;
+    }
+  }
+
+  > input {
+    flex: 1;
+    min-width: 0;
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+  }
+}
+
+// Drapeau + indicatif : jamais coupé par des points de suspension
+.phone-field .custom-select_value {
+  flex: none;
+  overflow: visible;
+  text-overflow: clip;
+}

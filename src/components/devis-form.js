@@ -12,7 +12,10 @@
 //       input[data-devis-restauration-input]        champ caché envoyé (« oui » / « non »)
 //     select[data-devis-format-select]              liste « Format » (pages lieux)
 //     select[data-devis-lieu]                       liste « Lieu »
-//     input[data-venue-espace-input]                champ « Espace », rempli avec
+//     select[name="espace"]                         liste « Espace » (pages lieux) : remplie
+//                                                   depuis le CMS et pré-réglée sur le lieu
+//                                                   de la page (components/cms-select-options.js)
+//     input[data-venue-espace-input]                ancien champ texte « Espace », rempli avec
 //       [data-espace-name="Clichy"]                 le nom du lieu (lié au CMS)
 //
 //   a[data-devis-format="seminaire"]                carte de format (hors formulaire) :

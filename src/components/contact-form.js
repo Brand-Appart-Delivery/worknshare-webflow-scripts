@@ -113,7 +113,7 @@ function fieldText(form, name) {
   if (field.tagName === "SELECT") return field.value ? field.options[field.selectedIndex].text.trim() : "";
   // Date : « 3 décembre 2026 »
   if (field.type === "date" && field.valueAsDate) {
-    return new Intl.DateTimeFormat(getLocale(), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(
+    return new Intl.DateTimeFormat(getLocale().tag, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(
       field.valueAsDate,
     );
   }

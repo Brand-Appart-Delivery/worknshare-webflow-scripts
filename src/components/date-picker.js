@@ -293,11 +293,23 @@ function initDatePicker(input) {
     }
     input.dispatchEvent(new Event("input", { bubbles: true }));
     input.dispatchEvent(new Event("change", { bubbles: true }));
-    close();
+    // Clavier : le focus revient sur le champ ; souris : non, pour que le
+    // style :focus de Webflow (bordure) ne reste pas sur le champ fermé
+    close(!byPointer);
   }
 
   // ---------- Souris et clavier ----------
-  button.addEventListener("click", () => (panel.hidden ? open() : close()));
+  // Dernière interaction à la souris / au doigt ? (voir choose et le clic bouton)
+  let byPointer = false;
+  button.addEventListener("pointerdown", () => (byPointer = true));
+  panel.addEventListener("pointerdown", () => (byPointer = true));
+  button.addEventListener("keydown", () => (byPointer = false));
+  panel.addEventListener("keydown", () => (byPointer = false));
+  button.addEventListener("click", () => {
+    if (panel.hidden) return open();
+    close(!byPointer);
+    if (byPointer) button.blur();
+  });
   button.addEventListener("keydown", (e) => {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       e.preventDefault();
@@ -366,8 +378,11 @@ function initDatePicker(input) {
         !panel.hidden &&
         !wrap.contains(e.target) &&
         !panel.contains(e.target)
-      )
+      ) {
         close(false);
+        // Clic à côté : le champ perd aussi le focus
+        if (document.activeElement === button) button.blur();
+      }
     },
     true,
   );

@@ -4,6 +4,10 @@
 //
 // Aucun attribut à poser : tout <select> d'un formulaire est pris en charge.
 // Pour garder la liste native : data-native-select sur le <select>.
+// OPTIONS :
+//   data-short sur une <option>          texte court affiché dans le bouton
+//                                        (la ligne du menu garde le texte complet)
+//   data-select-panel-width="260"        largeur mini du menu en px (bouton étroit)
 //
 // CHOIX MULTIPLE : data-select-multiple sur le <select> (Webflow).
 //   Le menu reste ouvert, chaque ligne se coche / décoche. Le bouton affiche
@@ -171,7 +175,8 @@ function initSelect(select) {
       button.classList.toggle("is-placeholder", !chosen.length);
     } else {
       const option = select.options[select.selectedIndex];
-      value.textContent = option ? option.text : "";
+      // data-short sur l'option : texte court dans le bouton (ex. « 🇫🇷 +33 »)
+      value.textContent = option ? option.dataset.short || option.text : "";
       button.classList.toggle("is-placeholder", !option || !option.value);
     }
     button.disabled = select.disabled;
@@ -187,7 +192,8 @@ function initSelect(select) {
     const rect = button.getBoundingClientRect();
     panel.style.top = `${rect.bottom + window.scrollY + GAP}px`;
     panel.style.left = `${rect.left + window.scrollX}px`;
-    panel.style.width = `${rect.width}px`;
+    // data-select-panel-width : menu plus large qu'un bouton étroit (indicatifs)
+    panel.style.width = `${Math.max(rect.width, Number(select.dataset.selectPanelWidth) || 0)}px`;
     const below = window.innerHeight - rect.bottom - GAP - 16;
     panel.style.maxHeight = `${Math.min(MAX_PANEL_HEIGHT, Math.max(160, below))}px`;
     scrollbar?.update();
@@ -244,7 +250,10 @@ function initSelect(select) {
     select.dispatchEvent(new Event("input", { bubbles: true }));
     select.dispatchEvent(new Event("change", { bubbles: true }));
     close();
-    button.focus();
+    // Clavier : le focus reste sur le bouton ; souris : retiré, pour que le
+    // style :focus de Webflow (bordure, ombre) ne reste pas sur la liste fermée
+    if (byPointer) button.blur();
+    else button.focus();
   }
 
   // Ligne suivante / précédente en sautant les options désactivées
@@ -258,7 +267,16 @@ function initSelect(select) {
   }
 
   // ---------- Souris et clavier ----------
-  button.addEventListener("click", () => (panel.hidden ? open() : close()));
+  // Dernière interaction à la souris / au doigt ? (voir choose et le clic bouton)
+  let byPointer = false;
+  button.addEventListener("pointerdown", () => (byPointer = true));
+  panel.addEventListener("pointerdown", () => (byPointer = true));
+  button.addEventListener("keydown", () => (byPointer = false));
+  button.addEventListener("click", () => {
+    if (panel.hidden) return open();
+    close();
+    if (byPointer) button.blur();
+  });
 
   let typed = "";
   let typedTimer = 0;
@@ -297,7 +315,10 @@ function initSelect(select) {
   document.addEventListener(
     "pointerdown",
     (e) => {
-      if (!panel.hidden && !wrap.contains(e.target) && !panel.contains(e.target)) close();
+      if (panel.hidden || wrap.contains(e.target) || panel.contains(e.target)) return;
+      close();
+      // Clic à côté : la liste perd aussi le focus (sinon le style :focus reste)
+      if (document.activeElement === button) button.blur();
     },
     true,
   );
