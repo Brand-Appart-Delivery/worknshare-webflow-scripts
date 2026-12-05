@@ -53,6 +53,8 @@ import { initDevisForms } from "./components/devis-form.js";
 import { initHubspotForms } from "./components/hubspot-forms.js";
 import { initFormSuccess } from "./components/form-success.js";
 import { initFormNoRedirect } from "./components/form-no-redirect.js";
+import { initFormGclid } from "./components/form-gclid.js";
+import { initEmailGuard } from "./components/email-guard.js";
 import { initFormLabels } from "./utils/form-labels.js";
 import { initCmsSelectOptions } from "./components/cms-select-options.js";
 import { initPhoneFields } from "./components/phone-field.js";
@@ -68,6 +70,7 @@ import { initCmsUnwrap } from "./utils/cms-unwrap.js";
 import { initCmsIcons } from "./utils/cms-icon.js";
 import { initLogoStrips } from "./components/logo-strip.js";
 import { isReturnVisit } from "./utils/visit.js";
+import { initAnalytics } from "./utils/analytics.js";
 
 // Note la visite tout de suite (première page de l'onglet ou non), même sans
 // hero : sert à l'accueil et à la nav des pages suivantes (utils/visit.js).
@@ -101,6 +104,7 @@ onReady(() => {
   initComparatorBanners(); // bandeau qui pré-remplit le comparateur
   initBlogFilters(); // page Blog : filtre par rubrique
   initPaginations(); // listes CMS paginées (blog)
+  initEmailGuard(); // e-mails jetables / bidon refusés, fautes de frappe corrigées (avant tout écouteur d'envoi)
   initFormLabels(); // libellés reliés à leurs champs (tous les formulaires)
   initCmsSelectOptions(); // listes d'espaces remplies depuis le CMS (avant les pré-remplissages)
   initContactForms(); // page Nous contacter
@@ -108,6 +112,8 @@ onReady(() => {
   initHubspotForms(); // formulaires [data-hubspot-form] : copie envoyée à HubSpot
   initFormSuccess(); // formulaires [data-form-success] : succès + récap comme la page Contact
   initFormNoRedirect(); // formulaires [data-form-no-redirect] : succès Webflow, pas de redirection
+  initFormGclid(); // gclid Google Ads joint aux formulaires (gardé 90 jours si consentement Google)
+  initAnalytics(); // statistiques Plausible : formulaires envoyés, appels, clics [data-track]
   initHouseShapes(); // formes maison aux angles arrondis
   initFormulas();
   initCompare();

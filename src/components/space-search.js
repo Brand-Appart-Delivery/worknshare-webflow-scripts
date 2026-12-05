@@ -22,6 +22,7 @@ import { t } from "../utils/i18n.js";
 import { createScrollIndicator } from "../utils/scroll-indicator.js";
 import { getLenis } from "../core/core.js";
 import { prefersReducedMotion } from "../utils/motion.js";
+import { track } from "../utils/analytics.js";
 
 const MAP_PAGE = "/espaces";
 const GEOCODER = "https://data.geopf.fr/geocodage/completion/";
@@ -31,6 +32,9 @@ const MAX = { spaces: 4, stations: 4, addresses: 4 };
 let uid = 0;
 const MIN_PANEL_HEIGHT = 160; // px : en dessous, la liste garde au moins 3 lignes visibles
 const MAX_PANEL_HEIGHT = 420; // px, hauteur maximale de la liste de suggestions
+
+// Nom du choix envoyé aux statistiques (utils/analytics.js)
+const SEARCH_KINDS = { nearme: "Autour de moi", space: "Espace", station: "Gare", address: "Adresse" };
 
 // « Hauts-de-Seine » -> « Hauts-de-Seine · 92 » (titres de groupe des suggestions)
 const DEPT_CODES = {
@@ -459,6 +463,12 @@ function initSearch(block) {
   // ---------- Choix d'une suggestion ----------
   function choose(item) {
     close();
+    // Statistiques : type de choix seulement (jamais l'adresse tapée)
+    track("Recherche d'espace", {
+      onglet: type,
+      choix: SEARCH_KINDS[item.kind] || item.kind,
+      espace: item.kind === "space" ? item.space.name : "",
+    });
     if (item.kind === "nearme") return locate();
     if (item.kind === "space") {
       input.value = item.label;

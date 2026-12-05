@@ -1,0 +1,33 @@
+// Contrôle des e-mails (components/email-guard.js) : message sous le champ,
+// erreur bloquante ou correction proposée (cliquable).
+// Texte dans la couleur du formulaire (fond clair ou foncé) ; l'erreur est
+// marquée par la bordure rouge du champ et le texte en gras.
+
+.email-guard_msg {
+  margin-top: 0.375rem;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &.is-error {
+    font-weight: 500;
+  }
+}
+
+.email-guard_suggest {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+input.is-email-error {
+  border-color: #c62828 !important;
+}

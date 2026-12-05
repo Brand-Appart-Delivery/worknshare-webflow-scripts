@@ -17,6 +17,7 @@
     la nav ne rejoue pas son animation d'arrivée.
   - Première page vue dans l'onglet seulement : arrivée de la nav et du hero.
     Ensuite html.is-return-visit, tout reste statique (même au rechargement).
+  - Plausible : chargé uniquement sur le domaine de prod (pas de staging).
 -->
 <style>
   html.wns-loading body { opacity: 0; }
@@ -101,6 +102,19 @@
       const version = await getProdVersion();
       return { base: CDN + version, version: version };
     })();
+
+    // Plausible (statistiques sans cookie) : domaine de prod seulement,
+    // pas sur le staging *.webflow.io ni en local. La file d'attente
+    // window.plausible existe partout pour que les appels ne cassent jamais.
+    window.plausible = window.plausible || function () { (plausible.q = plausible.q || []).push(arguments); };
+    plausible.init = plausible.init || function (i) { plausible.o = i || {}; };
+    if (!isStaging) {
+      const pa = document.createElement('script');
+      pa.async = true;
+      pa.src = 'https://plausible.io/js/pa-6N8MRKs_3eImS-x9i-iE3.js';
+      document.head.appendChild(pa);
+      plausible.init();
+    }
 
     window.__worknshare.catch(show);
     window.__worknshare.then(function (o) {

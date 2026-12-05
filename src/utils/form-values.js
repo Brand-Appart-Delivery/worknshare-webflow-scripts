@@ -3,6 +3,7 @@
 //
 // readForm(form) -> [{ name, label, value }], dans l'ordre du formulaire :
 //   - champs désactivés (masqués selon la demande) et champs vides ignorés ;
+//   - champs techniques [data-form-internal] ignorés (ex. gclid, form-gclid.js) ;
 //   - pastille / option : son texte affiché (« Bureau privatif ») ;
 //   - case à cocher : « Oui » ; date : en toutes lettres (« 3 décembre 2026 »).
 
@@ -19,6 +20,7 @@ function fieldNames(form) {
   const names = [];
   [...form.elements].forEach((el) => {
     if (!el.name || el.disabled || ["submit", "button"].includes(el.type)) return;
+    if (el.hasAttribute("data-form-internal")) return;
     if (!names.includes(el.name)) names.push(el.name);
   });
   return names;

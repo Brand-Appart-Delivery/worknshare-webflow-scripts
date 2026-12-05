@@ -114,6 +114,24 @@ function removeCookies(names) {
   );
 }
 
+// Le visiteur a-t-il accepté ce service dans le bandeau ? Lu dans le cookie de
+// consentement : marche aussi avant le chargement de tarteaucitron.
+export function hasConsent(key) {
+  const prefix = `${COOKIE_NAME}=`;
+  const raw = document.cookie
+    .split(";")
+    .map((c) => c.trim())
+    .find((c) => c.startsWith(prefix));
+  if (!raw) return false;
+  let value = raw.slice(prefix.length);
+  try {
+    value = decodeURIComponent(value);
+  } catch (err) {
+    // valeur non encodée : lue telle quelle
+  }
+  return value.includes(`!${key}=true`);
+}
+
 export function initCookies() {
   if (window.__wsCookies) return;
   window.__wsCookies = true;

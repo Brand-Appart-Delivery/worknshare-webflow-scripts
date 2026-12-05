@@ -29,8 +29,11 @@
   }
 
   // Indicatif : coins droits côté numéro, chevron à 12 px du texte
+  // Champs avec bordure (formulaire Contact) : pas de bordure entre les deux,
+  // seul le trait fin les sépare, comme sur les champs sans bordure (devis)
   .custom-select_button {
     padding-right: 36px !important;
+    border-right-width: 0 !important;
     border-top-right-radius: 0 !important;
     border-bottom-right-radius: 0 !important;
 
@@ -42,6 +45,7 @@
   > input {
     flex: 1;
     min-width: 0;
+    border-left-width: 0 !important;
     border-top-left-radius: 0 !important;
     border-bottom-left-radius: 0 !important;
   }
