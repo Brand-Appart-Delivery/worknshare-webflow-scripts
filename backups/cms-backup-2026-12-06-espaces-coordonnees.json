@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-06",
+  "sujet": "Espaces sans coordonnées (latitude/longitude vides) avant géocodage",
+  "collection": "6ae9133a82664ff73e573da9",
+  "locale": "6ae9130c9b633fa64cb835c2 (FR, seule variante existante)",
+  "items": [
+    {"id": "6b12dd12786d6b4af71ef9ff", "slug": "antony", "latitude": null, "longitude": null},
+    {"id": "6b12dd12786d6b4af71ef9fd", "slug": "gentilly", "latitude": null, "longitude": null},
+    {"id": "6b12dd12786d6b4af71ef9fb", "slug": "boulogne-billancourt", "latitude": null, "longitude": null},
+    {"id": "6b12dd12786d6b4af71ef9f9", "slug": "montreuil", "latitude": null, "longitude": null}
+  ]
+}

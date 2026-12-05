@@ -75,6 +75,12 @@ function initModule(module) {
 
   const list = module.querySelector("[data-space-list]");
   const mapEl = module.querySelector("[data-map]");
+  // Textes d'exemple de Webflow (« — / en transports ») vidés d'office : un espace
+  // sans coordonnées dans le CMS n'est pas lu, son temps resterait affiché
+  module.querySelectorAll("[data-space-time], [data-space-time-label]").forEach((el) => {
+    el.textContent = "";
+  });
+
   const spaces = readSpaces(module);
   if (!spaces.length) return;
 
