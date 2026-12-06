@@ -4,15 +4,15 @@
 // des champs et la version tablette / mobile (22/11 : sortis d'ici pour que le
 // Designer ressemble au site). Ici seulement ce que Webflow ne sait pas faire :
 // pastilles « Votre besoin » cochées (:has), chevron du select (SVG en
-// data-URI), Turnstile.
+// data-URI).
 
 $vert-700: var(--_work-n-share---color--vert--700, #3b400f);
 $vert-100: var(--_work-n-share---color--vert--100, #eefc96);
 
-// Cloudflare Turnstile ajouté par Webflow : ne doit pas créer de trou
-.visit-block_form form > :not(.visit-block_field):not(.visit-block_row):not(.visit-block_actions) {
-  position: absolute;
-}
+// Cloudflare Turnstile ajouté par Webflow : sorti du flux par la règle
+// commune de _forms.scss (ciblée sur Turnstile seul). L'ancienne règle d'ici
+// sortait du flux tout enfant inconnu du formulaire, dont la ligne
+// « Politique de confidentialité » qui passait par-dessus « Espace ».
 
 // Pastilles « Votre besoin » : cochée = fond vert
 .visit-block_chip {
