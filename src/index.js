@@ -54,6 +54,7 @@ import { initHubspotForms } from "./components/hubspot-forms.js";
 import { initFormSuccess } from "./components/form-success.js";
 import { initFormNoRedirect } from "./components/form-no-redirect.js";
 import { initFormGclid } from "./components/form-gclid.js";
+import { initFormPage } from "./components/form-page.js";
 import { initEmailGuard } from "./components/email-guard.js";
 import { initFormLabels } from "./utils/form-labels.js";
 import { initCmsSelectOptions } from "./components/cms-select-options.js";
@@ -113,6 +114,7 @@ onReady(() => {
   initFormSuccess(); // formulaires [data-form-success] : succès + récap comme la page Contact
   initFormNoRedirect(); // formulaires [data-form-no-redirect] : succès Webflow, pas de redirection
   initFormGclid(); // gclid Google Ads joint aux formulaires (gardé 90 jours si consentement Google)
+  initFormPage(); // adresse de la page jointe aux formulaires (n8n : production ou staging)
   initAnalytics(); // statistiques Plausible : formulaires envoyés, appels, clics [data-track]
   initHouseShapes(); // formes maison aux angles arrondis
   initFormulas();
