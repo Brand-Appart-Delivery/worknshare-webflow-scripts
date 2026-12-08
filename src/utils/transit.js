@@ -1,11 +1,13 @@
 // src/utils/transit.js — temps de trajet en transports en commun vers les espaces.
 //
-// Interroge le relais Cloudflare « wns-prim-journeys » (calculateur IDFM PRIM,
-// voir workers/prim-journeys/). Sans URL ou en cas d'échec, renvoie une Map vide :
-// le module carte garde alors la distance « à vol d'oiseau ».
+// Interroge le workflow n8n de la cliente « [Nouveau site] Temps de trajet PRIM »
+// (calculateur IDFM PRIM, clé PRIM de la cliente rangée dans n8n). Il remplace le
+// Worker Cloudflare workers/prim-journeys/ (même contrat). Sans URL ou en cas
+// d'échec, renvoie une Map vide : le module carte garde alors la distance
+// « à vol d'oiseau ».
 
-// URL du Worker (vide = fonction désactivée, la distance reste affichée)
-export const TRANSIT_URL = "https://wns-prim-journeys.amprod.workers.dev";
+// URL du webhook (vide = fonction désactivée, la distance reste affichée)
+export const TRANSIT_URL = "https://workandshare.app.n8n.cloud/webhook/prim-trajets-k7q2xd";
 
 const TIMEOUT = 8000; // ms : au-delà, on garde la distance
 const cache = new Map(); // départ arrondi + espaces demandés -> Promise<Map<slug, minutes>>
