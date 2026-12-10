@@ -1,13 +1,15 @@
 // src/utils/transit.js — temps de trajet en transports en commun vers les espaces.
 //
-// Interroge le workflow n8n de la cliente « [Nouveau site] Temps de trajet PRIM »
-// (calculateur IDFM PRIM, clé PRIM de la cliente rangée dans n8n). Il remplace le
-// Worker Cloudflare workers/prim-journeys/ (même contrat). Sans URL ou en cas
+// Interroge l'appli Webflow Cloud de la cliente « transit-time-api »
+// (calculateur IDFM PRIM, clé PRIM de la cliente en secret dans l'appli). Elle remplace
+// le n8n et l'ancien Worker workers/prim-journeys/ (même contrat). Sans URL ou en cas
 // d'échec, renvoie une Map vide : le module carte garde alors la distance
 // « à vol d'oiseau ».
 
-// URL du webhook (vide = fonction désactivée, la distance reste affichée)
-export const TRANSIT_URL = "https://workandshare.app.n8n.cloud/webhook/prim-trajets-k7q2xd";
+// URL de l'API (vide = fonction désactivée, la distance reste affichée)
+// Depuis le 10/12/2026 : appli Webflow Cloud « transit-time-api » (remplace le n8n,
+// ancienne URL https://workandshare.app.n8n.cloud/webhook/prim-trajets-k7q2xd).
+export const TRANSIT_URL = "https://www.workandshare.com/transit-time-api/api/trajets";
 
 const TIMEOUT = 8000; // ms : au-delà, on garde la distance
 const cache = new Map(); // départ arrondi + espaces demandés -> Promise<Map<slug, minutes>>
