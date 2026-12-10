@@ -1,0 +1,7 @@
+// États vides des Collection Lists Webflow (« No items found. ») : quand le
+// texte a été supprimé dans Webflow, le bloc garde son fond gris #ddd et son
+// padding, ce qui donne un petit carré gris (ex. fiche espace sans ligne de
+// transport). On le masque. Les états vides rédigés restent affichés.
+.w-dyn-empty:empty {
+  display: none;
+}
