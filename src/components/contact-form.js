@@ -16,6 +16,11 @@
 //                                           « Autres » : seuls prénom, nom, e-mail
 //                                           et message restent.
 //     input[data-date-input]                date avec calendrier (components/date-picker.js)
+// OPTION (sur le form) :
+//   data-contact-motif-fixed="coworking"      demande imposée (ex. page Réserver une
+//                                           journée) : pastille cochée, bloc
+//                                           « Votre demande » masqué, valeur
+//                                           envoyée comme d'habitude (n8n)
 //
 // Noms des champs de coordonnées = noms HubSpot : firstname, lastname, email,
 // phone, company, message.
@@ -84,11 +89,15 @@ function initContactForm(form) {
   // Pré-remplissage depuis l'adresse (?motif=…&espace=…)
   const params = new URLSearchParams(window.location.search);
   const asked = params.get("motif");
-  const motif = MOTIF_ALIASES[asked] || asked;
+  const fixed = form.getAttribute("data-contact-motif-fixed")?.trim();
+  const motif = fixed || MOTIF_ALIASES[asked] || asked;
   if (motif) {
     const radio = radios.find((r) => r.value === motif);
     if (radio) radio.checked = true;
   }
+  // Demande imposée : le bloc des pastilles est masqué (la pastille cochée
+  // reste dans le formulaire, donc envoyée)
+  if (fixed && motifField) (motifField.closest('[role="radiogroup"]') || motifField).hidden = true;
   const espace = params.get("espace");
   const select = form.querySelector('[data-contact-field="espace"]');
   // Choix multiple : la liste n'est pas encore multiple ici (custom-select.js

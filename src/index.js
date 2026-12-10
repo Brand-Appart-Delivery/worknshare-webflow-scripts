@@ -50,6 +50,8 @@ import { initComparatorBanners } from "./components/comparator-banner.js";
 import { initBlogFilters } from "./components/blog-filter.js";
 import { initPaginations } from "./components/pagination.js";
 import { initContactForms } from "./components/contact-form.js";
+import { initFormSteps } from "./components/form-steps.js";
+import { initEspaceLinks } from "./components/espace-link.js";
 import { initDevisForms } from "./components/devis-form.js";
 import { initHubspotForms } from "./components/hubspot-forms.js";
 import { initFormSuccess } from "./components/form-success.js";
@@ -100,6 +102,7 @@ onReady(() => {
   initLogoStrips(); // bandeau logos clients : copie de la liste CMS pour la boucle
   initCmsLinks(); // liens des cartes CMS imbriquées (avant les cartes cliquables)
   initCardLinks();
+  initEspaceLinks(); // liens [data-link-espace] : ?espace=<slug de la fiche>
   initZoomScale(); // zoom des photos au survol : même agrandissement en px partout
   initLinePills(); // pastilles de lignes (couleur selon la ligne)
   initPageSchema(); // JSON-LD : fil d'Ariane et FAQ de la page
@@ -111,6 +114,7 @@ onReady(() => {
   initFormLabels(); // libellés reliés à leurs champs (tous les formulaires)
   initCmsSelectOptions(); // listes d'espaces remplies depuis le CMS (avant les pré-remplissages)
   initContactForms(); // page Nous contacter
+  initFormSteps(); // formulaires en étapes [data-form-steps] (après les pré-remplissages)
   initDevisForms(); // formulaire de devis (Événementiel + pages lieux)
   initHubspotForms(); // formulaires [data-hubspot-form] : copie envoyée à HubSpot
   initFormSuccess(); // formulaires [data-form-success] : succès + récap comme la page Contact

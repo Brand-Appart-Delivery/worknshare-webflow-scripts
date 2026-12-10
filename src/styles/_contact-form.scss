@@ -7,6 +7,13 @@
   display: none !important;
 }
 
+// Demande imposée (data-contact-motif-fixed) : bloc « Votre demande » masqué
+// dès le chargement, sans attendre le JS (qui coche la bonne pastille)
+[data-contact-motif-fixed] [role="radiogroup"],
+[data-contact-motif-fixed] [data-contact-field="motif"] {
+  display: none !important;
+}
+
 // Focus clavier sur la pastille (bouton radio invisible) : _focus.scss
 
 // Récap du message de succès : lignes et valeurs vides masquées par le JS

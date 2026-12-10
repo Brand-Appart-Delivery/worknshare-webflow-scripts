@@ -12,6 +12,10 @@
 //     data-date-min="none"       toutes les dates
 //     data-native-date           garder le calendrier natif
 //     data-date-undecided="off"  pas de choix « Date pas encore définie »
+//     data-date-inline           calendrier affiché en permanence sous le
+//                                libellé, sans bouton ni fenêtre (ex. étape
+//                                « Journée » de la page Réserver une journée)
+//     data-date-required         champ obligatoire (si Webflow ne l'a pas coché)
 //
 // « Date pas encore définie » (affiché par défaut sous le calendrier) : le champ
 // passe en texte et envoie ce libellé (t("date.undecided")) à la place d'une date.
@@ -76,6 +80,8 @@ function initDatePicker(input) {
   const own = input.placeholder.trim();
   const placeholder = own && !/^example text$/i.test(own) ? own : t("date.placeholder");
   const allowUndecided = input.getAttribute("data-date-undecided") !== "off";
+  const inline = input.hasAttribute("data-date-inline");
+  if (input.hasAttribute("data-date-required")) input.required = true;
   setupNative(input);
   if (input.hasAttribute("data-native-date")) return;
   const id = `date-picker-${++uid}`;
@@ -84,21 +90,26 @@ function initDatePicker(input) {
 
   // ---------- Bouton (mêmes classes que le champ : même aspect) ----------
   const wrap = document.createElement("div");
-  wrap.className = "date-picker";
+  wrap.className = inline ? "date-picker is-inline" : "date-picker";
   input.before(wrap);
   wrap.appendChild(input);
 
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = `${input.className} date-picker_button`;
-  button.id = `${id}-button`;
-  button.setAttribute("aria-haspopup", "dialog");
-  button.setAttribute("aria-expanded", "false");
-  button.setAttribute("aria-controls", `${id}-panel`);
-  const value = document.createElement("span");
-  value.className = "date-picker_value";
-  button.appendChild(value);
-  wrap.insertBefore(button, input);
+  // Calendrier ouvert en permanence : pas de bouton
+  let button = null;
+  let value = null;
+  if (!inline) {
+    button = document.createElement("button");
+    button.type = "button";
+    button.className = `${input.className} date-picker_button`;
+    button.id = `${id}-button`;
+    button.setAttribute("aria-haspopup", "dialog");
+    button.setAttribute("aria-expanded", "false");
+    button.setAttribute("aria-controls", `${id}-panel`);
+    value = document.createElement("span");
+    value.className = "date-picker_value";
+    button.appendChild(value);
+    wrap.insertBefore(button, input);
+  }
 
   input.classList.add("date-picker_native");
   input.tabIndex = -1;
@@ -112,25 +123,36 @@ function initDatePicker(input) {
     if (!label.id) label.id = `${id}-label-${i}`;
     label.addEventListener("click", (e) => {
       e.preventDefault();
-      button.focus();
+      // Calendrier ouvert : le focus va sur le jour actif de la grille
+      (button || panel.querySelector('.date-picker_day[tabindex="0"]'))?.focus();
     });
   });
-  if (labels.length)
+  if (button && labels.length)
     button.setAttribute(
       "aria-labelledby",
       `${labels.map((l) => l.id).join(" ")} ${button.id}`,
     );
-  else if (input.getAttribute("aria-label"))
+  else if (button && input.getAttribute("aria-label"))
     button.setAttribute("aria-label", input.getAttribute("aria-label"));
 
-  // ---------- Calendrier (rattaché au <body> : rien ne le coupe) ----------
+  // ---------- Calendrier (rattaché au <body> : rien ne le coupe ;
+  // ouvert en permanence : dans le champ, sous le libellé) ----------
   const panel = document.createElement("div");
-  panel.className = "search_suggest date-picker_panel";
+  panel.className = inline
+    ? "date-picker_panel is-inline"
+    : "search_suggest date-picker_panel";
   panel.id = `${id}-panel`;
-  panel.setAttribute("role", "dialog");
-  panel.setAttribute("aria-label", t("date.dialog"));
-  panel.setAttribute("data-lenis-prevent", "");
-  panel.hidden = true;
+  if (inline) {
+    panel.setAttribute("role", "group");
+    if (labels.length)
+      panel.setAttribute("aria-labelledby", labels.map((l) => l.id).join(" "));
+    else panel.setAttribute("aria-label", t("date.dialog"));
+  } else {
+    panel.setAttribute("role", "dialog");
+    panel.setAttribute("aria-label", t("date.dialog"));
+    panel.setAttribute("data-lenis-prevent", "");
+    panel.hidden = true;
+  }
   panel.innerHTML = `
     <div class="date-picker_head">
       <button type="button" class="date-picker_nav is-prev"><span aria-hidden="true"></span></button>
@@ -138,7 +160,8 @@ function initDatePicker(input) {
       <button type="button" class="date-picker_nav is-next"><span aria-hidden="true"></span></button>
     </div>
     <table class="date-picker_grid" role="grid"><thead><tr></tr></thead><tbody></tbody></table>`;
-  document.body.appendChild(panel);
+  if (inline) wrap.appendChild(panel);
+  else document.body.appendChild(panel);
 
   // Choix « Date pas encore définie », sous la grille
   let undecidedBtn = null;
@@ -195,13 +218,19 @@ function initDatePicker(input) {
   function refresh() {
     const undecided = isUndecided();
     const date = undecided ? null : fromIso(input.value);
-    value.textContent = undecided
-      ? t("date.undecided")
-      : date
-        ? fmtFull.format(date)
-        : placeholder;
-    button.classList.toggle("is-placeholder", !date && !undecided);
-    button.disabled = input.disabled;
+    if (inline) {
+      // Grille redessinée (jour choisi), sur le mois du jour choisi
+      if (date) focused = date;
+      if (focused) render();
+    } else {
+      value.textContent = undecided
+        ? t("date.undecided")
+        : date
+          ? fmtFull.format(date)
+          : placeholder;
+      button.classList.toggle("is-placeholder", !date && !undecided);
+      button.disabled = input.disabled;
+    }
     if (undecidedBtn) {
       undecidedBtn.classList.toggle("is-selected", undecided);
       undecidedBtn.setAttribute("aria-pressed", String(undecided));
@@ -272,7 +301,7 @@ function initDatePicker(input) {
   }
 
   function close(returnFocus = true) {
-    if (panel.hidden) return;
+    if (inline || panel.hidden) return;
     panel.hidden = true;
     button.setAttribute("aria-expanded", "false");
     wrap.classList.remove("is-open");
@@ -293,6 +322,12 @@ function initDatePicker(input) {
     }
     input.dispatchEvent(new Event("input", { bubbles: true }));
     input.dispatchEvent(new Event("change", { bubbles: true }));
+    // Calendrier ouvert : la grille est redessinée (« change »), le focus
+    // reste sur le jour choisi
+    if (inline) {
+      if (iso) body.querySelector(`[data-date="${iso}"]`)?.focus();
+      return;
+    }
     // Clavier : le focus revient sur le champ ; souris : non, pour que le
     // style :focus de Webflow (bordure) ne reste pas sur le champ fermé
     close(!byPointer);
@@ -301,16 +336,16 @@ function initDatePicker(input) {
   // ---------- Souris et clavier ----------
   // Dernière interaction à la souris / au doigt ? (voir choose et le clic bouton)
   let byPointer = false;
-  button.addEventListener("pointerdown", () => (byPointer = true));
   panel.addEventListener("pointerdown", () => (byPointer = true));
-  button.addEventListener("keydown", () => (byPointer = false));
   panel.addEventListener("keydown", () => (byPointer = false));
-  button.addEventListener("click", () => {
+  button?.addEventListener("pointerdown", () => (byPointer = true));
+  button?.addEventListener("keydown", () => (byPointer = false));
+  button?.addEventListener("click", () => {
     if (panel.hidden) return open();
     close(!byPointer);
     if (byPointer) button.blur();
   });
-  button.addEventListener("keydown", (e) => {
+  button?.addEventListener("keydown", (e) => {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       e.preventDefault();
       open();
@@ -335,12 +370,13 @@ function initDatePicker(input) {
   undecidedBtn?.addEventListener("click", () => choose(null));
 
   panel.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
+    if (e.key === "Escape" && !inline) {
       e.preventDefault();
       return close();
     }
-    // Tab : on garde le focus dans le calendrier (précédent, suivant, jour)
-    if (e.key === "Tab") {
+    // Tab : on garde le focus dans le calendrier (précédent, suivant, jour) ;
+    // calendrier ouvert en permanence : Tab suit l'ordre normal de la page
+    if (e.key === "Tab" && !inline) {
       const stops = [
         prev,
         next,
@@ -371,36 +407,40 @@ function initDatePicker(input) {
     }
   });
 
-  document.addEventListener(
-    "pointerdown",
-    (e) => {
-      if (
-        !panel.hidden &&
-        !wrap.contains(e.target) &&
-        !panel.contains(e.target)
-      ) {
-        close(false);
-        // Clic à côté : le champ perd aussi le focus
-        if (document.activeElement === button) button.blur();
-      }
-    },
-    true,
-  );
+  // Fenêtre (pas le calendrier ouvert en permanence) : fermée au clic à côté,
+  // replacée au scroll et au redimensionnement
+  if (!inline) {
+    document.addEventListener(
+      "pointerdown",
+      (e) => {
+        if (
+          !panel.hidden &&
+          !wrap.contains(e.target) &&
+          !panel.contains(e.target)
+        ) {
+          close(false);
+          // Clic à côté : le champ perd aussi le focus
+          if (document.activeElement === button) button.blur();
+        }
+      },
+      true,
+    );
 
-  let placing = false;
-  const schedulePlace = () => {
-    if (placing || panel.hidden) return;
-    placing = true;
-    requestAnimationFrame(() => {
-      placing = false;
-      place();
+    let placing = false;
+    const schedulePlace = () => {
+      if (placing || panel.hidden) return;
+      placing = true;
+      requestAnimationFrame(() => {
+        placing = false;
+        place();
+      });
+    };
+    window.addEventListener("resize", schedulePlace, { passive: true });
+    document.addEventListener("scroll", schedulePlace, {
+      passive: true,
+      capture: true,
     });
-  };
-  window.addEventListener("resize", schedulePlace, { passive: true });
-  document.addEventListener("scroll", schedulePlace, {
-    passive: true,
-    capture: true,
-  });
+  }
 
   // ---------- Synchronisation avec le champ ----------
   // Valeur changée par un autre script : « change » ; activé / désactivé
@@ -410,8 +450,11 @@ function initDatePicker(input) {
     refresh();
     if (input.disabled) close(false);
   }).observe(input, { attributes: true, attributeFilter: ["disabled"] });
-  // Champ obligatoire vide à l'envoi : le focus va sur le bouton
-  input.addEventListener("invalid", () => button.focus());
+  // Champ obligatoire vide à l'envoi : le focus va sur le bouton (ou sur le
+  // jour actif du calendrier ouvert)
+  input.addEventListener("invalid", () =>
+    (button || body.querySelector('.date-picker_day[tabindex="0"]'))?.focus(),
+  );
   // Formulaire vidé : retour au champ date
   input.form?.addEventListener("reset", () =>
     setTimeout(() => {
@@ -421,5 +464,11 @@ function initDatePicker(input) {
     }),
   );
 
+  // Calendrier ouvert : mois du jour choisi, sinon du premier jour possible
+  if (inline) {
+    const min = minDate();
+    const today = new Date();
+    focused = fromIso(input.value) || (min && today < min ? min : today);
+  }
   refresh();
 }

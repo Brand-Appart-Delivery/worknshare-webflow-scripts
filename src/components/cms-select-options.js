@@ -6,9 +6,13 @@
 //   select[data-select-options="lieux"]      liste du formulaire. Ses options
 //                                            sont remplacées, sauf l'option vide
 //                                            « Choisir… » (texte d'attente)
-//   [data-select-options-source="lieux"]     Collection List CMS (cachée par
-//                                            _forms.scss), dans le formulaire ou
-//                                            ailleurs dans la page
+//   [data-select-options-source="lieux"]     Collection List CMS, dans le formulaire
+//                                            ou ailleurs dans la page. Lui poser la
+//                                            classe Webflow « hidden » (display none)
+//                                            pour la cacher aussi dans le Designer,
+//                                            jamais le réglage Visibility (il retire
+//                                            la liste du HTML publié). _forms.scss
+//                                            la cache aussi, par sécurité.
 //     [data-select-option="clichy"]          élément de la liste : valeur envoyée
 //                                            (slug CMS) ; texte = libellé affiché
 //                                            (nom CMS)
