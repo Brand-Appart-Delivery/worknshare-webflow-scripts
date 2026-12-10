@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "sujet": "Espaces à venir : lignes et station la plus proche (avant remplissage)",
+  "collection": "6ae9133a82664ff73e573da9 (🌐 Espaces)",
+  "locale": "FR seulement (6ae9130c9b633fa64cb835c2), pas de variante EN",
+  "champs_modifies": ["lignes", "station-la-plus-proche"],
+  "items": [
+    {"id": "6b12dd12786d6b4af71ef9ff", "slug": "antony", "lignes": null, "station-la-plus-proche": null},
+    {"id": "6b12dd12786d6b4af71ef9fd", "slug": "gentilly", "lignes": null, "station-la-plus-proche": null},
+    {"id": "6b12dd12786d6b4af71ef9fb", "slug": "boulogne-billancourt", "lignes": null, "station-la-plus-proche": null},
+    {"id": "6b12dd12786d6b4af71ef9f9", "slug": "montreuil", "lignes": null, "station-la-plus-proche": null}
+  ],
+  "lignes_creees": "Métro 9, Tram T3b, Tram T10 (collection 6ae9130db6a42cbf69b63ed8), à supprimer pour revenir en arrière"
+}

@@ -47,7 +47,12 @@ function initToc(nav) {
   const headings = [...source.querySelectorAll(levels)].filter((h) => h.textContent.trim());
   // Blocs ajoutés en fin de sommaire (FAQ…), seulement s'ils ont du contenu
   document.querySelectorAll("[data-toc-include]").forEach((block) => {
-    const empty = block.querySelector(".w-dyn-empty") || block.closest(".w-condition-invisible, [hidden]");
+    // Vide : état vide Webflow, liste CMS sans élément, ou bloc masqué
+    const list = block.querySelector(".w-dyn-list");
+    const empty =
+      block.querySelector(".w-dyn-empty") ||
+      (list && !list.querySelector(".w-dyn-item")) ||
+      block.closest(".w-condition-invisible, [hidden]");
     const title = block.querySelector("h2");
     if (empty || !title?.textContent.trim()) return;
     if (!title.id && block.id && !block.querySelector(`#${CSS.escape(block.id)}`)) title.dataset.tocTarget = block.id;

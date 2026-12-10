@@ -25,7 +25,7 @@ $lists: ".space-rooms_list, .venue-bento_list";
 // Grande carte de la page espace : titre en grand (comme .is-large)
 .space-rooms_item:first-child .bento-card_figure {
   font-size: var(--_work-n-share---typo--display-l);
-  line-height: 1.25;
+  line-height: 1.45; // Boldonse : accents des capitales (comme les titres Webflow)
   letter-spacing: -0.01em;
 }
 

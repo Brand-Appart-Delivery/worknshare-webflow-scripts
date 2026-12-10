@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-10",
+ "sujet": "interligne des titres Boldonse passé à 1.45 (accents qui touchaient la ligne du dessus)",
+ "styles": {
+  "event-card_title": {
+   "id": "19c9eb34-795f-39b1-81e4-aa93f92289ea",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "space-host_name": {
+   "id": "c64fbb78-191e-d7b6-3fe7-583f63ea3503",
+   "line-height": {
+    "main": "1.1"
+   }
+  },
+  "stat_value": {
+   "id": "732cc49e-5cde-df9b-8325-83aac07793c9",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "text-display-xl": {
+   "id": "c7da956d-98c0-0335-b725-5a03a0e66480",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "post-toc_title": {
+   "id": "4ef1ce18-8715-ca32-a89c-41890b0ec0a3",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "offices-title": {
+   "id": "c82563f7-2793-e4f3-9afc-be4cd58c16b4",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "hero-video_eyebrow": {
+   "id": "eacbdd22-dc35-85df-faa3-72d879079d0d",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "space-gallery_count": {
+   "id": "6166524a-2bfb-164d-cbf2-ade6b939c167",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "events-host_quote": {
+   "id": "656038c4-a930-acc0-7c4b-2c64671e236f",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "mega-menu_title": {
+   "id": "0a3d081d-f897-e3df-2cce-fca7f922fdc9",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "offices-formula_title": {
+   "id": "3c31c62a-3f77-622c-8787-7470818a4c4e",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "venue-rooms_filter-label": {
+   "id": "4aef1250-f622-c62d-5f0b-b302e7589ea5",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "venue-fact_value": {
+   "id": "f186a878-941a-965e-a653-155032909d0e",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "post-hero_title": {
+   "id": "352f4396-9044-1477-0a68-d248b0e7706e",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "notfound_title": {
+   "id": "d07f7d41-28d6-bf1a-cc55-7e743f74d250",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "venue-room_detail-title": {
+   "id": "965e2152-8d9a-9494-f625-98c36ce5aa45",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "host-card_index": {
+   "id": "ebecfb25-2635-2f8b-3054-625db143241e",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "text-display-xxl": {
+   "id": "fee13f14-9053-9823-a92e-1f009f583443",
+   "line-height": {
+    "main": "1.15"
+   }
+  },
+  "space-host_quote": {
+   "id": "6d9b3092-9f40-26bb-58af-c792bfb5a77c",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "space-h2": {
+   "id": "71c59cab-1bd7-4f1c-dc8b-e5f4175ef7c6",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "events-hero_eyebrow": {
+   "id": "f479e4d6-25c1-44e8-1247-76ea389b4d42",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "contact-success_title": {
+   "id": "07864415-cf16-ef15-6876-a58a55f8c853",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "text-display-s": {
+   "id": "70ddb1f5-b353-4324-3546-7e747bf68203",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "offer-card_title": {
+   "id": "c03a0b4d-fc15-be66-97de-237755f66c9c",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "text-display-xs": {
+   "id": "fa70cb9b-c945-327d-fa02-adbb9959e772",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "notfound_caption": {
+   "id": "d07f7d41-28d6-bf1a-cc55-7e743f74d254",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "offices-faq_title": {
+   "id": "d7630410-543e-a29d-1d3f-f9fb1bb366ee",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "events-team_title": {
+   "id": "0c226b52-d75f-4322-c76c-d071eee12ac5",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "offices-banner_title": {
+   "id": "04de20bf-96d8-079b-f29d-44a683817191",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "bento-card_figure": {
+   "id": "479b99cc-ecae-68e9-611d-b19b98aab1d6",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "space-price_value": {
+   "id": "063ba421-fba6-97dd-2ce1-ac1425c646c9",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "space-subtitle": {
+   "id": "8d297ee0-eda5-20d2-ea74-7c6ff211285f",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "venue-room_toggle": {
+   "id": "5dffcad8-0598-eadc-f0e0-bff064d38dcd",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "formula_title": {
+   "id": "0ba3e6c0-289a-289e-2c2b-804ba83d01b9",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "post-faq_title": {
+   "id": "d883d9b1-d497-591e-9f09-507f82301215",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "events-hero_title": {
+   "id": "69250acb-3f75-c125-8c80-5b7732dede5a",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "venue-quote_title": {
+   "id": "6f18eea4-662d-dd66-cdef-215786d1901f",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "notfound_subtitle": {
+   "id": "a091c9a4-f3e3-0f9a-bb2c-c27b8f00ad56",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "offices-subtitle": {
+   "id": "a3906a99-1cd3-0e7c-4759-b8d5850c7abc",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "fact_value": {
+   "id": "e59075d3-dc90-81c3-4ed6-a29a60d54f0f",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "events-eyebrow": {
+   "id": "3601eb91-7306-39c1-3fde-ad01d4165d4f",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "formula-compare_title": {
+   "id": "fee6d5d1-84c5-f0a7-8c12-dc17251f53df",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "reviews-story_quote": {
+   "id": "bd352e20-0af5-5881-3bda-cc5276f7fcdf",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "map-module_title": {
+   "id": "a51f652b-4b32-6082-44c7-c004735990ed",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "offices-cta-card_title": {
+   "id": "0c484dfd-bf85-b92f-ff93-e5f676c8b71e",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "map-module_group": {
+   "id": "9de660a7-7cf6-b3b4-6ba3-e53bbb2aabd2",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "offices-perk_title": {
+   "id": "51e8d018-12b5-2ae9-89f6-8b8817962316",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "text-display-m": {
+   "id": "5288b1f7-d0f8-b38f-01fb-1ab2b3436ec6",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "space-hero_title": {
+   "id": "a5c87f94-0c15-48ea-2709-678053b76241",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "space-post_title": {
+   "id": "dfb3ef99-3afd-25aa-9f20-64a89e47fe2c",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "reviews-network_score": {
+   "id": "8269bbea-04e5-9165-3452-85d2af74a8e8",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "offices-price_value": {
+   "id": "813f4281-0444-5b4e-c320-7234b8da151d",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "h1": {
+   "id": "default-h1",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "h2": {
+   "id": "default-h2",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "space-card_city": {
+   "id": "8f0b6c33-e0ac-7a64-62d3-b4afbbc544d5",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "offices-hero_title": {
+   "id": "dff451b2-ba73-eb3c-d7c9-a2d398333dac",
+   "line-height": {
+    "main": "1.25"
+   }
+  },
+  "h3": {
+   "id": "default-h3",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "space-display-m": {
+   "id": "0a9f5441-96c5-1ba7-a5a8-197132d8cb41",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "h4": {
+   "id": "default-h4",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "space-hero_eyebrow": {
+   "id": "ddb2c1b4-e5d9-b0c3-b498-acefa69263e8",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "contact-call_number": {
+   "id": "3f7606d2-0daa-397c-f19e-4641ea58411b",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "h5": {
+   "id": "default-h5",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "events-host_name": {
+   "id": "c0ed48e1-679c-dbdb-8842-3295bbc4c79d",
+   "line-height": {
+    "main": "1.15"
+   }
+  },
+  "reviews-network_label": {
+   "id": "71e8811b-62c5-0d30-6774-9417e93a5143",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "blog-featured_title": {
+   "id": "92d95824-99ef-4915-9458-44416b2e6bb7",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "offices-story_quote": {
+   "id": "fc296820-5a03-3b8f-87a9-d011624916d1",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "h6": {
+   "id": "default-h6",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "footer_col-title": {
+   "id": "a39cc5b1-e7f1-9a4e-a1b2-db51268d3c19",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "offices-compare_name": {
+   "id": "be39e1d0-2933-c695-f317-01ee99c568b2",
+   "line-height": {
+    "main": "1.35"
+   }
+  },
+  "offices-eyebrow": {
+   "id": "f0de2d01-4367-1cac-f48f-3514aff06c38",
+   "line-height": {
+    "main": "1.4"
+   }
+  },
+  "text-display-card": {
+   "id": "9918cf52-7bdc-2060-e826-2168882338a9",
+   "line-height": {
+    "main": "1.3"
+   }
+  },
+  "post-spaces_title": {
+   "line-height": {
+    "main": "1.3"
+   },
+   "note": "valeur lue sur la page publiée"
+  },
+  "host-card_title": {
+   "line-height": {
+    "main": "1.35"
+   },
+   "note": "valeur lue sur la page publiée"
+  },
+  "events-rating_value": {
+   "line-height": {
+    "main": "?"
+   },
+   "note": "valeur lue sur la page publiée"
+  },
+  "text-display-l": {
+   "line-height": {
+    "main": "1.25"
+   },
+   "note": "valeur lue sur la page publiée"
+  },
+  "bento-card_figure.is-large (combo)": {
+   "id": "bc602410-d089-5563-1f41-3335b2ffa176",
+   "line-height": {
+    "main": "1.25"
+   }
+  }
+ }
+}

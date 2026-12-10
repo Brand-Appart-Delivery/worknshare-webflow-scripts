@@ -5,3 +5,15 @@
 .w-dyn-empty:empty {
   display: none;
 }
+
+// Blocs ajoutés au sommaire (FAQ d'article…) dont la liste CMS n'a aucun
+// élément : on masque tout le bloc, titre compris (toc.js les ignore aussi)
+[data-toc-include]:has(.w-dyn-list):not(:has(.w-dyn-item)) {
+  display: none;
+}
+
+// Pastilles (composant Webflow « Label ») dont le texte vient d'un champ CMS
+// vide : seule l'icône resterait (ex. nombre de postes non renseigné)
+[data-wf--label--variant]:not(:has(> span:not([aria-hidden]):not(:empty))) {
+  display: none;
+}

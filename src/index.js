@@ -30,6 +30,7 @@ import { initBentoReveal } from "./animations/bento-reveal.js";
 import { initStars } from "./animations/stars.js";
 import { initRatings } from "./components/rating.js";
 import { initDates } from "./content/dates.js";
+import { initElision } from "./content/elision.js";
 import { initCookies } from "./components/cookies.js";
 import { initWiden } from "./animations/widen.js";
 import { initExpand } from "./animations/expand.js";
@@ -91,6 +92,7 @@ onReady(() => {
   initLangSelects(); // footer : sélecteur de langue (liste Webflow -> menu)
   initContactFloat(); // footer : bouton flottant de contact, visible après le hero
   initDates(); // dates CMS en français (« 23 septembre 2024 »)
+  initElision(); // « Près d’Antony » (élision devant un nom de ville)
   initCollapses();
   initTocs(); // sommaires (article, pages légales) : avant les animations
   initCmsIcons(); // icône des pastilles CMS [data-ico] (ex. Pictogramme des Services)

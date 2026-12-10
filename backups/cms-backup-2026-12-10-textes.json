@@ -1,0 +1,1778 @@
+{
+ "date": "2026-12-10",
+ "sujet": "textes : chapô répété (Articles), avis EN anonymisés (Avis), prénoms hôtes EN (Hôtes)",
+ "site_id": "6ae871211732c36f025d09e1",
+ "locales": {
+  "fr": "6ae9130c9b633fa64cb835c2",
+  "en": "6aeb5d9ef4c99dd494ea722f"
+ },
+ "collections": {
+  "articles": {
+   "id": "6ae9133c7643fed11d3c8994",
+   "items": [
+    {
+     "id": "6ae92b958f94fea435f3f6aa",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:40.202Z",
+     "createdOn": "2026-11-04T16:30:24.483Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "At Work & Share, our flexible office, coworking and event spaces are not just places to work. They are real living spaces, where conversations, encounters and conviviality set the pace of everyday life.",
+      "extrait": "At Work & Share, our flexible office, coworking and event spaces are not just places to work. They are real living spaces, where conversations, encounters and conviviality…",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a82",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a82_b00b97b0-6aeb4ade01f2f5a9e5ded684_blog-workshare-groupe-studiofalour.webp",
+       "alt": "Coworking Managers: the heart and soul of our Work & Share spaces!"
+      },
+      "legende-de-l-image": null,
+      "corps": "<figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de2d0be24986a15d48b_6aeb4ade6956313d26ab5104_blog-workshare-groupe-studiofalour-5-6-1-scaled.jpeg\" alt=\"Coworking Managers: the heart and soul of our Work &amp; Share spaces!\"></div></figure><p>At Work &amp; Share, our flexible office, coworking and event spaces are not just places to work. They are real living spaces, where conversations, encounters and conviviality set the pace of everyday life. And if this unique atmosphere exists, it is largely thanks to an outstanding team: our Coworking Managers.</p><p>Always there, always ready to listen, they look after our residents’ wellbeing, make their day-to-day run smoothly and build a true community. But do you really know what their role involves and everything they do to make our spaces so pleasant?</p><h2>Ambassadors of conviviality</h2><p>As soon as you walk through the door of a Work &amp; Share space, they are the ones who greet you with a smile. Their mission? To make every resident feel at home from day one. A word of welcome, a shared coffee, a story swapped… All these little touches create a warm and caring atmosphere.</p><p>Our Coworking Managers orchestrate life together: they encourage conversations, spark encounters and bring that friendly energy that makes all the difference.</p><h2>Guardians of smooth running</h2><p>Every day, our Coworking Managers make sure everything runs like clockwork. Room bookings, office management, rapid response to technical issues, welcoming new residents… Their goal is simple: to give our community a work environment where everything is designed around them.</p><p>Have a specific request? An urgent need? They are there, responsive and always ready to find a solution.</p><h2>Creators of experiences and unforgettable moments</h2><p>At Work &amp; Share, we believe a flexible office space is not just a place to put down your laptop. It is a place where people share, talk and build connections. And our Coworking Managers understand that perfectly!</p><p>They are the ones who come up with and organise a whole range of events to bring the community to life:</p><p>🍳 Friendly breakfasts to start the day right</p><p>🍹 Festive afterworks to unwind after work</p><p>🎤 Inspiring talks to learn and grow</p><p>🧘‍♀️ Wellbeing workshops to take care of yourself</p><p>And much more!</p><p>These shared moments aim to turn our spaces into truly vibrant communities.</p><h2>Customer satisfaction experts</h2><p>Our Coworking Managers are true service perfectionists. Nothing escapes them: from the Wi-Fi working properly to the quality of the coffee, the atmosphere of the spaces and smooth bookings. Their mission? To make sure every detail contributes to a seamless, pleasant experience, by highlighting our offers and services so they best meet our residents’ needs.</p><p>But their role doesn’t stop there. Always listening, they gather residents’ feedback, identify what can be improved and pass on suggestions to constantly enrich the Work &amp; Share experience. Every comment counts, every idea is considered, because our ambition is simple: to make our spaces evolve with and for our community.</p><h2>Much more than managers: pillars of Work &amp; Share</h2><p>Our Coworking Managers are not just organisers or everyday facilitators. They embody the Work &amp; Share spirit every day: kindness, conviviality and a family spirit.</p><p>Thanks to their commitment and passion, our spaces come to life and become much more than places to work: they are true professional havens, where people enjoy coming every day — to work, of course, but also to talk, laugh, share and grow together.</p><p>So next time you bump into one of our Coworking Managers in our spaces, don’t hesitate to say hello, share a coffee or ask them a question!</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-04-08T15:43:47.000Z",
+      "temps-de-lecture-min": 4,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Coworking Managers: the heart of Work & Share spaces",
+      "seo-description": "At Work & Share, our spaces are real places to live and work. Meet the Coworking Managers who bring them to life every day.",
+      "name": "Coworking Managers: the heart and soul of our Work & Share spaces!",
+      "slug": "les-coworking-managers-lame-de-work-share"
+     }
+    },
+    {
+     "id": "6aeb4f00f162adaa0ec33283",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-05T16:02:19.381Z",
+     "lastUpdated": "2026-11-05T15:53:28.143Z",
+     "createdOn": "2026-11-04T16:30:24.482Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Looking for a place to host your next business event?",
+      "extrait": "Meeting, seminar, executive committee, kick-off, afterwork or cocktail party: Work & Share’s modular spaces adapt to all your business events.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a69",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a69_ae7a8d37-6aeb4ae1d555a9c075d06bc9_blog-se-1.webp",
+       "alt": "Host your business events with Work & Share"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>Looking for a place to host your next business event? At Work &amp; Share, we welcome you to our <strong>friendly, hospitable event venues</strong> for all <a href=\"/en/evenementiel\"><strong>your business events</strong></a>.</p><p>Meeting, company seminar, executive committee, kick-off, afterwork, study day or cocktail party: <strong>our modular spaces adapt to all your needs.</strong></p><h2>A dedicated team for tailored support</h2><p>We provide a <strong>dedicated team</strong> to support you from planning through to delivery of your event.</p><p>Entrust us with your project and enjoy <strong>tailor-made support from our team</strong> of event professionals.</p><p>We guarantee a <strong>fast response</strong>: receive a detailed quote within two hours of your request.</p><h2>Fully equipped, modular spaces</h2><p>Our spaces are fully equipped and can <strong>host up to 800 people</strong>. They are entirely modular and offer maximum flexibility.</p><p>You can also enjoy our <strong>outdoor spaces</strong>, available for private hire for cocktail parties and afterworks.</p><h2>A turnkey event offer</h2><p>At Work &amp; Share, we offer <strong>a turnkey package</strong>, in strategic locations that are easy to reach by public transport.</p><p>To delight your guests, we have <strong>a wide range of catering options</strong> to suit every budget, including breakfasts, lunches in various formats, cocktails and coffee breaks throughout the day.</p><h2>Choose quality equipment</h2><p>To make your events a success, our meeting rooms are <strong>equipped with video conferencing systems, high-speed Wi-Fi, projection screens, microphones…</strong> This equipment is at your disposal to make your meetings productive and interactive.</p><h2>Flexible solutions, accessible to all</h2><p>Our meeting rooms can be <strong>booked by the hour, half day or full day</strong>, giving you great flexibility for one-off or longer events.</p><p>When you book a meeting room in one of our Work &amp; Share spaces, you also get <strong>full access to all our shared areas</strong>: relaxation and social areas, terraces and gardens.</p><h2>Innovative services for memorable events</h2><p>At Work &amp; Share, we love adding special touches for our clients to make your events unique.</p><p>Discover our <strong>Creative Box</strong> to spark your teams’ creativity, and our <strong>Unlimited Bar</strong>, ideal for productive meetings with a treat.</p><h2>Ready to host your next event at Work &amp; Share?</h2><p><a href=\"/en/nous-contacter\">Contact us</a> today and let us bring your ideas to life!</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4efef162adaa0ec33159_6aeb4ae1f5a10d676c6f9889_blog-ok6-1-scaled.jpeg\" alt=\"Host your business events with Work &amp; Share\"></div></figure>",
+      "rubrique": "6ae913e99a2a76a53ebef3b5",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-09-23T16:27:49.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43b"
+      ],
+      "seo-titre": "Host your business events with Work & Share - Work & Share",
+      "seo-description": "Meeting, seminar, executive committee, kick-off, afterwork or cocktail party: Work & Share’s modular spaces adapt to all your business events.",
+      "name": "Host your business events with Work & Share",
+      "slug": "organisez-vos-evenements-professionnels-avec-work-share"
+     }
+    },
+    {
+     "id": "6aeb4ead4338353afd6c9067",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-22T21:47:08.962Z",
+     "lastUpdated": "2026-11-22T21:41:43.474Z",
+     "createdOn": "2026-11-04T16:30:24.482Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "At Work & Share, every space has its own story. Yet they all share the soul that turns our flexible office, coworking and event spaces into real living spaces.",
+      "extrait": "At Work & Share, every space has its own story. Yet they all share the soul that turns our flexible office, coworking and event spaces into real living spaces.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a60",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a60_d6c1dda6-6aeb4ae0854384bb2eef161c_blog-0m5a5156.webp",
+       "alt": "Discover how Work & Share spaces are designed"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>At Work &amp; Share, every space has its own story. Yet they all share the soul that turns our flexible office, coworking and event spaces into real living spaces.</p><p>We make it a point of honour for our residents to feel at home, by creating warm environments where conviviality and wellbeing are at the heart of every detail.</p><h2>A warm, friendly atmosphere</h2><p>To decorate our spaces, we choose warm colours that create a pleasant atmosphere. We are committed to offering an environment where everyone feels at ease, whether for an intense working day or a moment of relaxation between two meetings.</p><h2>Living spaces designed to bring people together</h2><p>All our Work &amp; Share spaces are designed and imagined to encourage interaction and sharing.</p><p>At the heart of our spaces, you’ll find a large, fully equipped Bistrot, where our residents meet for lunch, share a coffee or simply chat in an informal setting.</p><p>The Bistrot is like the village square, where our community gathers, especially during the community events our Coworking Managers organise twice a month.</p><p>This is also where the Coworking Managers’ office is located, at the heart of the community, which keeps them close to clients.</p><p>Relaxation areas with comfortable sofas, books and board games are also scattered throughout our spaces, giving everyone the chance to take a break at any time of the day.</p><h2>Workspaces suited to every need</h2><p>Our private offices are designed to meet teams’ needs, laid out to accommodate from 2 to around ten people. These offices provide a calm, comfortable environment for companies of all sizes that want their own workspace.</p><p>All our Work &amp; Share spaces also have a hot-desking area, perfect for working in peace while enjoying a less formal setting than a traditional office.</p><h2>A solution for every meeting!</h2><p>Need some privacy for a video call or phone call without disturbing your colleagues? Our phone booths are available throughout our spaces.</p><p>A meeting for 2 to 50 people coming up in the next few days? Book one of our meeting rooms now.</p><p>Far from traditional white-walled meeting rooms, Work &amp; Share meeting rooms, also decorated in warm, friendly colours, guarantee you a productive session.</p><h2>Curious to see what our Work &amp; Share spaces look like?</h2><p>Explore our locations with the virtual tours available on each of our space pages or, better still, <a href=\"/en/nous-contacter\">contact us</a> to arrange a visit with our team!</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-10-23T15:27:08.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "How Work & Share spaces are designed",
+      "seo-description": "Private offices, relaxation areas, meeting rooms: discover how Work & Share spaces are designed for our members’ wellbeing and productivity.",
+      "name": "Discover how Work & Share spaces are designed",
+      "slug": "comment-sont-concus-les-espaces-work-share"
+     }
+    },
+    {
+     "id": "6aeb4e7af162adaa0ec300f2",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:40.253Z",
+     "createdOn": "2026-11-04T16:30:24.481Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "The office real estate market in Île-de-France saw a notable shift in the first quarter of 2024, with immediately available supply continuing to grow and exceeding 4.5 million m².",
+      "extrait": "The office real estate market in Île-de-France saw a notable shift in the first quarter of 2024, with immediately available supply continuing to grow and exceeding 4.5 million m²…",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a5a",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a5a_288b1acc-6aeb4adf83409c72e9578f87_blog-dsc-2916-1.webp",
+       "alt": "Coworking opportunities in the office real estate market"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>The office real estate market in Île-de-France saw a notable shift in the first quarter of 2024, with immediately available supply continuing to grow and exceeding 4.5 million m². This unprecedented situation reveals contrasting dynamics between the region’s sub-markets.</p><h2>A two-speed market: central Paris and Neuilly vs. the Paris suburbs</h2><p>Two distinct segments clearly emerge:</p><p><strong>Central Paris and Neuilly</strong>: These areas are very dynamic, with extremely low vacancy rates (2% in the Central Business District, &lt;4% in Neuilly). Transaction volume rose by 50% between Q1 2023 and Q1 2024, showing sustained demand despite limited supply. Available properties in these markets turn over quickly, often within a few months.</p><p><strong>Inner and outer Paris suburbs</strong>: These areas, notably the northern inner suburbs (Saint-Ouen, Saint-Denis, Aubervilliers, Pantin) and the Greater La Défense area (Puteaux, Courbevoie, Nanterre, Rueil, Colombes), suffer from oversupply. With high vacancy rates of 20% and 19% respectively, these markets have seen transaction volumes fall — by 20% in the inner suburbs and 60% in the outer suburbs between Q1 2023 and Q1 2024. La Défense itself, despite vacancy falling to 14%, saw transactions drop by 50% over the same period.</p><p>The southern inner suburbs, including towns such as Montrouge, Ivry, Arcueil, Bagneux and Châtillon, also saw vacancy rise, reaching 14% in Q1 2024 against a regional average of 8%.</p><p>These figures, from Cushman &amp; Wakefield’s Marketbeat report for Q1 2024, illustrate the challenges facing the office real estate market in Île-de-France.</p><h2>Flexible offices: a response suited to a changing market</h2><p>Faced with these challenges, <strong>Work &amp; Share</strong> is positioning itself as a key player in developing <strong>flexible office</strong> solutions. With an overall occupancy rate above 85%, we firmly believe our model is relevant to revitalising the market. Flexible offices provide an agile response to companies’ changing needs, especially in a market marked by high vacancy rates and oversupply.</p><p>By working closely with property owners, Work &amp; Share aims to turn these vacant spaces into dynamic, attractive work environments. Our partnerships with landlords are key to boosting the marketing of their properties, by offering flexible solutions suited to a new generation of professionals and companies.</p><h2>The advantages of coworking when the market has excess capacity</h2><p>Coworking spaces and flexible offices offer many advantages in the current context:</p><p><strong>Flexibility and agility</strong>: Companies can adjust their workspace as their needs change, which is crucial in times of economic uncertainty.</p><p><strong>Lower costs</strong>: By opting for flexible solutions, companies can reduce capital expenditure while accessing quality facilities.</p><p><strong>Fostering innovation</strong>: Coworking environments encourage encounters and synergies between professionals from different backgrounds, stimulating innovation and creativity.</p><p><strong>A better user experience</strong>: Modern, well-equipped spaces help improve employee wellbeing, a key factor in attracting and retaining talent.</p><h2>Work &amp; Share’s commitment to the future of work in Île-de-France</h2><p>With a wide offering in the Hauts-de-Seine and beyond, Work &amp; Share is committed to making flexible offices accessible across Greater Paris. We are in discussion with many owners to develop spaces that meet companies’ current needs while revitalising under-used areas.</p><p><strong>Do you own an office building? Or are you a company looking for a flexible workspace?</strong> <a href=\"/en/nous-contacter\">Contact us</a> to explore how we can help you make the most of your spaces and offer modern, flexible work solutions.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3af",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-11-20T10:03:23.000Z",
+      "temps-de-lecture-min": 4,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae9280a7a97882afbb974d3",
+       "6ae927aab71194d345adc441",
+       "6ae927aab71194d345adc43d"
+      ],
+      "seo-titre": "Paris region office market: coworking opportunities",
+      "seo-description": "In Q1 2024, available office space in the Paris region topped 4.5 million m². What opportunities does this create for coworking?",
+      "name": "Coworking opportunities in the office real estate market",
+      "slug": "analyse-du-marche-de-limmobilier-de-bureaux-en-ile-de-france-quelles-opportunites-pour-le-monde-du-coworking"
+     }
+    },
+    {
+     "id": "6aeb4e34c1b4270aa6ed326c",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:40.259Z",
+     "createdOn": "2026-11-04T16:30:24.481Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "At Work & Share, we know that a good work environment isn’t just about high-performance tools like fast Wi-Fi or an ergonomic chair.",
+      "extrait": "At Work & Share, we know that a good work environment isn’t just about high-performance tools like fast Wi-Fi or an ergonomic chair.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a63",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a63_a2436a1a-6aeb4ade28bbf205fb1cc1c3_blog-image-2025-02-12t163425-614.webp",
+       "alt": "Boost your productivity with the right work environment"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>At <a href=\"/en\">Work &amp; Share</a>, we know that a good work environment isn’t just about high-performance tools like fast Wi-Fi or an ergonomic chair. What really makes the difference is the atmosphere of the place, the little details that make your day run more smoothly and the positive energy that motivates you every day.</p><h3>Bright spaces and warm décor for a pleasant atmosphere</h3><p>At Work &amp; Share, we believe natural light and a well-designed setting are essential to start the day right. Our coworking spaces are designed to be bright and welcoming. The warm décor of each space is designed to create an atmosphere that encourages creativity and productivity. From the morning onwards, you’ll be in a setting that boosts your motivation at work.</p><h3>Soundproof phone booths for important calls without interruption</h3><p>In a lively coworking environment, it can be hard to find a quiet place for an important call. That’s why we have installed soundproof phone booths. These small private cabins let you talk in peace, undisturbed by background noise. Ideal for your business calls or video conferences!</p><h3>Fully equipped meeting rooms for successful brainstorming</h3><p>To make sure your meetings run in the best conditions, our meeting rooms are equipped with everything you need. You’ll find screens to project your presentations, video conferencing systems, whiteboards for your brainstorming sessions and everything you need for effective presentations.</p><h3>Terraces and outdoor spaces for a breath of fresh air</h3><p>Wellbeing at work also means restorative breaks. Our terraces and outdoor spaces let you step outside for some fresh air and recharge. A short break in the sun can make all the difference to recharge your batteries and get back on track. These outdoor spaces are perfect for a relaxing break or an informal chat with your colleagues or other residents.</p><h3>Friendly spaces to encourage exchange and collaboration</h3><p>A spirit of conviviality is at the heart of our approach. At Work &amp; Share, we have created relaxation areas and bistros where you can chat over a coffee or share an informal moment with your colleagues. These spaces are designed to create a social, collaborative atmosphere that helps residents build connections and synergies.</p><h3>Creative rooms to stimulate innovation and team productivity</h3><p>Finally, to encourage creativity and new ideas, we have creative rooms suited to brainstorming sessions or teamwork. These spaces are designed to help you rethink the way you collaborate and bring out the best ideas. They are perfect for fostering innovation within your team.</p><h2>A work environment that boosts productivity and wellbeing</h2><p>An optimal work environment isn’t limited to a functional space. At Work &amp; Share, we have created coworking and collaborative workspaces where people feel good and every day is more enjoyable. The goal is to give you a setting that keeps you motivated throughout the day while increasing your productivity.</p><h2>Why choose Work &amp; Share?</h2><p>If you’re looking for a flexible workspace suited to your professional needs and your way of working, we invite you to try the Work &amp; Share experience. Discover our different coworking spaces and find your new favourite place to work, collaborate and share.</p><p>Come and discover our <a href=\"/en\">workspaces in Paris and Île-de-France</a>.</p><p>Whether you’re a freelancer, an entrepreneur or part of a team, Work &amp; Share offers you a flexible solution for working in an inspiring and productive setting.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4e33c1b4270aa6ed31c4_6aeb4ade28bbf205fb1cc1d8_blog-image-2025-02-12t163739-276.jpeg\" alt=\"Boost your productivity with the right work environment\"></div></figure>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-02-12T15:38:04.000Z",
+      "temps-de-lecture-min": 4,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Boost your productivity with the right work environment",
+      "seo-description": "A good work environment is about more than fast Wi-Fi or an ergonomic chair. Our tips for working better and getting more done.",
+      "name": "Boost your productivity with the right work environment",
+      "slug": "boostez-votre-productivite-avec-un-environnement-de-travail-adapte-chez-work-share"
+     }
+    },
+    {
+     "id": "6aeb4f3f03f131575d4c7525",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:40.317Z",
+     "createdOn": "2026-11-04T16:30:24.480Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "In a constantly changing professional world, finding a work environment that adapts to your specific needs and supports your productivity is essential.",
+      "extrait": "In a constantly changing professional world, finding a work environment that adapts to your specific needs and supports your productivity is essential.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a85",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a85_fb91b276-6aeb4ae4d555a9c075d06cec_blog-bp-2-1.webp",
+       "alt": "Transform your working day with Work & Share"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>In a constantly changing professional world, finding a work environment that adapts to your specific needs and supports your productivity is essential.</p><p>That is exactly what we offer at Work &amp; Share, with our network of around ten spaces offering 30,000 m² of flexible offices, coworking spaces and event venues in Île-de-France.</p><h2>Work &amp; Share in a nutshell</h2><p>Work &amp; Share is first and foremost a dynamic team of 45 passionate people, fully dedicated to creating work environments as unique as the companies that use them.</p><p>Our purpose is to offer our resident clients flexible, welcoming spaces designed to maximise productivity while supporting users’ wellbeing.</p><p>Here is what sets Work &amp; Share apart:</p><ul><li><strong>Flexible, welcoming workspaces:</strong> Our spaces are designed to adapt to every setup, whether you are a small team or a mid-sized company looking to grow.</li><li><strong>Turnkey offers:</strong> Everything is designed so you can focus solely on your business. From high-speed Wi-Fi to organising events, Work &amp; Share takes care of everything.</li><li><strong>Event services:</strong> Host your meetings, company seminars or any other event in a pleasant, professional setting.</li><li><strong>A presence across Île-de-France:</strong> With 12 strategically located spaces in Paris and the inner and outer suburbs, Work &amp; Share is easy to reach via the Île-de-France transport network.</li></ul><h2>Discover our private offices</h2><p>Work &amp; Share offers private offices that are an ideal solution for teams of 2 people or more. With these offices, you get 24/7 access to all our spaces, so you can work on your own schedule, without any restrictions.</p><p>Private offices also include a range of benefits that make all the difference:</p><ul><li><strong>High-speed Wi-Fi:</strong> For maximum, uninterrupted productivity.</li><li><strong>Access to shared areas:</strong> Enjoy the bistro, meeting rooms, relaxation areas, phone booths, as well as terraces and gardens for your breaks or moments of focus.</li><li><strong>Monthly networking events:</strong> Two events a month are organised to encourage exchange and networking between residents.</li></ul><h2>Why choose Work &amp; Share?</h2><p>Choosing your offices at Work &amp; Share means you can count on personalised support and a range of quality services.</p><ul><li><strong>Two Coworking &amp; Event Managers per space:</strong> Each space is run day to day by two Coworking and Event Managers, dedicated to looking after the space and the residents’ wellbeing.</li><li><strong>A dedicated sales team:</strong> Our sales team helps you find the ideal office, based on your specific needs and business goals.</li></ul><h2>Contact Work &amp; Share</h2><p>If you are looking for a workspace where productivity and wellbeing go hand in hand, Work &amp; Share is the perfect choice. The sales team is here to guide you and help you find the space that meets all your requirements.</p><p>Don’t wait any longer to transform your working life. <a href=\"/en/nous-contacter\">Contact Work &amp; Share</a> today and discover a work environment that will help you reach new heights.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-09-23T15:42:59.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Transform your working day with Work & Share",
+      "seo-description": "In a constantly changing professional world, finding a work environment that adapts to your specific needs and supports your productivity is essential.",
+      "name": "Transform your working day with Work & Share",
+      "slug": "decouvrir-work-share"
+     }
+    },
+    {
+     "id": "6aeb4e7af162adaa0ec300f0",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:40.324Z",
+     "createdOn": "2026-11-04T16:30:24.480Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "The term coworking has become unavoidable in the professional world. However, its standard definition remains limited.",
+      "extrait": "The term coworking has become unavoidable in the professional world. However, its standard definition remains limited.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a7c",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a7c_120fefb8-6aeb4adfeee7b8f1877789b3_blog-nic-6470.webp",
+       "alt": "Our vision of coworking: much more than a shared space"
+      },
+      "legende-de-l-image": null,
+      "corps": "<figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4e7af162adaa0ec300c6_6aeb4adf104f7b9d5995ad98_blog-nic-6470-scaled.jpeg\" alt=\"Our vision of coworking: much more than a shared space\"></div></figure><p>The term <em>coworking</em> has become unavoidable in the professional world. However, its standard definition remains limited. According to the dictionary, coworking boils down to: <em>“Independent professionals sharing the same workspace.”</em></p><p>At Work &amp; Share, we see things differently. Since 2017, we have set out to redefine this concept by adding a human, collaborative dimension that is essential to our vision. Our tagline? <strong>“Welcome to the guesthouse for entrepreneurs.”</strong></p><h2>A vision that goes beyond functionality</h2><p>This definition, imagined when Work &amp; Share was founded, reflects the experience we want to offer our clients. Here are the pillars of this approach:</p><h3>A warm, welcoming setting</h3><p>Our spaces are designed to foster a sense of belonging. We make it a point of honour to create a friendly atmosphere that encourages collaboration and professional fulfilment.</p><h3>Human-scale spaces</h3><p>We favour environments where every client is known. This closeness lets us respond to everyone’s needs in a personal way, whether they are an entrepreneur, an SME or a freelancer.</p><h3>Know-how in service and hospitality</h3><p>Our Coworking Managers play a key role in the Work &amp; Share experience. They manage the spaces proactively and support our clients day to day, offering a tailored, responsive service.</p><h3>A close relationship with our residents</h3><p>One of the foundations of our approach is the relationship of trust we build with our clients. Our goal: to create the ideal conditions for them to focus on their business and their growth.</p><h3>A community of committed entrepreneurs</h3><p>Most of our residents are small and medium-sized businesses. We are proud to support them by offering a stimulating environment where they can develop their projects while enjoying rewarding exchanges within a dynamic community.</p><h2>A tagline that reflects our DNA</h2><p>Since 2017, <em>“Welcome to the guesthouse for entrepreneurs”</em> has become much more than a slogan: it’s a state of mind. This phrase reflects our values and our commitment to creating places where everyone feels welcomed, listened to and valued.</p><h2>Why choose Work &amp; Share?</h2><p>At Work &amp; Share, we are rethinking coworking to meet the expectations of modern companies:</p><p><strong>Ready-to-use spaces</strong>, flexible and functional, suited to every professional need.</p><p><strong>A turnkey service</strong>, allowing our clients to reduce their costs and focus on what matters.</p><p><strong>A community of committed professionals</strong>, offering unique networking and collaboration opportunities.</p><h2>A human experience at the heart of our mission</h2><p>We believe coworking is much more than a real estate solution: it is a human and professional experience, built on values of kindness, conviviality and performance.</p><p><a href=\"/en/nous-contacter\"><strong>Join us</strong></a> in one of our spaces and discover a new way of working: flexible, welcoming and focused on your success.</p><p><strong>Explore our spaces <a href=\"/en\">here</a></strong> and become part of the guesthouse for entrepreneurs.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-12-04T13:59:43.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Our vision of coworking: much more than a shared space",
+      "seo-description": "At Work & Share, coworking is a human experience: a warm setting, tailor-made services and an engaged community waiting for you.",
+      "name": "Our vision of coworking: much more than a shared space",
+      "slug": "notre-vision-du-coworking-bien-plus-quun-espace-partage"
+     }
+    },
+    {
+     "id": "6aeb4e7af162adaa0ec300ee",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:40.331Z",
+     "createdOn": "2026-11-04T16:30:24.480Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "At Work & Share, our mission is simple: to turn your working day into an experience that is both enjoyable and stimulating.",
+      "extrait": "At Work & Share, our mission is simple: to turn your working day into an experience that is both enjoyable and stimulating.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a76",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a76_6c5e6805-6aeb4ade1b6eed1cd030b6d2_blog-ok3-1.webp",
+       "alt": "The secret to conviviality at Work & Share: our shared spaces!"
+      },
+      "legende-de-l-image": null,
+      "corps": "<figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4e79f162adaa0ec3005d_6aeb4ade28bbf205fb1cc223_blog-ok3-1-scaled.jpeg\" alt=\"The secret to conviviality at Work &amp; Share: our shared spaces!\"></div></figure><p>At Work &amp; Share, our mission is simple: to turn your working day into an experience that is both enjoyable and stimulating. We believe work is not just an obligation, but an opportunity to thrive in a friendly, warm environment.</p><h2>Shared spaces designed for your wellbeing</h2><p>To make every working day something to savour, we have designed common areas that inspire comfort and relaxation. Whether for a quick break, an informal chat with a colleague or simply a change of scene between two projects, our shared spaces are designed to meet all your needs.</p><p><strong>Chill-out corner with comfy sofas</strong>: ideal for relaxing after an intense meeting or brainstorming in a laid-back atmosphere.</p><p><strong>Nap room</strong>: take time during the day to recharge your batteries in a space dedicated to calm.</p><p><strong>Cosy alcoves</strong>: tucked between offices, they offer an intimate setting for calls or private conversations.</p><h2>Unlimited access for our residents</h2><p>At Work &amp; Share, our shared spaces are open throughout the day. Whether you are a full-time resident or a hot-desker, these relaxation corners are there for you, with no limit on use. Enjoy them as much as you like and make your work environment a place of enjoyment and productivity.</p><h2>A warm atmosphere at the heart of our values</h2><p>The décor and layout of our spaces are not left to chance. Every detail is designed to create a welcoming atmosphere, with warm colours and friendly layouts. We want every shared space to make you look forward to coming to work, while strengthening ties with our community of entrepreneurs and professionals.</p><h2>Why choose Work &amp; Share?</h2><p>Beyond the shared spaces, Work &amp; Share stands out for its desire to create a guesthouse for entrepreneurs. Here, kindness, family spirit and conviviality aren’t just words: they are our values, embodied in each of our spaces.</p><h2>Want to discover our shared spaces and much more?</h2><p>Join us for a visit to one of our Work &amp; Share spaces and let yourself be won over by the charm of our places!</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4e79f162adaa0ec30061_6aeb4adf07157462989ab238_blog-image-2025-01-08t100831-006.jpeg\" alt=\"The secret to conviviality at Work &amp; Share: our shared spaces!\"></div></figure>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-01-08T09:09:19.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Conviviality at Work & Share: our shared spaces",
+      "seo-description": "At Work & Share, our mission is simple: to turn your working day into an experience that is both enjoyable and stimulating.",
+      "name": "The secret to conviviality at Work & Share: our shared spaces!",
+      "slug": "le-secret-de-la-convivialite-chez-work-share-nos-espaces-partages"
+     }
+    },
+    {
+     "id": "6aeb4e34c1b4270aa6ed326a",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-22T21:47:08.962Z",
+     "lastUpdated": "2026-11-22T21:42:46.734Z",
+     "createdOn": "2026-11-04T16:30:24.479Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Productivity at work isn’t just about good Wi-Fi and comfortable furniture. It also depends on the quality of the environment, smooth communication and the wellbeing of teams.",
+      "extrait": "Productivity at work isn’t just about good Wi-Fi and comfortable furniture. It also depends on the quality of the environment, smooth communication and the wellbeing of…",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a79",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a79_b696bf50-6aeb4add01f2f5a9e5ded66e_blog-image-2025-04-08t174605-979.webp",
+       "alt": "Work & Share: a work environment designed for productivity"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>Productivity at work isn’t just about good Wi-Fi and comfortable furniture. It also depends on the quality of the environment, smooth communication and the wellbeing of teams. At Work &amp; Share, we have designed our spaces to offer a stimulating work setting, where every detail helps optimise professionals’ efficiency and comfort.</p><p>Whether you’re deep in a project, meeting with your team or simply taking a break, our spaces are designed to adapt to every moment of your day. Discover how Work &amp; Share transforms the office experience to support performance and wellbeing.</p><h2>Spaces that support focus and efficiency</h2><p>A well-designed work environment helps maximise concentration and limit distractions. Our spaces offer several solutions suited to different ways of working:</p><p><strong>Bright, pleasant spaces</strong>: Natural light plays an essential role in wellbeing and motivation. Our spaces are designed to be as bright as possible, with warm, ergonomic layouts that create a pleasant working atmosphere.</p><p><strong>Offices for every need</strong>: Private offices, open-plan spaces, dedicated desks… Our solutions are designed to meet the expectations of freelancers and teams of all sizes.</p><p><strong>Soundproof phone booths</strong>: Business conversations sometimes require privacy and quiet. Our phone booths let you make calls undisturbed, while preserving other residents’ peace and quiet.</p><p><strong>Fully equipped meeting rooms</strong>: Whether for a brainstorm, a strategy meeting or a client presentation, our rooms have high-performance equipment: connected screens, video conferencing, whiteboards… Everything is in place to make meetings efficient and interactive.</p><h2>A work setting that encourages exchange and creativity</h2><p>Productivity also depends on collaboration and human interaction. Our spaces are designed to encourage informal exchanges and creativity, essential ingredients of dynamic, inspiring teamwork.</p><p><strong>Creative rooms for innovation</strong>: Some projects need a more stimulating setting. Our creative rooms are set up for workshops, co-creation sessions and brainstorming.</p><p><strong>Social spaces</strong>: Far from being somewhere you just pass through, Work &amp; Share offers real living spaces where residents can talk and share informal moments. Bistro, cosy lounges, relaxation corners… These places strengthen cohesion and help build professional connections in a friendly atmosphere.</p><p><strong>Outdoor spaces to recharge</strong>: Terraces and green spaces let you get some fresh air between meetings, work outdoors or simply take a break to come back refreshed.</p><h2>A turnkey approach for hassle-free days</h2><p>Being more productive also means being able to focus on your core business without worrying about logistics. At Work &amp; Share, we have designed our offers to give our residents maximum simplicity and comfort.</p><p><strong>Ready-to-use offices</strong>: Our spaces are fully equipped and operational from the day you arrive. Furniture, high-speed internet, maintenance… Everything is included so you can move in hassle-free.</p><p><strong>A tailored, responsive service</strong>: Our on-site teams make sure the spaces run smoothly and residents are satisfied. Booking a room at the last minute, flagging a specific need, organising an internal event… We’re here to support you every day.</p><p><strong>Total flexibility</strong>: Because companies’ needs change, we offer suitable solutions on flexible terms, so you can easily adjust your floor area or the services included.</p><h2>An environment where you feel good</h2><p>A workspace shouldn’t just be functional: it should also be a place you enjoy coming to every day. At Work &amp; Share, we make it a point of honour to create a warm, welcoming atmosphere where everyone can work at their own pace in an inspiring setting.</p><p>Our residents say so themselves: beyond the offices and services, what makes the difference is the energy of the place, the kindness of our community and the attention to detail. Because a good work environment isn’t measured only in square metres, but also in quality of life.</p><h2>Come and discover the Work &amp; Share experience</h2><p>Whether you’re looking for a flexible office, a lively coworking space or an inspiring setting for your teams, our spaces are designed to give you a smooth, enjoyable work experience. Come and try Work &amp; Share and find the setting that suits you.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-04-08T15:47:59.000Z",
+      "temps-de-lecture-min": 4,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "A work environment designed for productivity",
+      "seo-description": "Productivity isn’t just about good Wi-Fi and comfy furniture: the quality of the environment, smooth communication and wellbeing matter too.",
+      "name": "Work & Share: a work environment designed for productivity",
+      "slug": "un-environnement-de-travail-pense-pour-la-productivite-lexperience-work-share"
+     }
+    },
+    {
+     "id": "6ae92b958f94fea435f3f6a8",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:40.363Z",
+     "createdOn": "2026-11-04T16:30:24.479Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "A company event in summer is the perfect opportunity to strengthen bonds, celebrate successes and create memories.",
+      "extrait": "A company event in summer is the perfect opportunity to strengthen bonds, celebrate successes and create memories.",
+      "image-principale": {
+       "fileId": "6aeca6785aab0077d6b35ada",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6785aab0077d6b35ada_a6cc8b22-6aeb4a753adb42d8240b2a2e_blog-work-share-colombes-02212022-1.webp",
+       "alt": "Host an unforgettable company Summer Party at Work & Share"
+      },
+      "legende-de-l-image": null,
+      "corps": "<h2>Why host a Summer Party in one of our flexible office, coworking and event spaces?</h2><p>A <strong><a href=\"/en/evenementiel\">company event</a> in summer</strong> is the perfect opportunity to strengthen bonds, celebrate successes and create memories. At Work &amp; Share, we offer <strong>spaces available for private hire</strong>, perfect for an afterwork, an open-air cocktail party or a garden party with colleagues.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de2d0be24986a15d47e_6aeb4a75ecc5e1545c5436ca_blog-work-share-colombes-02212022-161042-13-scaled.jpeg\" alt=\"Host an unforgettable company Summer Party at Work &amp; Share\"></div></figure><h2>🌇 Step 1: choose the ideal venue for your Summer Party</h2><p>Our <strong>event spaces</strong> include green rooftops, modern terraces and warm, well-equipped venues bathed in light. Accessible, modular and friendly, they adapt to <strong>all kinds of business events</strong>: company parties, team building, team anniversaries…</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de3d0be24986a15d492_6aeb4a7684fe4225fc55796b_blog-image-2025-05-13t140659-966.jpeg\" alt=\"Host an unforgettable company Summer Party at Work &amp; Share\"></div></figure><h2>🍴 Step 2: offer a tasty summer menu</h2><p>Barbecue, finger-food dinner, fresh buffet or vegetarian menu: our catering partners offer <strong>tailor-made packages to suit your needs</strong> and all dietary requirements. And for a fun touch: cocktail bar, homemade lemonades or vitamin-packed smoothies!</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de3d0be24986a15d48f_6aeb4a7701f2f5a9e5de953d_blog-image-2025-05-13t140746-781.jpeg\" alt=\"Host an unforgettable company Summer Party at Work &amp; Share\"></div></figure><h2>🎊 Step 3: add entertainment to liven things up</h2><p>To make your Summer Party unforgettable, think about <strong>original entertainment</strong>: DJ set, photo booth, karaoke, giant wooden games, creative workshops… We’ll help you choose the best activities for your team.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de3d0be24986a15d497_6aeb4a77242e33c467181a6b_blog-image-2025-05-13t140905-905.jpeg\" alt=\"Host an unforgettable company Summer Party at Work &amp; Share\"></div></figure><h2>🧘 Step 4: hand over the organisation and enjoy the moment</h2><p>Our team handles all the logistics of your event: set-up, coordination, running order and more. <strong>You enjoy, we take care of the rest.</strong></p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de2d0be24986a15d485_6aeb4a77a13b4259d621f460_blog-image-2025-05-13t141009-906.jpeg\" alt=\"Host an unforgettable company Summer Party at Work &amp; Share\"></div></figure><h2>📅 Step 5: book your Summer Party before it’s too late</h2><p>Summer is a very busy period. To be sure of getting the venue and date you want, <strong>don’t wait to <a href=\"/en/nous-contacter\">contact us</a>!</strong></p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de2d0be24986a15d481_6aeb4a788cb448ca4085ec70_blog-image-2025-05-13t141104-154.jpeg\" alt=\"Host an unforgettable company Summer Party at Work &amp; Share\"></div></figure><h2>👉 Ready to host your Summer Party?</h2><p><a href=\"/en/nous-contacter\">Contact our team</a> now to plan a <strong>unique, festive and professional Summer Party</strong> in one of our Work &amp; Share spaces.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b5",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-05-13T12:14:40.000Z",
+      "temps-de-lecture-min": 2,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43b"
+      ],
+      "seo-titre": "Host an unforgettable company Summer Party at Work & Share",
+      "seo-description": "A summer company event is the perfect opportunity to strengthen bonds, celebrate successes and create memories together.",
+      "name": "Host an unforgettable company Summer Party at Work & Share",
+      "slug": "organiser-une-summer-party-dentreprise-inoubliable-chez-work-share"
+     }
+    },
+    {
+     "id": "6ae92b958f94fea435f3f6a6",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:40.373Z",
+     "createdOn": "2026-11-04T16:30:24.479Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Work & Share continues to expand with the opening of a new managed office space in Levallois-Perret.",
+      "extrait": "Work & Share continues to expand with the opening of a new managed office space in Levallois-Perret, designed for medium-sized to large teams.",
+      "image-principale": {
+       "fileId": "6aeca6795aab0077d6b35b13",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6795aab0077d6b35b13_a85c43a5-6aeb4a75b3d7af3ea88411f6_blog-openspace-4.webp",
+       "alt": "Work & Share opens its new managed office space in Levallois-Perret"
+      },
+      "legende-de-l-image": null,
+      "corps": "<h2>A new workspace in the heart of Levallois</h2><p>Work &amp; Share continues to expand with the opening of a <strong>new managed office space in Levallois-Perret</strong>. This modern, friendly space has been designed for medium-sized to large teams, in an environment that combines comfort, flexibility and performance.</p><p>With more than <strong>1,600 m²</strong>, the site can host over 200 people. Our managed offices give each company its own private space, tailored to its needs, while enjoying shared services and common areas that encourage exchange.</p><h2>What is a managed office?</h2><p>A managed office is a <strong>turnkey solution</strong> that combines the freedom of coworking with the privacy of a private office. Unlike a traditional lease, it lets companies move straight into a fully equipped space, without having to handle fit-out, extra costs or maintenance.</p><p>At Work &amp; Share, everything is designed so your teams can focus on their core business, while we take care of operational and logistical management.</p><h2>Spaces designed for your teams</h2><p>Each managed office includes:</p><ul><li><p><strong>Spacious open-plan areas</strong> for effective collaboration</p></li><li><p><strong>Private offices</strong> for focus and privacy</p></li><li><p>Several <strong>meeting rooms and phone booths</strong> for calm discussions</p></li><li><p>A <strong>friendly tea room</strong> on every floor</p></li><li><p><strong>Relaxation areas</strong> and lounge corners to encourage informal moments and strengthen team spirit</p></li></ul><p>These facilities come with included services: very high-speed internet, secure 24/7 access, regular cleaning, mail handling and, above all, a <strong>dedicated on-site team</strong> to provide responsive, personalised support.</p><h2>An alternative to the traditional lease</h2><p>Choosing a Work &amp; Share managed office means opting for a flexible, cost-effective solution compared with a traditional rental. No works to plan, no heavy investment in furniture and no administrative hassle: your space is operational from day one.</p><p>This approach lets companies <strong>cut costs</strong>, become more agile and optimise their cash flow, while enjoying a professional, inspiring work setting.</p><h2>A strategic location in Levallois-Perret</h2><p>Ideally located a few minutes from Paris and easy to reach by public transport, this new space enjoys a <strong>dynamic, attractive environment</strong> in the heart of a lively neighbourhood. Your teams get a work setting that combines accessibility, comfort and quality of life.</p><h2>Joining Work &amp; Share means joining a community</h2><p>Choosing Work &amp; Share isn’t just renting an office. It means joining a <strong>community of diverse, ambitious companies</strong> that share the same vision of work: more conviviality, more flexibility and more synergies.</p><p>Our spaces are designed as real living spaces, where people work seriously without taking themselves too seriously.</p><p>👉 Looking for <strong>managed offices in Levallois-Perret</strong> for your teams? Come and discover our new space and see for yourself a turnkey solution that combines flexibility, savings and quality of life at work.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b3",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-10-14T12:44:54.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae927aab71194d345adc43f"
+      ],
+      "seo-titre": "Work & Share opens managed offices in Levallois-Perret",
+      "seo-description": "Work & Share continues to expand with the opening of a new managed office space in Levallois-Perret, designed for medium-sized to large teams.",
+      "name": "Work & Share opens its new managed office space in Levallois-Perret",
+      "slug": "work-share-ouvre-son-nouvel-espace-de-bureaux-operes-a-levallois-perret"
+     }
+    },
+    {
+     "id": "6aeb4f3f03f131575d4c7525",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-19T12:49:37.861Z",
+     "createdOn": "2026-11-04T15:29:03.324Z",
+     "isArchived": false,
+     "isDraft": true,
+     "fieldData": {
+      "chapeau": "Dans un monde professionnel en constante évolution, trouver un environnement de travail qui s’adapte à vos besoins spécifiques et qui favorise votre productivité est essentiel.",
+      "extrait": "Dans un monde professionnel en constante évolution, trouver un environnement de travail qui s’adapte à vos besoins spécifiques et qui favorise votre productivité est essentiel.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a85",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a85_fb91b276-6aeb4ae4d555a9c075d06cec_blog-bp-2-1.webp",
+       "alt": "Révolutionnez votre quotidien de travail avec Work & Share"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>Dans un monde professionnel en constante évolution, trouver un environnement de travail qui s’adapte à vos besoins spécifiques et qui favorise votre productivité est essentiel.</p><p>C’est précisément ce que nous proposons chez Work &amp; Share, avec notre réseau composé d’une dizaine d’espaces offrant 30.000m2 de bureaux flexibles, d’espaces de coworking et de lieux évènementiels en Île-de-France.</p><h2>Work &amp; Share en quelques mots</h2><p>Work &amp; Share, c’est avant tout une équipe dynamique de 45 collaborateurs passionnés, entièrement dédiés à créer des environnements de travail qui sont aussi uniques que les entreprises qui les occupent.</p><p>Nous avons vocation à offrir à nos clients résidents des espaces flexibles, chaleureux et conçus pour maximiser la productivité tout en favorisant le bien-être des utilisateurs.</p><p>Voici ce qui distingue Work &amp; Share&nbsp;:</p><ul><li><strong>Des espaces de travail flexibles et accueillants&nbsp;:</strong> Les espaces sont conçus pour s’adapter à toutes les configurations, que vous soyez une petite équipe ou une entreprise de taille moyenne cherchant à se développer.</li><li><strong>Des offres clé en main&nbsp;:</strong> Tout est pensé pour que vous puissiez vous concentrer uniquement sur votre activité. De l’accès au Wi-Fi haut débit à l’organisation d’événements, Work &amp; Share s’occupe de tout.</li><li><strong>Des prestations événementielles&nbsp;:</strong> Organisez vos réunions, séminaires d’entreprises, ou tout autre événement dans un cadre agréable et professionnel.</li><li><strong>Une présence en Île-de-France&nbsp;:</strong> Avec 12 espaces stratégiquement situés à Paris, en première et deuxième couronnes, Work &amp; Share est facilement accessible depuis le réseau de transports francilien.</li></ul><h2>Découvrez nos bureaux privatifs</h2><p>Work &amp; Share propose des bureaux privatifs qui offrent une solution idéale pour les équipes à partir de 2 collaborateurs. En optant pour ces bureaux, vous bénéficiez d’un accès 24/7 à tous nos espaces, ce qui vous permet de travailler selon votre propre emploi du temps, sans aucune restriction.</p><p>Les bureaux privatifs incluent également une série d’avantages qui font toute la différence&nbsp;:</p><ul><li><strong>Connexion Wi-Fi haut débit&nbsp;:</strong> Pour une productivité maximale sans interruption.</li><li><strong>Accès aux espaces partagés&nbsp;:</strong> Profitez du bistrot, des salles de réunion, des espaces détente, des phonebox, ainsi que des terrasses et jardins pour vos pauses ou moments de concentration.</li><li><strong>Événements d’échange mensuels&nbsp;:</strong> Deux événements par mois sont organisés pour encourager les échanges et le réseautage entre les résidents.</li></ul><h2>Pourquoi choisir Work &amp; Share&nbsp;?</h2><p>Choisir vos bureaux chez Work &amp; Share, c’est l’assurance de bénéficier d’un accompagnement personnalisé et d’une gamme de services de qualité.</p><ul><li><strong>Deux Coworking &amp; Event Managers par espace&nbsp;:</strong> Chaque espace est géré quotidiennement par deux Coworking et Event Managers, dédiés à l’entretien de l’espace et au bien-être des résidents.</li><li><strong>Une équipe commerciale dédiée&nbsp;:</strong> Notre équipe commerciale vous accompagne dans la recherche du bureau idéal, en fonction de vos besoins spécifiques et de vos objectifs professionnels.</li></ul><h2>Contactez Work &amp; Share</h2><p>Si vous recherchez un espace de travail qui vous offre un cadre où productivité et bien-être cohabitent harmonieusement, Work &amp; Share est le choix parfait. L’équipe commerciale est à votre disposition pour vous guider et vous aider à trouver l’espace qui répondra à toutes vos exigences.</p><p>N’attendez plus pour révolutionner votre quotidien professionnel. <a href=\"/nous-contacter\">Contactez Work &amp; Share</a> dès aujourd’hui et découvrez un environnement de travail qui vous permettra d’atteindre de nouveaux sommets.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-09-23T15:42:59.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Révolutionnez votre quotidien de travail avec Work & Share",
+      "seo-description": "Un environnement de travail qui s’adapte à vos besoins et soutient votre productivité : découvrez l’approche Work & Share en Île-de-France.",
+      "name": "Révolutionnez votre quotidien de travail avec Work & Share",
+      "slug": "decouvrir-work-share"
+     }
+    },
+    {
+     "id": "6aeb4f00f162adaa0ec33283",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:01.921Z",
+     "createdOn": "2026-11-04T15:27:59.222Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "À la recherche d’un endroit pour accueillir votre prochain évènement professionnel ?",
+      "extrait": "Réunion, séminaire, comité de direction, kick-off, afterwork ou cocktail : les espaces modulables Work & Share s’adaptent à tous vos évènements professionnels.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a69",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a69_ae7a8d37-6aeb4ae1d555a9c075d06bc9_blog-se-1.webp",
+       "alt": "Organisez vos évènements professionnels avec Work & Share"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>À la recherche d’un endroit pour accueillir votre prochain évènement professionnel ? Chez Work &amp; Share, nous vous accueillons dans nos <strong>lieux événementiels conviviaux et hospitaliers</strong>, pour la réalisation de tous <a href=\"/evenementiel\"><strong>vos événements professionnels</strong></a>.</p><p>Réunion, séminaire d’entreprise, comité de direction, kick-off, afterwork, journée d’étude ou cocktail : <strong>nos espaces modulables s’adaptent à tous vos besoins.</strong></p><h2>Une équipe dédiée pour un accompagnement personnalisé</h2><p>Nous mettons à votre disposition une <strong>équipe dédiée</strong> qui vous accompagne de la conception à la réalisation de votre évènement.</p><p>Confiez-nous votre projet et profitez d’un <strong>accompagnement sur-mesure par notre équipe</strong>, professionnelle de la réalisation d’évènements.</p><p>Nous vous garantissons une <strong>prise en charge réactive</strong> : recevez un devis détaillé dans les deux heures suivant votre demande.</p><h2>Des espaces entièrement équipés et modulables</h2><p>Nos espaces sont entièrement équipés et peuvent <strong>accueillir jusqu’à 800 personnes</strong>. Nos espaces sont entièrement modulables et offrent une flexibilité maximale.</p><p>Vous pouvez également profiter de nos <strong>espaces extérieurs</strong>, qui sont privatisables pour vos évènements types cocktail et afterwork.</p><h2>Une offre évènementielle clé en main</h2><p>Chez Work &amp; Share, nous vous proposons <strong>une offre clé en main</strong>, dans des emplacements stratégiques et facilement accessibles en transports.</p><p>Pour ravir les papilles de vos convives, nous disposons d’<strong>offres traiteur variées</strong>, adaptées à tous budgets, comprenant les petits-déjeuners, déjeuners sous différents formats, cocktails ainsi que pauses cafés tout au long de la journée.</p><h2>Faites le choix d’équipements de qualité</h2><p>Pour garantir le succès de vos évènements, nos salles de réunion sont <strong>équipées de systèmes de vidéoconférence, Wi-Fi haut débit, écrans de projection, micros…</strong> Ces équipements sont à votre disposition pour rendre vos réunions productives et interactives.</p><h2>Des solutions flexibles, accessibles à tous</h2><p>Nos salles de réunion sont disponibles à la <strong>réservation à l’heure, à la demi-journée ou à la journée</strong>, offrant ainsi une grande flexibilité pour vos évènements ponctuels ou prolongés.</p><p>En réservant une salle de réunion de nos espaces Work &amp; Share, vous bénéficiez également d’un <strong>accès complet à tous nos espaces partagés</strong> : espaces de détente et de convivialité, terrasses et jardins.</p><h2>Des services innovants pour des événements mémorables</h2><p>Chez Work &amp; Share, nous aimons apporter des attentions particulières à nos clients afin de rendre vos évènements uniques.</p><p>Découvrez notre <strong>Creative Box</strong> pour stimuler la créativité de vos équipes, ainsi que notre <strong>Bar Illimité</strong>, idéal pour des réunions gourmandes et productives.</p><h2>Prêt à organiser votre prochain événement chez Work &amp; Share ?</h2><p><a href=\"/nous-contacter\">Contactez-nous</a> dès aujourd’hui et laissez nous donner vie à vos idées !</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4efef162adaa0ec33159_6aeb4ae1f5a10d676c6f9889_blog-ok6-1-scaled.jpeg\" alt=\"Organisez vos évènements professionnels avec Work &amp; Share\"></div></figure>",
+      "rubrique": "6ae913e99a2a76a53ebef3b5",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-09-23T16:27:49.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43b"
+      ],
+      "seo-titre": "Organisez vos évènements professionnels avec Work & Share",
+      "seo-description": "Réunion, séminaire, comité de direction, kick-off ou afterwork : les espaces modulables Work & Share s’adaptent à tous vos évènements.",
+      "name": "Organisez vos évènements professionnels avec Work & Share",
+      "slug": "organisez-vos-evenements-professionnels-avec-work-share"
+     }
+    },
+    {
+     "id": "6aeb4ead4338353afd6c9067",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-22T21:47:08.962Z",
+     "lastUpdated": "2026-11-22T21:44:18.392Z",
+     "createdOn": "2026-11-04T15:26:37.387Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Chez Work & Share, chaque espace possède sa propre histoire. Cependant, ils partagent tous cette âme qui fait de nos espaces de bureaux flexibles, de coworking et d’évènementiel, de véritables lieux de vie.",
+      "extrait": "Chez Work & Share, chaque espace possède sa propre histoire. Cependant, ils partagent tous cette âme qui fait de nos espaces de bureaux flexibles, de coworking et d’évènementiel, de véritables lieux de vie.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a60",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a60_d6c1dda6-6aeb4ae0854384bb2eef161c_blog-0m5a5156.webp",
+       "alt": "Découvrez comment sont conçus les espaces Work & Share"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>Chez Work &amp; Share, chaque espace possède sa propre histoire. Cependant, ils partagent tous cette âme qui fait de nos espaces de bureaux flexibles, de coworking et d’évènementiel, de véritables lieux de vie.</p><p>Nous mettons un point d’honneur à ce que nos résidents se sentent comme à la maison, en créant des environnements chaleureux, où la convivialité et le bien-être sont au cœur de chaque détail.</p><h2>Une ambiance chaleureuse et conviviale</h2><p>Pour la décoration de nos espaces, nous optons pour des couleurs chaudes, offrant une atmosphère agréable. Nous avons à cœur d’offrir un environnement où chacun se sent à l’aise, tant pour sa journée de travail intensive que son moment de détente entre deux réunions.</p><h2>Des espaces de vie pensés pour créer du lien</h2><p>Tous nos espaces Work &amp; Share sont conçus et imaginés pour favoriser les interactions et le partage.</p><p>Au cœur de nos espaces, vous retrouverez un grand Bistrot, entièrement équipé, où nos résidents se retrouvent pour déjeuner, partager un café ou simplement échanger dans un cadre informel.</p><p>Le Bistrot est comme la place du village, où notre communauté se rassemble, notamment lors des évènements communautaires que nos Coworking Managers organisent deux fois par mois.</p><p>C’est également ici que le bureau des Coworking Managers se trouve, au cœur de la communauté, ce qui renforce la proximité avec les clients.</p><p>Des espaces de détente avec des canapés confortables, livres et jeux de société sont également disséminés à différents endroits de nos espaces, offrant à chacun la possibilité de prendre une pause à n’importe quel moment de sa journée.</p><h2>Des espaces de travail adaptés à tous les besoins</h2><p>Nos bureaux privatifs sont conçus pour répondre aux besoins des équipes, aménagés pour accueillir de 2 à une dizaine de collaborateurs. Ces bureaux offrent un environnement calme et confortable pour les entreprises de toutes tailles, souhaitant disposer de leur propre espace de travail.</p><p>Nos espaces Work &amp; Share disposent également tous d’un espace Nomade, parfait pour travailler au calme tout en profitant d’un cadre moins formel que le bureau traditionnel.</p><h2>À chaque réunion sa solution !</h2><p>Besoin de vous isoler pour une visioconférence ou un appel téléphonique sans déranger vos collaborateurs ? Nos phonebox sont disponibles à différents endroits de nos espaces.</p><p>Une réunion de 2 à 50 collaborateurs prévue dans les jours à venir ? Réservez dès à présent une de nos salles de réunion.</p><p>Loin des salles de réunion traditionnelles aux murs blancs, les salles de réunion Work &amp; Share, elles aussi décorées aux couleurs chaudes et conviviales, vous garantissent le plein de productivité.</p><h2>Curieux de voir à quoi ressemblent nos espaces Work &amp; Share ?</h2><p>Explorez nos lieux grâce aux visites virtuelles disponibles sur chaque page de nos espaces ou, encore mieux, <a href=\"/nous-contacter\">contactez-nous</a> afin d’organiser une visite avec notre équipe !</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-10-23T15:27:08.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Comment sont conçus les espaces Work & Share",
+      "seo-description": "Bureaux privatifs, espaces de détente, salles de réunion : découvrez comment les espaces Work & Share sont pensés pour le bien-être et la productivité.",
+      "name": "Découvrez comment sont conçus les espaces Work & Share",
+      "slug": "comment-sont-concus-les-espaces-work-share"
+     }
+    },
+    {
+     "id": "6aeb4e7af162adaa0ec300f2",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:01.947Z",
+     "createdOn": "2026-11-04T15:25:46.739Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Le marché de l’immobilier de bureaux en Île-de-France a connu une évolution notable au premier trimestre 2024, avec une offre immédiate qui continue de croître, atteignant plus de 4,5 millions de m² disponibles.",
+      "extrait": "Le marché de l’immobilier de bureaux en Île-de-France a connu une évolution notable au premier trimestre 2024, avec une offre immédiate qui continue de croître, atteignant plus de 4,5 millions de m²…",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a5a",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a5a_288b1acc-6aeb4adf83409c72e9578f87_blog-dsc-2916-1.webp",
+       "alt": "Opportunités du coworking dans le marché de l’immobilier de bureaux"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>Le marché de l’immobilier de bureaux en Île-de-France a connu une évolution notable au premier trimestre 2024, avec une offre immédiate qui continue de croître, atteignant plus de 4,5 millions de m² disponibles. Cette situation sans précédent présente des dynamiques contrastées entre différents sous-marchés de la région.</p><h2>Un marché à deux vitesses : Paris Intra-Muros et Neuilly vs. Couronnes Parisiennes</h2><p>Deux segments distincts émergent clairement :</p><p><strong>Paris Intra-Muros et Neuilly</strong> : Ces zones montrent une grande vitalité avec des taux de vacance extrêmement bas (2% dans le Quartier Central des Affaires, &lt;4% à Neuilly). Le volume des transactions a augmenté de 50% entre le T1 2023 et le T1 2024, mettant en évidence une demande soutenue malgré une offre limitée. Ces marchés affichent une rapidité de rotation des biens disponibles, souvent écoulés en quelques mois.</p><p><strong>Première et deuxième couronnes parisiennes</strong> : Ces zones, notamment la première couronne nord (Saint-Ouen, Saint-Denis, Aubervilliers, Pantin) et la zone Péri-Défense (Puteaux, Courbevoie, Nanterre, Rueil, Colombes), souffrent d’une offre excédentaire. Avec des taux de vacance élevés de 20% et 19% respectivement, ces marchés ont vu les volumes de transactions chuter, de 20% pour la Première Couronne et de 60% pour la Deuxième Couronne entre le T1 2023 et le T1 2024. La Défense elle-même, malgré une baisse du taux de vacance à 14%, continue de subir une diminution de 50% des transactions sur la même période.</p><p>La première couronne sud, comprenant des communes comme Montrouge, Ivry, Arcueil, Bagneux, et Châtillon, connaît également une hausse de la vacance, atteignant 14% au T1 2024 contre une moyenne régionale de 8%.</p><p>Ces chiffres, issus du rapport Marketbeat de Cushman &amp; Wakefield pour le T1 2024, illustrent les défis auxquels fait face le marché immobilier de bureaux en Île-de-France.</p><h2>Les bureaux flexibles : une réponse adaptée à la mutation du marché</h2><p>Face à ces défis, <strong>Work &amp; Share</strong> se positionne comme un acteur clé dans le développement de solutions de <strong>bureaux flexibles</strong>. Avec un taux d’occupation global supérieur à 85%, nous croyons fermement à la pertinence de notre modèle pour redynamiser le marché. Les bureaux flexibles offrent une réponse agile aux besoins évolutifs des entreprises, en particulier dans un contexte de marché marqué par des taux de vacance élevés et une offre excédentaire.</p><p>En collaborant étroitement avec les propriétaires immobiliers, Work &amp; Share vise à transformer ces espaces vacants en des environnements de travail dynamiques et attractifs. Nos partenariats avec les bailleurs sont essentiels pour booster la commercialisation de leurs biens, en proposant des solutions flexibles et adaptées à une nouvelle génération de professionnels et d’entreprises.</p><h2>Les avantages du coworking en période de surcapacité du marché</h2><p>Les espaces de coworking et les bureaux flexibles offrent de nombreux avantages dans le contexte actuel :</p><p><strong>Flexibilité et agilité</strong> : Les entreprises peuvent ajuster leur espace de travail en fonction de l’évolution de leurs besoins, ce qui est crucial en période d’incertitude économique.</p><p><strong>Réduction des coûts</strong> : En optant pour des solutions flexibles, les entreprises peuvent réduire leurs dépenses en immobilisation, tout en accédant à des installations de qualité.</p><p><strong>Stimulation de l’innovation</strong> : Les environnements de coworking favorisent les rencontres et les synergies entre professionnels de divers horizons, stimulant ainsi l’innovation et la créativité.</p><p><strong>Amélioration de l’expérience utilisateur</strong> : Les espaces modernes et bien équipés contribuent à améliorer le bien-être des employés, un facteur clé pour attirer et retenir les talents.</p><h2>L’engagement de Work &amp; Share pour l’avenir du travail en Île-de-France</h2><p>Avec une offre étendue dans les Hauts-de-Seine et au-delà, Work &amp; Share s’engage à démocratiser le bureau flexible dans le Grand Paris. Nous sommes en discussion avec de nombreux propriétaires pour développer des espaces qui répondent aux besoins actuels des entreprises, tout en revitalisant des zones sous-utilisées.</p><p><strong>Vous êtes propriétaire d’un immeuble de bureaux ? Ou une entreprise à la recherche d’un espace de travail flexible ?</strong> <a href=\"/nous-contacter\">Contactez-nous</a> pour explorer comment nous pouvons vous aider à maximiser l’utilisation de vos espaces et à offrir des solutions de travail modernes et flexibles.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3af",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-11-20T10:03:23.000Z",
+      "temps-de-lecture-min": 4,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae9280a7a97882afbb974d3",
+       "6ae927aab71194d345adc441",
+       "6ae927aab71194d345adc43d"
+      ],
+      "seo-titre": "Bureaux en Île-de-France : les opportunités du coworking",
+      "seo-description": "Au 1er trimestre 2024, l’offre de bureaux disponibles en Île-de-France dépasse 4,5 millions de m². Quelles opportunités pour le coworking ?",
+      "name": "Opportunités du coworking dans le marché de l’immobilier de bureaux",
+      "slug": "analyse-du-marche-de-limmobilier-de-bureaux-en-ile-de-france-quelles-opportunites-pour-le-monde-du-coworking"
+     }
+    },
+    {
+     "id": "6aeb4e7af162adaa0ec300f0",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:01.950Z",
+     "createdOn": "2026-11-04T15:25:46.310Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Le terme coworking est devenu incontournable dans le monde professionnel. Cependant, sa définition classique reste limitée.",
+      "extrait": "Le terme coworking est devenu incontournable dans le monde professionnel. Cependant, sa définition classique reste limitée.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a7c",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a7c_120fefb8-6aeb4adfeee7b8f1877789b3_blog-nic-6470.webp",
+       "alt": "Notre vision du coworking : bien plus qu’un espace partagé"
+      },
+      "legende-de-l-image": null,
+      "corps": "<figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4e7af162adaa0ec300c6_6aeb4adf104f7b9d5995ad98_blog-nic-6470-scaled.jpeg\" alt=\"Notre vision du coworking : bien plus qu’un espace partagé\"></div></figure><p>Le terme <em>coworking</em> est devenu incontournable dans le monde professionnel. Cependant, sa définition classique reste limitée. Selon le dictionnaire, le coworking se résume à : <em>« Fait, pour des professionnels indépendants, de partager un même espace de travail. »</em></p><p>Chez Work &amp; Share, nous voyons les choses autrement. Depuis 2017, nous avons décidé de redéfinir ce concept en y intégrant une dimension humaine et collaborative, essentielle à notre vision. Notre baseline ? <strong>« Bienvenue dans la maison d’hôtes des entrepreneurs. »</strong></p><h2>Une vision qui va au-delà de la fonctionnalité</h2><p>Cette définition, imaginée dès la création de Work &amp; Share, traduit l’expérience que nous souhaitons offrir à nos clients. Voici les piliers de cette approche :</p><h3>Un cadre accueillant et chaleureux</h3><p>Nos espaces sont conçus pour favoriser un sentiment d’appartenance. Nous mettons un point d’honneur à créer une atmosphère conviviale, propice à la collaboration et à l’épanouissement professionnel.</p><h3>Des espaces à taille humaine</h3><p>Nous privilégions des environnements où chaque client est reconnu. Cette proximité nous permet de répondre de manière personnalisée aux besoins de chacun, qu’il s’agisse d’un entrepreneur, d’une PME ou d’un freelance.</p><h3>Un savoir-faire en matière de services et d’hospitalité</h3><p>Nos Coworking Managers jouent un rôle clé dans l’expérience Work &amp; Share. Ils assurent une gestion proactive des espaces et accompagnent nos clients dans leur quotidien, en offrant un service sur-mesure et réactif.</p><h3>Un lien de proximité avec nos résidents</h3><p>L’un des fondements de notre approche est la relation de confiance que nous bâtissons avec nos clients. Notre objectif : créer des conditions idéales pour leur permettre de se concentrer sur leur activité et leur croissance.</p><h3>Une communauté d’entrepreneurs engagés</h3><p>La majorité de nos résidents sont des petites et moyennes entreprises. Nous sommes fiers de les accompagner en leur offrant un environnement stimulant, où ils peuvent développer leurs projets tout en bénéficiant d’échanges enrichissants au sein d’une communauté dynamique.</p><h2>Une baseline qui reflète notre ADN</h2><p>Depuis 2017, <em>« Bienvenue dans la maison d’hôtes des entrepreneurs »</em> s’impose comme bien plus qu’un slogan : c’est un état d’esprit. Cette phrase traduit nos valeurs et notre engagement à créer des lieux où chacun se sent accueilli, écouté et valorisé.</p><h2>Pourquoi choisir Work &amp; Share ?</h2><p>Chez Work &amp; Share, nous repensons le coworking pour répondre aux attentes des entreprises modernes :</p><p><strong>Des espaces prêts à l’emploi</strong>, flexibles et fonctionnels, adaptés à tous les besoins professionnels.</p><p><strong>Un service clé en main</strong>, permettant à nos clients de réduire leurs coûts et de se concentrer sur l’essentiel.</p><p><strong>Une communauté de professionnels engagés</strong>, offrant des opportunités uniques de networking et de collaboration.</p><h2>Une expérience humaine au cœur de notre mission</h2><p>Nous croyons que le coworking est bien plus qu’une solution immobilière : c’est une expérience humaine et professionnelle, construite sur des valeurs de bienveillance, de convivialité et de performance.</p><p><a href=\"/nous-contacter\"><strong>Rejoignez-nous</strong></a> dans l’un de nos espaces et découvrez une nouvelle façon de travailler : flexible, accueillante et tournée vers votre réussite.</p><p><strong>Explorez nos espaces <a href=\"/\">ici</a></strong> et faites partie de la maison d’hôtes des entrepreneurs.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2024-12-04T13:59:43.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Notre vision du coworking : bien plus qu’un espace partagé",
+      "seo-description": "Chez Work & Share, le coworking est une expérience humaine : un cadre chaleureux, des services sur mesure et une communauté engagée.",
+      "name": "Notre vision du coworking : bien plus qu’un espace partagé",
+      "slug": "notre-vision-du-coworking-bien-plus-quun-espace-partage"
+     }
+    },
+    {
+     "id": "6aeb4e7af162adaa0ec300ee",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:01.953Z",
+     "createdOn": "2026-11-04T15:25:45.350Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Chez Work & Share, notre mission est la suivante : transformer votre quotidien professionnel en une expérience à la fois agréable et stimulante.",
+      "extrait": "Chez Work & Share, notre mission est la suivante : transformer votre quotidien professionnel en une expérience à la fois agréable et stimulante.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a76",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a76_6c5e6805-6aeb4ade1b6eed1cd030b6d2_blog-ok3-1.webp",
+       "alt": "Le secret de la convivialité chez Work & Share : nos espaces partagés !"
+      },
+      "legende-de-l-image": null,
+      "corps": "<figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4e79f162adaa0ec3005d_6aeb4ade28bbf205fb1cc223_blog-ok3-1-scaled.jpeg\" alt=\"Le secret de la convivialité chez Work &amp; Share : nos espaces partagés !\"></div></figure><p>Chez Work &amp; Share, notre mission est la suivante : transformer votre quotidien professionnel en une expérience à la fois agréable et stimulante. Nous croyons que le travail n’est pas seulement une obligation, mais une opportunité de s’épanouir dans un environnement convivial et chaleureux.</p><h2>Des espaces partagés pensés pour votre bien-être</h2><p>Pour que chaque journée de travail devienne un moment à savourer, nous avons imaginé des espaces communs qui inspirent le confort et la détente. Que ce soit pour une pause rapide, un échange informel avec un collègue ou simplement pour changer d’air entre deux projets, nos espaces partagés sont conçus pour répondre à tous vos besoins.</p><p><strong>Coin chill avec canapés confortables</strong> : idéal pour se relaxer après une réunion intense ou brainstormer dans une ambiance décontractée.</p><p><strong>Salle de sieste</strong> : prenez un temps dans la journée pour recharger vos batteries dans un espace dédié au calme.</p><p><strong>Alcôves cosy</strong> : nichées entre deux bureaux, elles offrent un cadre intimiste pour des appels ou des discussions privées.</p><h2>Un accès illimité pour nos résidents</h2><p>Chez Work &amp; Share, nos espaces partagés sont accessibles en continu tout au long de la journée. Peu importe que vous soyez un résident à plein temps ou un nomade, ces coins de détente sont là pour vous, sans limite de consommation. Profitez-en autant que vous le souhaitez et faites de votre environnement de travail un lieu de plaisir et de productivité.</p><h2>Une ambiance chaleureuse au cœur de nos valeurs</h2><p>La décoration et l’aménagement de nos espaces ne sont pas laissés au hasard. Chaque détail est pensé pour créer une atmosphère accueillante, avec des couleurs chaudes et des agencements conviviaux. Nous voulons que chaque espace partagé vous donne envie de venir travailler avec enthousiasme, tout en renforçant le lien avec notre communauté d’entrepreneurs et de collaborateurs.</p><h2>Pourquoi choisir Work &amp; Share ?</h2><p>Au-delà des espaces partagés, Work &amp; Share se distingue par sa volonté de créer une maison d’hôtes pour entrepreneurs. Ici, bienveillance, esprit familial et convivialité ne sont pas que des mots : ce sont nos valeurs, incarnées dans chacun de nos espaces.</p><h2>Vous souhaitez découvrir nos espaces partagés et bien plus encore ?</h2><p>Rejoignez-nous pour une visite dans l’un de nos espaces Work &amp; Share et laissez-vous séduire par le charme de nos lieux !</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4e79f162adaa0ec30061_6aeb4adf07157462989ab238_blog-image-2025-01-08t100831-006.jpeg\" alt=\"Le secret de la convivialité chez Work &amp; Share : nos espaces partagés !\"></div></figure>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-01-08T09:09:19.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "La convivialité chez Work & Share : nos espaces partagés",
+      "seo-description": "Chez Work & Share, notre mission est la suivante : transformer votre quotidien professionnel en une expérience à la fois agréable et stimulante.",
+      "name": "Le secret de la convivialité chez Work & Share : nos espaces partagés !",
+      "slug": "le-secret-de-la-convivialite-chez-work-share-nos-espaces-partages"
+     }
+    },
+    {
+     "id": "6aeb4e34c1b4270aa6ed326c",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:01.958Z",
+     "createdOn": "2026-11-04T15:24:35.704Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Chez Work & Share, nous savons qu’un bon environnement de travail ne repose pas seulement sur des outils performants comme une connexion Wi-Fi rapide ou une chaise ergonomique.",
+      "extrait": "Chez Work & Share, nous savons qu’un bon environnement de travail ne repose pas seulement sur des outils performants comme une connexion Wi-Fi rapide ou une chaise ergonomique.",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a63",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a63_a2436a1a-6aeb4ade28bbf205fb1cc1c3_blog-image-2025-02-12t163425-614.webp",
+       "alt": "Boostez votre productivité avec un environnement de travail adapté"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>Chez <a href=\"/\">Work &amp; Share</a>, nous savons qu’un bon environnement de travail ne repose pas seulement sur des outils performants comme une connexion Wi-Fi rapide ou une chaise ergonomique. Ce qui fait réellement la différence, c’est l’ambiance du lieu, les petits détails qui rendent votre quotidien plus fluide et l’énergie positive qui vous motive chaque jour.</p><h3>Des espaces lumineux et une décoration chaleureuse pour une ambiance agréable</h3><p>Chez Work &amp; Share, nous croyons que la lumière naturelle et un cadre soigné sont essentiels pour bien démarrer la journée. Nos espaces de coworking sont conçus pour être lumineux et accueillants. La décoration chaleureuse de chaque espace est pensée pour créer une atmosphère propice à la créativité et à la productivité. Dès le matin, vous serez dans une ambiance qui booste votre motivation au travail.</p><h3>Des phonebox acoustiques pour des appels importants sans interruption</h3><p>Dans un environnement de coworking dynamique, il est parfois difficile de trouver un endroit calme pour passer un appel important. C’est pourquoi nous avons aménagé des phonebox acoustiques. Ces petites cabines privées vous permettent de discuter en toute tranquillité, sans être dérangé par le bruit ambiant. Idéal pour vos appels professionnels ou vos visioconférences !</p><h3>Des salles de réunion parfaitement équipées pour des brainstorming réussis</h3><p>Pour que vos réunions se déroulent dans les meilleures conditions, nos salles de réunion sont équipées de tout le matériel nécessaire. Vous y trouverez des écrans pour projeter vos présentations, des systèmes de visioconférence, des tableaux blancs pour vos sessions de brainstorming et tout ce dont vous avez besoin pour des présentations efficaces.</p><h3>Des terrasses et espaces extérieurs pour un bol d’air frais</h3><p>Le bien-être au travail passe aussi par des pauses régénératrices. Nos terrasses et espaces extérieurs vous permettent de sortir prendre l’air et de vous ressourcer. Un petit break au soleil peut faire toute la différence pour recharger vos batteries et repartir du bon pied. Ces espaces extérieurs sont parfaits pour une pause détente ou pour une discussion informelle avec vos collègues ou autres résidents.</p><h3>Des espaces conviviaux pour favoriser les échanges et la collaboration</h3><p>L’esprit de convivialité est au cœur de notre approche. Chez Work &amp; Share, nous avons créé des espaces de détente et des bistrots où vous pourrez échanger autour d’un café ou partager un moment informel avec vos collègues. Ces espaces sont pensés pour créer une ambiance sociale et collaborative, propice à la création de liens et à la synergie entre les résidents.</p><h3>Des salles créatives pour stimuler l’innovation et la productivité en équipe</h3><p>Enfin, pour encourager la créativité et les nouvelles idées, nous avons des salles créatives adaptées à des sessions de brainstorming ou de travail en équipe. Ces espaces sont conçus pour vous permettre de repenser vos méthodes de collaboration et de faire émerger les meilleures idées. Ils sont parfaits pour favoriser l’innovation au sein de votre équipe.</p><h2>Un environnement de travail qui booste la productivité et le bien-être</h2><p>Un environnement de travail optimal ne se limite pas à un espace fonctionnel. Chez Work &amp; Share, nous avons créé des espaces de coworking et de travail collaboratif où l’on se sent bien et où chaque journée est plus agréable. L’objectif est de vous offrir un cadre qui vous permette de rester motivé tout au long de la journée, tout en augmentant votre productivité.</p><h2>Pourquoi choisir Work &amp; Share ?</h2><p>Si vous êtes à la recherche d’un espace de travail flexible, adapté à vos besoins professionnels et à votre style de travail, nous vous invitons à tester l’expérience Work &amp; Share. Découvrez nos différents espaces de coworking et trouvez votre nouvel endroit préféré pour travailler, collaborer et partager.</p><p>Venez découvrir notre <a href=\"/\">offre d’espaces de travail à Paris et en Île-de-France</a>.</p><p>Que vous soyez freelance, entrepreneur ou en équipe, Work &amp; Share vous offre une solution flexible pour travailler dans un cadre inspirant et productif.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4e33c1b4270aa6ed31c4_6aeb4ade28bbf205fb1cc1d8_blog-image-2025-02-12t163739-276.jpeg\" alt=\"Boostez votre productivité avec un environnement de travail adapté\"></div></figure>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-02-12T15:38:04.000Z",
+      "temps-de-lecture-min": 4,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Boostez votre productivité avec le bon cadre de travail",
+      "seo-description": "Un bon environnement de travail ne se résume pas au Wi-Fi rapide ou à une chaise ergonomique. Nos conseils pour gagner en productivité.",
+      "name": "Boostez votre productivité avec un environnement de travail adapté",
+      "slug": "boostez-votre-productivite-avec-un-environnement-de-travail-adapte-chez-work-share"
+     }
+    },
+    {
+     "id": "6aeb4e34c1b4270aa6ed326a",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-22T21:47:08.962Z",
+     "lastUpdated": "2026-11-22T21:45:10.735Z",
+     "createdOn": "2026-11-04T15:24:34.542Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "La productivité au travail ne se limite pas à une bonne connexion Wi-Fi et un mobilier confortable. Elle repose aussi sur la qualité de l’environnement, la fluidité des échanges et le bien-être des équipes.",
+      "extrait": "La productivité au travail ne se limite pas à une bonne connexion Wi-Fi et un mobilier confortable. Elle repose aussi sur la qualité de l’environnement, la fluidité des échanges et le bien-être des…",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a79",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a79_b696bf50-6aeb4add01f2f5a9e5ded66e_blog-image-2025-04-08t174605-979.webp",
+       "alt": "Work & Share : un environnement de travail pensé pour la productivité"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>La productivité au travail ne se limite pas à une bonne connexion Wi-Fi et un mobilier confortable. Elle repose aussi sur la qualité de l’environnement, la fluidité des échanges et le bien-être des équipes. Chez Work &amp; Share, nous avons conçu nos espaces pour offrir un cadre de travail stimulant, où chaque détail contribue à optimiser l’efficacité et le confort des professionnels.</p><p>Que vous soyez en pleine concentration sur un projet, en réunion avec votre équipe ou simplement en train de faire une pause, nos espaces sont pensés pour s’adapter à chaque moment de votre journée. Découvrez comment Work &amp; Share transforme l’expérience du bureau pour favoriser performance et bien-être.</p><h2>Des espaces qui favorisent concentration et efficacité</h2><p>Un environnement de travail bien conçu permet de maximiser la concentration et de limiter les distractions. Nos espaces offrent plusieurs solutions adaptées aux différentes façons de travailler :</p><p><strong>Des espaces lumineux et agréables</strong> : La lumière naturelle joue un rôle essentiel sur le bien-être et la motivation. Nos espaces sont conçus pour offrir un maximum de clarté, avec des aménagements chaleureux et ergonomiques qui favorisent une atmosphère de travail agréable.</p><p><strong>Des bureaux adaptés à chaque besoin</strong> : Bureaux privatifs, open spaces, postes dédiés… Nos solutions sont pensées pour répondre aux attentes des indépendants comme des équipes de toutes tailles.</p><p><strong>Des phonebox acoustiques</strong> : Les échanges professionnels nécessitent parfois de la confidentialité et du calme. Nos phonebox permettent de passer des appels sans être dérangé, tout en préservant la tranquillité des autres résidents.</p><p><strong>Des salles de réunion équipées</strong> : Que ce soit pour un brainstorming, un point stratégique ou une présentation client, nos salles sont dotées d’équipements performants : écrans connectés, solutions de visioconférence, tableaux blancs… Tout est prévu pour rendre les réunions efficaces et interactives.</p><h2>Un cadre de travail qui stimule l’échange et la créativité</h2><p>La productivité passe aussi par la collaboration et les interactions humaines. Nos espaces sont pensés pour encourager les échanges informels et la créativité, éléments essentiels d’un travail d’équipe dynamique et inspirant.</p><p><strong>Des salles créatives pour innover</strong> : Certains projets nécessitent un cadre plus stimulant. Nos salles créatives sont aménagées pour favoriser les workshops, sessions de co-création et brainstorming.</p><p><strong>Des espaces de convivialité</strong> : Loin d’être un simple lieu de passage, Work &amp; Share met à disposition de véritables espaces de vie où les résidents peuvent échanger et partager des moments informels. Bistrot, salons cosy, coins détente… Ces lieux renforcent la cohésion et permettent de tisser des liens professionnels dans une ambiance conviviale.</p><p><strong>Des espaces extérieurs pour se ressourcer</strong> : Terrasses et espaces végétalisés offrent la possibilité de prendre l’air entre deux réunions, de travailler en extérieur ou simplement de faire une pause pour mieux repartir.</p><h2>Une approche clé en main pour un quotidien sans contraintes</h2><p>Gagner en productivité, c’est aussi pouvoir se concentrer sur son cœur de métier sans se soucier des contraintes logistiques. Chez Work &amp; Share, nous avons pensé nos offres pour offrir un maximum de simplicité et de confort à nos résidents.</p><p><strong>Des bureaux prêts à l’emploi</strong> : Nos espaces sont entièrement équipés et opérationnels dès votre arrivée. Mobilier, connexion haut débit, entretien… Tout est inclus pour vous permettre de vous installer sans contrainte.</p><p><strong>Un service sur-mesure et réactif</strong> : Nos équipes sur place veillent au bon fonctionnement des espaces et à la satisfaction des résidents. Réserver une salle en dernière minute, signaler un besoin spécifique, organiser un événement interne… Nous sommes là pour vous accompagner au quotidien.</p><p><strong>Une flexibilité totale</strong> : Parce que les besoins des entreprises évoluent, nous proposons des solutions adaptées avec des conditions flexibles, permettant d’ajuster facilement la surface occupée ou les services inclus.</p><h2>Un environnement où l’on se sent bien</h2><p>Un espace de travail ne doit pas être seulement fonctionnel : il doit aussi être un lieu où l’on prend plaisir à venir chaque jour. Chez Work &amp; Share, nous mettons un point d’honneur à créer une atmosphère chaleureuse et accueillante, où chacun peut évoluer à son rythme dans un cadre inspirant.</p><p>Nos résidents le disent eux-mêmes : au-delà des bureaux et des services, ce qui fait la différence, c’est l’énergie du lieu, la bienveillance de notre communauté et l’attention portée aux détails. Parce qu’un bon environnement de travail ne se mesure pas uniquement en mètres carrés, mais aussi en qualité de vie.</p><h2>Venez découvrir l’expérience Work &amp; Share</h2><p>Que vous recherchiez un bureau flexible, un coworking dynamique ou un cadre inspirant pour vos équipes, nos espaces sont conçus pour vous offrir une expérience de travail fluide et agréable. Venez tester Work &amp; Share et trouvez le cadre qui vous correspond.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-04-08T15:47:59.000Z",
+      "temps-de-lecture-min": 4,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Un environnement de travail pensé pour la productivité",
+      "seo-description": "La productivité ne dépend pas que du Wi-Fi et du mobilier : la qualité de l’environnement, des échanges fluides et le bien-être comptent aussi.",
+      "name": "Work & Share : un environnement de travail pensé pour la productivité",
+      "slug": "un-environnement-de-travail-pense-pour-la-productivite-lexperience-work-share"
+     }
+    },
+    {
+     "id": "6ae92b958f94fea435f3f6aa",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:01.963Z",
+     "createdOn": "2026-11-03T00:32:21.699Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Chez Work & Share, nos espaces de bureaux flexibles, coworking et évènementiel ne sont pas de simples lieux de travail. Ce sont de véritables lieux de vie, où échanges, rencontres et convivialité rythment le quotidien.",
+      "extrait": "Chez Work & Share, nos espaces de bureaux flexibles, coworking et évènementiel ne sont pas de simples lieux de travail. Ce sont de véritables lieux de vie, où échanges, rencontres et convivialité…",
+      "image-principale": {
+       "fileId": "6aeca6775aab0077d6b35a82",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6775aab0077d6b35a82_b00b97b0-6aeb4ade01f2f5a9e5ded684_blog-workshare-groupe-studiofalour.webp",
+       "alt": "Les Coworking Managers : l’âme de nos espaces Work & Share !"
+      },
+      "legende-de-l-image": null,
+      "corps": "<p>Chez Work &amp; Share, nos espaces de bureaux flexibles, coworking et évènementiel ne sont pas de simples lieux de travail. Ce sont de véritables lieux de vie, où échanges, rencontres et convivialité rythment le quotidien. Et si cette atmosphère unique existe, c’est en grande partie grâce à une équipe de choc&nbsp;: nos Coworking Managers.</p><p>Toujours présents, toujours à l’écoute, ils veillent au bien-être de nos résidents, à la fluidité de leur quotidien et à la création d’une véritable communauté. Mais connaissez-vous vraiment leur rôle et tout ce qu’ils font pour rendre nos espaces aussi agréables&nbsp;?</p><h2>Les ambassadeurs de la convivialité</h2><p>Dès que vous franchissez la porte d’un espace Work &amp; Share, ce sont eux qui vous accueillent avec le sourire. Leur mission&nbsp;? Faire en sorte que chaque résident se sente comme chez lui, dès le premier jour. Un mot de bienvenue, un café partagé, une anecdote échangée… Autant de petites attentions qui créent une ambiance chaleureuse et bienveillante.</p><p>Nos Coworking Managers sont les chefs d’orchestre du bien-vivre ensemble&nbsp;: ils favorisent les échanges, encouragent les rencontres et insufflent cette énergie conviviale qui fait toute la différence.</p><h2>Les gardiens du bon fonctionnement</h2><p>Nos Coworking Managers veillent chaque jour à ce que tout tourne comme une horloge. Réservation de salles, gestion des bureaux, réactivité express en cas de souci technique, installation de nouveaux résidents… Leur objectif est simple&nbsp;: offrir à notre communauté un cadre de travail où tout est pensé pour eux.</p><p>Vous avez une demande spécifique&nbsp;? Un besoin urgent&nbsp;? Ils sont là, réactifs et toujours prêts à trouver une solution.</p><h2>Les créateurs d’expériences et de moments inoubliables</h2><p>Chez Work &amp; Share, nous sommes convaincus qu’un espace de bureaux flexibles, ce n’est pas juste un lieu où l’on pose son ordinateur. C’est un endroit où l’on partage, où l’on échange, où l’on crée des liens. Et ça, nos Coworking Managers l’ont bien compris&nbsp;!</p><p>C’est eux qui imaginent et organisent toute une palette d’événements pour dynamiser la communauté&nbsp;:</p><p>🍳 Petit-déjeuner convivial pour bien commencer la journée</p><p>🍹 Afterworks festifs pour souffler après le boulot</p><p>🎤 Conférences inspirantes pour apprendre et s’enrichir</p><p>🧘‍♀️ Ateliers bien-être pour prendre soin de soi</p><p>Et bien d’autres encore&nbsp;!</p><p>Ces moments partagés ont pour but de transformer nos espaces en de véritables communautés vivantes.</p><h2>Les experts de la satisfaction client</h2><p>Nos Coworking Managers sont de véritables perfectionnistes du service. Rien ne leur échappe&nbsp;: du bon fonctionnement du WiFi à la qualité du café, en passant par l’ambiance des espaces et la fluidité des réservations. Leur mission&nbsp;? S’assurer que chaque détail contribue à une expérience fluide et agréable, en mettant en avant nos offres et services pour qu’ils répondent au mieux aux besoins de nos résidents.</p><p>Mais leur rôle ne s’arrête pas là. Toujours à l’écoute, ils récoltent les retours des résidents, identifient ce qui peut être amélioré et font remonter les suggestions pour enrichir en permanence l’expérience Work &amp; Share. Chaque remarque compte, chaque idée est étudiée, car notre ambition est simple&nbsp;: faire évoluer nos espaces avec et pour notre communauté.</p><h2>Bien plus que des gestionnaires, des piliers de Work &amp; Share</h2><p>Nos Coworking Managers ne sont pas juste des organisateurs ou des facilitateurs du quotidien. Ils incarnent l’esprit Work &amp; Share au quotidien&nbsp;: bienveillance, convivialité et esprit familial.</p><p>Grâce à leur engagement et leur passion, nos espaces prennent vie et deviennent bien plus que de simples lieux de travail&nbsp;: ce sont de véritables refuges professionnels, où l’on aime venir chaque jour, pour travailler certes, mais aussi pour échanger, rire, partager et grandir ensemble.</p><p>Alors la prochaine fois que vous croiserez l’un de nos Coworking Managers dans nos espaces, n’hésitez pas à leur dire bonjour, à partager un café ou à leur poser une question&nbsp;!</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b7",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-04-08T15:43:47.000Z",
+      "temps-de-lecture-min": 4,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43d",
+       "6ae9286d82229bf3ee7b580a"
+      ],
+      "seo-titre": "Les Coworking Managers, l’âme des espaces Work & Share",
+      "seo-description": "Chez Work & Share, nos espaces sont de vrais lieux de vie. Rencontre avec les Coworking Managers qui les font vivre au quotidien.",
+      "name": "Les Coworking Managers : l’âme de nos espaces Work & Share !",
+      "slug": "les-coworking-managers-lame-de-work-share"
+     }
+    },
+    {
+     "id": "6ae92b958f94fea435f3f6a8",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:01.964Z",
+     "createdOn": "2026-11-03T00:32:21.157Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Organiser un évènement d’entreprise en été, c’est l’occasion idéale de renforcer les liens, célébrer les réussites et créer des souvenirs.",
+      "extrait": "Organiser un évènement d’entreprise en été, c’est l’occasion idéale de renforcer les liens, célébrer les réussites et créer des souvenirs.",
+      "image-principale": {
+       "fileId": "6aeca6785aab0077d6b35ada",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6785aab0077d6b35ada_a6cc8b22-6aeb4a753adb42d8240b2a2e_blog-work-share-colombes-02212022-1.webp",
+       "alt": "Organiser une Summer Party d’entreprise inoubliable chez Work & Share"
+      },
+      "legende-de-l-image": null,
+      "corps": "<h2>Pourquoi organiser une Summer Party dans un de nos espaces de bureaux flexibles, coworking et évènementiel ?</h2><p>Organiser un <strong><a href=\"/evenementiel\">évènement d’entreprise</a> en été</strong>, c’est l’occasion idéale de renforcer les liens, célébrer les réussites et créer des souvenirs. Chez Work &amp; Share, nous mettons à votre disposition <strong>des espaces privatisables</strong>, parfaits pour un afterwork, un cocktail en plein air ou une garden party entre collègues.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de2d0be24986a15d47e_6aeb4a75ecc5e1545c5436ca_blog-work-share-colombes-02212022-161042-13-scaled.jpeg\" alt=\"Organiser une Summer Party d’entreprise inoubliable chez Work &amp; Share\"></div></figure><h2>🌇 Étape 1 : choisir le lieu idéal pour votre Summer Party</h2><p>Nos <strong>espaces événementiels</strong> incluent des rooftops végétalisés, des terrasses modernes et des lieux chaleureux, équipés et baignés de lumière. Accessibles, modulables et conviviaux, ils s’adaptent à <strong>tous types d’événements professionnels</strong> : soirées d’entreprise, team building, anniversaires d’équipe…</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de3d0be24986a15d492_6aeb4a7684fe4225fc55796b_blog-image-2025-05-13t140659-966.jpeg\" alt=\"Organiser une Summer Party d’entreprise inoubliable chez Work &amp; Share\"></div></figure><h2>🍴 Étape 2 : proposer un menu estival et gourmand</h2><p>Barbecue, apéritif dînatoire, buffet frais ou menu végétarien : nos partenaires traiteurs proposent <strong>des formules sur-mesure adaptées à vos besoins</strong> et à tous les régimes alimentaires. Et pour la touche fun : bar à cocktails, limonades maison ou smoothies vitaminés !</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de3d0be24986a15d48f_6aeb4a7701f2f5a9e5de953d_blog-image-2025-05-13t140746-781.jpeg\" alt=\"Organiser une Summer Party d’entreprise inoubliable chez Work &amp; Share\"></div></figure><h2>🎊 Étape 3 : intégrer des animations pour dynamiser l’ambiance</h2><p>Pour faire de votre Summer Party un moment inoubliable, pensez à <strong>des animations originales</strong> : DJ set, photobooth, karaoké, jeux géants en bois, ateliers créatifs… Nous vous accompagnons dans la sélection des meilleurs activités pour votre équipe.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de3d0be24986a15d497_6aeb4a77242e33c467181a6b_blog-image-2025-05-13t140905-905.jpeg\" alt=\"Organiser une Summer Party d’entreprise inoubliable chez Work &amp; Share\"></div></figure><h2>🧘 Étape 4 : déléguer l’organisation pour profiter pleinement</h2><p>Notre équipe gère toute la logistique de votre événement : installation, coordination, déroulé etc. <strong>Vous profitez, on s’occupe du reste.</strong></p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de2d0be24986a15d485_6aeb4a77a13b4259d621f460_blog-image-2025-05-13t141009-906.jpeg\" alt=\"Organiser une Summer Party d’entreprise inoubliable chez Work &amp; Share\"></div></figure><h2>📅 Étape 5 : réserver votre Summer Party avant qu’il ne soit trop tard</h2><p>L’été est une période très demandée. Pour être sûr(e) de bénéficier du lieu et de la date souhaités, <strong>n’attendez pas pour <a href=\"/nous-contacter\">nous contacter</a> !</strong></p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:100%\"><div><img src=\"https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeb4de2d0be24986a15d481_6aeb4a788cb448ca4085ec70_blog-image-2025-05-13t141104-154.jpeg\" alt=\"Organiser une Summer Party d’entreprise inoubliable chez Work &amp; Share\"></div></figure><h2>👉 Prêt à organiser votre Summer Party ?</h2><p><a href=\"/nous-contacter\">Contactez notre équipe</a> dès maintenant pour planifier une <strong>Summer Party unique, festive et professionnelle</strong> dans un de nos espaces Work &amp; Share.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b5",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-05-13T12:14:40.000Z",
+      "temps-de-lecture-min": 2,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae91849a1be7ba7205931b5",
+       "6ae927aab71194d345adc43b"
+      ],
+      "seo-titre": "Organiser une Summer Party d’entreprise chez Work & Share",
+      "seo-description": "Organiser un évènement d’entreprise en été, c’est l’occasion idéale de renforcer les liens, célébrer les réussites et créer des souvenirs.",
+      "name": "Organiser une Summer Party d’entreprise inoubliable chez Work & Share",
+      "slug": "organiser-une-summer-party-dentreprise-inoubliable-chez-work-share"
+     }
+    },
+    {
+     "id": "6ae92b958f94fea435f3f6a6",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-13T00:42:59.581Z",
+     "lastUpdated": "2026-11-13T00:36:01.967Z",
+     "createdOn": "2026-11-03T00:32:20.302Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "chapeau": "Work & Share continue son expansion avec l’ouverture d’un nouvel espace de bureaux opérés à Levallois-Perret.",
+      "extrait": "Work & Share continue son expansion avec l’ouverture d’un nouvel espace de bureaux opérés à Levallois-Perret, pensé pour accueillir des équipes de taille moyenne à grande.",
+      "image-principale": {
+       "fileId": "6aeca6795aab0077d6b35b13",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca6795aab0077d6b35b13_a85c43a5-6aeb4a75b3d7af3ea88411f6_blog-openspace-4.webp",
+       "alt": "Work & Share ouvre son nouvel espace de bureaux opérés à Levallois-Perret"
+      },
+      "legende-de-l-image": null,
+      "corps": "<h2>Un nouvel espace de travail au cœur de Levallois</h2><p>Work &amp; Share continue son expansion avec l’ouverture d’un <strong>nouvel espace de bureaux opérés à Levallois-Perret</strong>. Cet espace moderne et convivial a été pensé pour accueillir des équipes de taille moyenne à grande, dans un environnement qui allie confort, flexibilité et performance.</p><p>Avec plus de <strong>1.600 m²</strong>, ce site est capable d’héberger plus de 200 collaborateurs. Nos bureaux opérés offrent à chaque entreprise la possibilité de bénéficier d’un espace privatif, adapté à ses besoins, tout en profitant de services mutualisés et d’espaces partagés qui favorisent les échanges.</p><h2>Qu’est-ce qu’un bureau opéré ?</h2><p>Le bureau opéré est une <strong>solution clé en main</strong> qui combine la liberté du coworking et la confidentialité d’un bureau privatif. Contrairement au bail traditionnel, il permet aux entreprises de s’installer immédiatement dans un espace entièrement équipé, sans avoir à gérer l’aménagement, les frais annexes ou la maintenance.</p><p>Chez Work &amp; Share, tout est pensé pour que vos équipes puissent se concentrer sur leur cœur de métier, pendant que nous prenons en charge la gestion opérationnelle et logistique.</p><h2>Des espaces conçus pour vos équipes</h2><p>Chaque bureau opéré comprend :</p><ul><li><p>Des <strong>open spaces spacieux</strong> pour collaborer efficacement</p></li><li><p>Des <strong>bureaux privatifs</strong> pour la concentration et la confidentialité</p></li><li><p>Plusieurs <strong>salles de réunion et phonebox</strong> pour échanger sereinement</p></li><li><p>Une <strong>tisanerie conviviale</strong> à chaque étage</p></li><li><p>Des <strong>espaces détente</strong> et des coins lounge pour favoriser les moments informels et renforcer la cohésion</p></li></ul><p>Ces aménagements s’accompagnent de services inclus : internet très haut débit, accès sécurisé 24/7, ménage régulier, gestion du courrier, et surtout une <strong>équipe dédiée sur place</strong> pour garantir un accompagnement réactif et personnalisé.</p><h2>Une alternative au bail classique</h2><p>Opter pour un bureau opéré Work &amp; Share, c’est choisir une solution flexible et économique par rapport à une location traditionnelle. Pas de travaux à prévoir, pas d’investissements lourds en mobilier ni de contraintes administratives : votre espace est opérationnel dès le premier jour.</p><p>Cette approche permet aux entreprises de <strong>réduire leurs coûts</strong>, de gagner en agilité et d’optimiser leur trésorerie, tout en bénéficiant d’un cadre de travail professionnel et inspirant.</p><h2>Un emplacement stratégique à Levallois-Perret</h2><p>Idéalement situé à quelques minutes de Paris et facilement accessible en transports en commun, ce nouvel espace profite d’un <strong>environnement dynamique et attractif</strong>, au cœur d’un quartier vivant. Vos équipes bénéficient ainsi d’un cadre de travail qui combine accessibilité, confort et qualité de vie.</p><h2>Rejoindre Work &amp; Share, c’est rejoindre une communauté</h2><p>Choisir Work &amp; Share, ce n’est pas seulement louer un bureau. C’est intégrer une <strong>communauté d’entreprises variées et ambitieuses</strong> qui partagent la même vision du travail : plus de convivialité, plus de flexibilité et plus de synergies.</p><p>Nos espaces sont conçus comme de véritables lieux de vie, où l’on travaille sérieusement sans se prendre au sérieux.</p><p>👉 Vous êtes à la recherche de <strong>bureaux opérés à Levallois-Perret</strong> pour vos équipes ? Venez découvrir notre nouvel espace et laissez-vous séduire par une solution clé en main qui conjugue flexibilité, économies et qualité de vie au travail.</p>",
+      "rubrique": "6ae913e99a2a76a53ebef3b3",
+      "auteur": "6ae913eb9a2a76a53ebef5b3",
+      "date-de-publication": "2025-10-14T12:44:54.000Z",
+      "temps-de-lecture-min": 3,
+      "a-la-une": false,
+      "faq": [],
+      "espaces-lies": [
+       "6ae927aab71194d345adc43f"
+      ],
+      "seo-titre": "Work & Share ouvre des bureaux opérés à Levallois-Perret",
+      "seo-description": "Work & Share ouvre un nouvel espace de bureaux opérés à Levallois-Perret, pensé pour accueillir des équipes de taille moyenne à grande.",
+      "name": "Work & Share ouvre son nouvel espace de bureaux opérés à Levallois-Perret",
+      "slug": "work-share-ouvre-son-nouvel-espace-de-bureaux-operes-a-levallois-perret"
+     }
+    }
+   ]
+  },
+  "avis": {
+   "id": "6ae9133c84252104a78c9135",
+   "items": [
+    {
+     "id": "6afae85796248bce28a7d529",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:29.065Z",
+     "createdOn": "2026-11-16T11:26:15.312Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "A quiet, bright training room, with coffee ready at 8:30. We are coming back for the next session.",
+      "contexte": "Training in Colombes",
+      "logo": null,
+      "initiales": "SL",
+      "offre": "950e3fbd9401a6b7c9115dc470c30609",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": "6ae9274c2d2afb91f79ab483",
+      "ordre": 6,
+      "name": "Sarah L.",
+      "slug": "sarah-l"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d529",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:15.312Z",
+     "createdOn": "2026-11-16T11:26:15.312Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "Une salle de formation calme et lumineuse, le café prêt à 8 h 30. Nous revenons pour la prochaine session.",
+      "contexte": "Formation à Colombes",
+      "logo": null,
+      "initiales": "SL",
+      "offre": "950e3fbd9401a6b7c9115dc470c30609",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": "6ae9274c2d2afb91f79ab483",
+      "ordre": 6,
+      "name": "Sarah L.",
+      "slug": "sarah-l"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d526",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:15.233Z",
+     "createdOn": "2026-11-16T11:26:15.233Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "Afterwork de fin d’année sur le rooftop de Clichy : la vue est superbe et l’équipe très attentionnée. Nous n’avons eu qu’à profiter.",
+      "contexte": "Afterwork à Clichy",
+      "logo": null,
+      "initiales": "OT",
+      "offre": "950e3fbd9401a6b7c9115dc470c30609",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": "6ae91849a1be7ba7205931b5",
+      "ordre": 5,
+      "name": "Olivier T.",
+      "slug": "olivier-t"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d526",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:29.065Z",
+     "createdOn": "2026-11-16T11:26:15.233Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "End-of-year afterwork on the Clichy rooftop: the view is superb and the team very attentive. All we had to do was enjoy it.",
+      "contexte": "Afterwork in Clichy",
+      "logo": null,
+      "initiales": "OT",
+      "offre": "950e3fbd9401a6b7c9115dc470c30609",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": "6ae91849a1be7ba7205931b5",
+      "ordre": 5,
+      "name": "Olivier T.",
+      "slug": "olivier-t"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d523",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:15.140Z",
+     "createdOn": "2026-11-16T11:26:15.140Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "Notre séminaire de 80 personnes s’est déroulé sans accroc : plénière, déjeuner, salles de sous-groupes, tout était prêt à notre arrivée.",
+      "contexte": "Séminaire d’entreprise à Issy-les-Moulineaux",
+      "logo": null,
+      "initiales": "NB",
+      "offre": "950e3fbd9401a6b7c9115dc470c30609",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": "6ae927aab71194d345adc43b",
+      "ordre": 4,
+      "name": "Nadia B.",
+      "slug": "nadia-b"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d523",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:29.065Z",
+     "createdOn": "2026-11-16T11:26:15.140Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "Our 80-person seminar went off without a hitch: plenary, lunch, breakout rooms, everything was ready when we arrived.",
+      "contexte": "Corporate seminar in Issy-les-Moulineaux",
+      "logo": null,
+      "initiales": "NB",
+      "offre": "950e3fbd9401a6b7c9115dc470c30609",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": "6ae927aab71194d345adc43b",
+      "ordre": 4,
+      "name": "Nadia B.",
+      "slug": "nadia-b"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d520",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-08T11:19:46.732Z",
+     "lastUpdated": "2026-12-08T11:04:55.562Z",
+     "createdOn": "2026-11-16T11:26:14.314Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "Un site de travail chaleureux et moderne, qui allie sérieux et convivialité. Les coworking managers font preuve d’un professionnalisme sans faille.",
+      "contexte": "Équipe de 80, en bureau opéré",
+      "logo": null,
+      "initiales": "ER",
+      "offre": "f7e09ccec66d85005a185911c60a6345",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": null,
+      "ordre": 3,
+      "name": "Entreprise résidente",
+      "slug": "entreprise-residente-bureau-opere"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d520",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:29.065Z",
+     "createdOn": "2026-11-16T11:26:14.314Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "A warm and modern workplace that combines professionalism and friendliness. The coworking managers are consistently professional.",
+      "contexte": "Team of 80, in a managed office",
+      "logo": {
+       "fileId": "6afae85696248bce28a7d4c5",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6afae85696248bce28a7d4c5_6ae909454251ae508f70eb84_avis-logo-tropicana.webp",
+       "alt": "Logo Tropicana"
+      },
+      "initiales": null,
+      "offre": "f7e09ccec66d85005a185911c60a6345",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": null,
+      "ordre": 3,
+      "name": "Tropicana",
+      "slug": "tropicana"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d51d",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:29.065Z",
+     "createdOn": "2026-11-16T11:26:13.681Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "The offices are pleasant, well located and the atmosphere is always positive. The team regularly organises events that create a great dynamic.",
+      "contexte": "Team of 6, in a private office",
+      "logo": {
+       "fileId": "6afae85596248bce28a7d492",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6afae85596248bce28a7d492_6ae909454251ae508f70eb6f_avis-logo-cleany.webp",
+       "alt": "Logo Cleany"
+      },
+      "initiales": null,
+      "offre": "6f448bfb3adef19d74c5773adf75a49f",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": null,
+      "ordre": 2,
+      "name": "Cleany",
+      "slug": "cleany"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d51d",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-08T11:19:46.732Z",
+     "lastUpdated": "2026-12-08T11:04:55.524Z",
+     "createdOn": "2026-11-16T11:26:13.681Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "Les bureaux sont agréables, bien situés et l’ambiance est toujours positive. L’équipe organise régulièrement des événements qui créent une super dynamique.",
+      "contexte": "Équipe de 6, en bureau privatif",
+      "logo": null,
+      "initiales": "ER",
+      "offre": "6f448bfb3adef19d74c5773adf75a49f",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": null,
+      "ordre": 2,
+      "name": "Entreprise résidente",
+      "slug": "entreprise-residente-bureau-privatif"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d51a",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-16T12:46:45.683Z",
+     "lastUpdated": "2026-11-16T11:26:29.064Z",
+     "createdOn": "2026-11-16T11:26:12.767Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "The space is modern, quiet and well organised. I appreciate the events organised for residents, a great opportunity to meet other professionals.",
+      "contexte": "Resident in Rueil-Malmaison",
+      "logo": {
+       "fileId": "6afae85496248bce28a7d44e",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6afae85496248bce28a7d44e_6ae909454251ae508f70eb5a_avis-logo-fresque-du-climat.webp",
+       "alt": "Logo La Fresque du Climat"
+      },
+      "initiales": null,
+      "offre": "0d43141b12121805afb5e5e92f92e32c",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": "6ae9280a7a97882afbb974cd",
+      "ordre": 1,
+      "name": "La Fresque du Climat",
+      "slug": "la-fresque-du-climat"
+     }
+    },
+    {
+     "id": "6afae85796248bce28a7d51a",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-08T11:19:46.732Z",
+     "lastUpdated": "2026-12-08T11:04:55.650Z",
+     "createdOn": "2026-11-16T11:26:12.767Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "citation": "L’espace est moderne, calme et bien organisé. J’apprécie les événements organisés pour les résidents, qui offrent une occasion de rencontrer d’autres professionnels.",
+      "contexte": "Résidente à Rueil-Malmaison",
+      "logo": null,
+      "initiales": "ER",
+      "offre": "0d43141b12121805afb5e5e92f92e32c",
+      "source": "60a410fdb770f6b2a04a192cb0a2bd8d",
+      "lien-de-l-avis-google": "https://www.google.com/search?q=Work+%26+Share+avis",
+      "espace": "6ae9280a7a97882afbb974cd",
+      "ordre": 1,
+      "name": "Entreprise résidente",
+      "slug": "entreprise-residente-coworking-rueil"
+     }
+    }
+   ]
+  },
+  "hotes": {
+   "id": "6afa2f0bc3e7f6e6b6360ccf",
+   "items": [
+    {
+     "id": "6b038a762146eb3d4694883c",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-23T01:11:10.836Z",
+     "lastUpdated": "2026-11-23T00:36:17.191Z",
+     "createdOn": "2026-11-23T00:36:06.595Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6ae91e650a5af0daef0e87bc",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6ae91e650a5af0daef0e87bc_6ae9172d25b34878c3321fa9_lieu-clichy-hote-julien.webp",
+       "alt": "Julien"
+      },
+      "citation": "Tell me your format: I'll set up the room with you.",
+      "telephone": "01 89 71 74 72",
+      "role": "Events manager in Clichy",
+      "name": "Julien",
+      "slug": "julien-clichy"
+     }
+    },
+    {
+     "id": "6b038a762146eb3d4694883c",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-23T01:11:10.836Z",
+     "lastUpdated": "2026-11-23T00:36:06.595Z",
+     "createdOn": "2026-11-23T00:36:06.595Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6ae91e650a5af0daef0e87bc",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6ae91e650a5af0daef0e87bc_6ae9172d25b34878c3321fa9_lieu-clichy-hote-julien.webp",
+       "alt": "Julien"
+      },
+      "citation": "Dites-moi votre format : je prépare la salle avec vous.",
+      "telephone": "01 89 71 74 72",
+      "role": "Responsable événementiel de Clichy",
+      "name": "Julien",
+      "slug": "julien-clichy"
+     }
+    },
+    {
+     "id": "6b038883d204be84c221c23e",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-01T16:43:17.763Z",
+     "lastUpdated": "2026-12-01T16:23:36.986Z",
+     "createdOn": "2026-11-23T00:27:47.765Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6aeca61737e0d113fbb6d2c1",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca61737e0d113fbb6d2c1_aacf4906-templates-ig-_-old-2.webp",
+       "alt": "Mathilde"
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Rueil-Malmaison",
+      "name": "Yasmine",
+      "slug": "mathilde-rueil-malmaison"
+     }
+    },
+    {
+     "id": "6b038883d204be84c221c23e",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-23T01:11:10.836Z",
+     "lastUpdated": "2026-11-23T00:28:14.488Z",
+     "createdOn": "2026-11-23T00:27:47.765Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6aeca61737e0d113fbb6d2c1",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6aeca61737e0d113fbb6d2c1_aacf4906-templates-ig-_-old-2.webp",
+       "alt": "Mathilde"
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Rueil-Malmaison",
+      "name": "Mathilde",
+      "slug": "mathilde-rueil-malmaison"
+     }
+    },
+    {
+     "id": "6afaed276ebed6c699891a0e",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:35:22.371Z",
+     "createdOn": "2026-11-16T11:46:47.066Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1170150ec73350a29c8902",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1170150ec73350a29c8902_Emma_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": "Dites-moi votre date et votre nombre de participants : je vous propose le bon lieu.",
+      "telephone": "01 89 71 74 72",
+      "role": "Events sales manager",
+      "name": "Emma",
+      "slug": "emma"
+     }
+    },
+    {
+     "id": "6afaed276ebed6c699891a0e",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:27:22.198Z",
+     "createdOn": "2026-11-16T11:46:47.066Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117c4a40263c4151ecc647",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117c4a40263c4151ecc647_uc.jpeg",
+       "alt": "Emma Pereira, responsable commerciale événementielle"
+      },
+      "citation": "Dites-moi votre date et votre nombre de participants : je vous propose le bon lieu.",
+      "telephone": "01 89 71 74 72",
+      "role": "Responsable commerciale événementielle",
+      "name": "Emma",
+      "slug": "emma"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f9741208",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-11-23T01:11:10.836Z",
+     "lastUpdated": "2026-11-23T00:36:17.191Z",
+     "createdOn": "2026-11-15T22:16:39.021Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6ae91e650a5af0daef0e87bc",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6ae91e650a5af0daef0e87bc_6ae9172d25b34878c3321fa9_lieu-clichy-hote-julien.webp",
+       "alt": "Julien"
+      },
+      "citation": "Tell me your format: I'll set up the room with you.",
+      "telephone": "01 89 71 74 72",
+      "role": "Events manager",
+      "name": "Julien",
+      "slug": "julien"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f9741208",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-11-23T01:11:10.836Z",
+     "lastUpdated": "2026-11-23T00:36:17.191Z",
+     "createdOn": "2026-11-15T22:16:39.021Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6ae91e650a5af0daef0e87bc",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6ae91e650a5af0daef0e87bc_6ae9172d25b34878c3321fa9_lieu-clichy-hote-julien.webp",
+       "alt": "Julien"
+      },
+      "citation": "Dites-moi votre format : je prépare la salle avec vous.",
+      "telephone": "01 89 71 74 72",
+      "role": "Responsable événementiel",
+      "name": "Julien",
+      "slug": "julien"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f9741205",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:29:03.253Z",
+     "createdOn": "2026-11-15T22:16:38.579Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117cafd0f5ea9c31335cfd",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117cafd0f5ea9c31335cfd_uc.jpeg",
+       "alt": "Clara, Coworking Manager de Work & Share Clichy"
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de l’espace de Clichy",
+      "name": "Clara",
+      "slug": "clara"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f9741205",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:35:58.538Z",
+     "createdOn": "2026-11-15T22:16:38.579Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b11703553553324102b6371",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b11703553553324102b6371_Clara_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Clichy",
+      "name": "Clara",
+      "slug": "clara"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f9741202",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:29:04.290Z",
+     "createdOn": "2026-11-15T22:16:38.108Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117cb0d0f5ea9c31335d02",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117cb0d0f5ea9c31335d02_uc.jpeg",
+       "alt": "Romane, Coworking Manager de Work & Share Colombes"
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de l’espace de Colombes",
+      "name": "Romane",
+      "slug": "romane"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f9741202",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:41:50.064Z",
+     "createdOn": "2026-11-15T22:16:38.108Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b11704dc409e679f2a3a4b1",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b11704dc409e679f2a3a4b1_Romane_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Colombes",
+      "name": "Romane",
+      "slug": "romane"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411ff",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:48:40.418Z",
+     "createdOn": "2026-11-15T22:16:37.612Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117330cec02d849a3eda73",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117330cec02d849a3eda73_Jean-Charles_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Senior Event Manager, EOS Business Center",
+      "name": "Jean-Charles",
+      "slug": "jean-charles"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411ff",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:48:40.420Z",
+     "createdOn": "2026-11-15T22:16:37.612Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117330cec02d849a3eda73",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117330cec02d849a3eda73_Jean-Charles_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Senior Event Manager du Business Center EOS",
+      "name": "Jean-Charles",
+      "slug": "jean-charles"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411fc",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:48:55.019Z",
+     "createdOn": "2026-11-15T22:16:37.216Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b11734392e80139e0276df2",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b11734392e80139e0276df2_Victoire_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, La Défense",
+      "name": "Victoire",
+      "slug": "victoire"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411fc",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:48:55.022Z",
+     "createdOn": "2026-11-15T22:16:37.216Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b11734392e80139e0276df2",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b11734392e80139e0276df2_Victoire_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de l’espace de La Défense",
+      "name": "Victoire",
+      "slug": "victoire"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411f9",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:50:00.851Z",
+     "createdOn": "2026-11-15T22:16:36.739Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1173803efe36f6eace1167",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1173803efe36f6eace1167_Portrait_fond_Work_and_Share.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Senior Coworking Manager de Levallois-Perret",
+      "name": "Benjamin",
+      "slug": "elisabeth"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411f9",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:50:00.854Z",
+     "createdOn": "2026-11-15T22:16:36.739Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1173803efe36f6eace1167",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1173803efe36f6eace1167_Portrait_fond_Work_and_Share.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Senior Coworking Manager, Levallois-Perret",
+      "name": "Elisabeth",
+      "slug": "elisabeth"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411f6",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:51:12.183Z",
+     "createdOn": "2026-11-15T22:16:36.344Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1173b5d2b68c6200f07515",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1173b5d2b68c6200f07515_Gabrielle_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Nanterre",
+      "name": "Amandine",
+      "slug": "amandine"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411f6",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:51:12.181Z",
+     "createdOn": "2026-11-15T22:16:36.344Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1173b5d2b68c6200f07515",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1173b5d2b68c6200f07515_Gabrielle_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Nanterre",
+      "name": "Gabrielle",
+      "slug": "amandine"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411f3",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:22:33.191Z",
+     "createdOn": "2026-11-15T22:16:36.096Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117b219af6dfdadb7a6bc2",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117b219af6dfdadb7a6bc2_TEMPLATES%20IG%20_%202026%20(7).png",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Saint-Cloud",
+      "name": "Inès",
+      "slug": "lena"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411f3",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:22:33.229Z",
+     "createdOn": "2026-11-15T22:16:36.096Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117b219af6dfdadb7a6bc2",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117b219af6dfdadb7a6bc2_TEMPLATES%20IG%20_%202026%20(7).png",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Saint-Cloud",
+      "name": "Léna",
+      "slug": "lena"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411f0",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:59:30.532Z",
+     "createdOn": "2026-11-15T22:16:35.697Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1175bde11797b874f04aa9",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1175bde11797b874f04aa9_Mathilde_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Suresnes",
+      "name": "Mathilde",
+      "slug": "lisa"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411f0",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T13:59:30.529Z",
+     "createdOn": "2026-11-15T22:16:35.697Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1175bde11797b874f04aa9",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1175bde11797b874f04aa9_Mathilde_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Suresnes",
+      "name": "Mathilde",
+      "slug": "lisa"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411ed",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:01:03.195Z",
+     "createdOn": "2026-11-15T22:16:35.322Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1175d2e52232b25aa73974",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1175d2e52232b25aa73974_Nadja_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Saint-Denis",
+      "name": "Nadja",
+      "slug": "nadja"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411ed",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:01:03.198Z",
+     "createdOn": "2026-11-15T22:16:35.322Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1175d2e52232b25aa73974",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1175d2e52232b25aa73974_Nadja_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Saint-Denis",
+      "name": "Nadja",
+      "slug": "nadja"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411ea",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:12:06.482Z",
+     "createdOn": "2026-11-15T22:16:34.887Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1176334261cca0d15c91a9",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1176334261cca0d15c91a9_Elisabeth_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Saint-Ouen",
+      "name": "Morgan",
+      "slug": "morgan"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411ea",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:12:06.588Z",
+     "createdOn": "2026-11-15T22:16:34.887Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b1176334261cca0d15c91a9",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b1176334261cca0d15c91a9_Elisabeth_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Saint-Ouen",
+      "name": "Elisabeth",
+      "slug": "morgan"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411e7",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:21:49.673Z",
+     "createdOn": "2026-11-15T22:16:34.452Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117ae1072f0981ed103396",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117ae1072f0981ed103396_TEMPLATES%20IG%20_%202026%20(6).png",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Cachan",
+      "name": "Nolwenn",
+      "slug": "mathilde"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411e7",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:21:49.669Z",
+     "createdOn": "2026-11-15T22:16:34.452Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117ae1072f0981ed103396",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117ae1072f0981ed103396_TEMPLATES%20IG%20_%202026%20(6).png",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Cachan",
+      "name": "Mathilde",
+      "slug": "mathilde"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411e4",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:23:08.079Z",
+     "createdOn": "2026-11-15T22:16:34.015Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117b481c8f9002188ef4ef",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117b481c8f9002188ef4ef_Me%CC%81line_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Val de Fontenay",
+      "name": "Méline",
+      "slug": "meline"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411e4",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:23:08.035Z",
+     "createdOn": "2026-11-15T22:16:34.015Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117b481c8f9002188ef4ef",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117b481c8f9002188ef4ef_Me%CC%81line_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Val de Fontenay",
+      "name": "Méline",
+      "slug": "meline"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411e1",
+     "cmsLocaleId": "6ae9130c9b633fa64cb835c2",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:23:25.583Z",
+     "createdOn": "2026-11-15T22:16:31.438Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117b59746ef373aef08bb3",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117b59746ef373aef08bb3_Marine_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager de Villejuif",
+      "name": "Marine",
+      "slug": "marine"
+     }
+    },
+    {
+     "id": "6afa2f4754e53bd9f97411e1",
+     "cmsLocaleId": "6aeb5d9ef4c99dd494ea722f",
+     "lastPublished": "2026-12-03T15:37:31.644Z",
+     "lastUpdated": "2026-12-03T14:23:25.586Z",
+     "createdOn": "2026-11-15T22:16:31.438Z",
+     "isArchived": false,
+     "isDraft": false,
+     "fieldData": {
+      "photo": {
+       "fileId": "6b117b59746ef373aef08bb3",
+       "url": "https://cdn.prod.website-files.com/6ae9130c9b633fa64cb835c3/6b117b59746ef373aef08bb3_Marine_Portrait_BD.jpg",
+       "alt": null
+      },
+      "citation": null,
+      "telephone": "01 89 71 74 72",
+      "role": "Coworking Manager, Villejuif",
+      "name": "Marine",
+      "slug": "marine"
+     }
+    }
+   ]
+  }
+ }
+}

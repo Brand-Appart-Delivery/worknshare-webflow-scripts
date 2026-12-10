@@ -61,6 +61,8 @@ function initSearch(block) {
   const input = block.querySelector("[data-search-input]");
   const form = block.querySelector("[data-search-form]");
   if (!input) return;
+  // Texte indicatif court : la phrase de Webflow est coupée en mobile
+  input.placeholder = t("search.placeholder");
 
   const module = block.closest("[data-map-module]");
   const spaces = readSpaces(document);

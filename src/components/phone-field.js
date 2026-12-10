@@ -10,6 +10,8 @@
 // Après le champ, un champ caché du même nom part à l'envoi Webflow (placé
 // après, il prend le dessus) au format international : « +33 6 89 99 77 88 ».
 // Le champ visible garde la validation (required) ; numéro trop court = erreur.
+// Le texte indicatif (placeholder) posé dans Webflow est retiré : trop long à
+// côté de l'indicatif.
 // Taper ou coller un numéro en +33… / 0033… choisit l'indicatif tout seul.
 //
 // Noms des pays : dans la langue de la page (Intl.DisplayNames).
@@ -51,6 +53,9 @@ export function initPhoneFields(root = document) {
 function initPhoneField(input) {
   if (input.dataset.phoneInit) return;
   input.dataset.phoneInit = "1";
+  // Pas de texte indicatif : à côté de l'indicatif, « 06 00 00 00 00 » ne
+  // tient pas dans les demi-lignes de formulaire (le libellé suffit)
+  input.removeAttribute("placeholder");
   const name = input.getAttribute("data-name") || input.name || "phone";
 
   let regionName = (iso) => iso;
