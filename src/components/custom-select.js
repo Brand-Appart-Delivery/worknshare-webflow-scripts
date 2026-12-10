@@ -8,6 +8,8 @@
 //   data-short sur une <option>          texte court affiché dans le bouton
 //                                        (la ligne du menu garde le texte complet)
 //   data-select-panel-width="260"        largeur mini du menu en px (bouton étroit)
+//   data-image="url" sur une <option>    vignette dans la ligne du menu et dans
+//                                        le bouton (posé par cms-select-options.js)
 //
 // CHOIX MULTIPLE : data-select-multiple sur le <select> (Webflow).
 //   Le menu reste ouvert, chaque ligne se coche / décoche. Le bouton affiche
@@ -61,9 +63,14 @@ function initSelect(select) {
   button.setAttribute("aria-haspopup", "listbox");
   button.setAttribute("aria-expanded", "false");
   button.setAttribute("aria-controls", `${id}-list`);
+  // Vignette de l'option choisie (data-image), masquée sinon
+  const thumb = document.createElement("img");
+  thumb.className = "custom-select_thumb";
+  thumb.alt = "";
+  thumb.hidden = true;
   const value = document.createElement("span");
   value.className = "custom-select_value";
-  button.appendChild(value);
+  button.append(thumb, value);
   wrap.insertBefore(button, select);
 
   // Le select natif reste pour l'envoi et la validation, hors navigation
@@ -152,6 +159,16 @@ function initSelect(select) {
     el.setAttribute("role", "option");
     el.innerHTML = '<span class="search_suggest-text"><span class="search_suggest-label"></span></span>';
     el.querySelector(".search_suggest-label").textContent = option.text;
+    // Vignette (data-image) devant le libellé
+    if (option.dataset.image) {
+      const img = document.createElement("img");
+      img.className = "custom-select_thumb";
+      img.src = option.dataset.image;
+      img.alt = "";
+      img.loading = "lazy";
+      el.prepend(img);
+      el.classList.add("has-thumb");
+    }
     if (option.disabled) el.setAttribute("aria-disabled", "true");
     el.addEventListener("mousedown", (e) => e.preventDefault()); // garde le focus sur le bouton
     el.addEventListener("click", () => choose(index));
@@ -178,6 +195,10 @@ function initSelect(select) {
       // data-short sur l'option : texte court dans le bouton (ex. « 🇫🇷 +33 »)
       value.textContent = option ? option.dataset.short || option.text : "";
       button.classList.toggle("is-placeholder", !option || !option.value);
+      const image = option?.value ? option.dataset.image : "";
+      if (image && thumb.getAttribute("src") !== image) thumb.src = image;
+      thumb.hidden = !image;
+      button.classList.toggle("has-thumb", !!image);
     }
     button.disabled = select.disabled;
     items.forEach(({ el, option: o }) => {

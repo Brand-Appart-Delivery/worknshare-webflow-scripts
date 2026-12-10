@@ -74,6 +74,38 @@ $check: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBo
   text-overflow: ellipsis;
 }
 
+// Vignette de l'espace (data-image) : petite photo arrondie, recadrée
+.custom-select_thumb {
+  flex-shrink: 0;
+  display: block;
+  object-fit: cover;
+  background-color: rgba(18, 20, 4, 0.06); // pendant le chargement
+}
+
+// Dans le bouton : 32 px, sans agrandir le champ
+.custom-select_button .custom-select_thumb {
+  width: 32px;
+  height: 32px;
+  margin: -6px 12px -6px -4px;
+  border-radius: 8px;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+// Dans le menu : 48 px, ligne un peu plus haute
+.custom-select_panel .search_suggest-item.has-thumb {
+  gap: 12px;
+  padding: 8px;
+
+  .custom-select_thumb {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+  }
+}
+
 // Menu : même largeur que le champ, apparition douce
 .custom-select_panel {
   min-width: 0;

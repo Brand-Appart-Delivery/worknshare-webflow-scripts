@@ -16,6 +16,9 @@
 //     [data-select-option="clichy"]          élément de la liste : valeur envoyée
 //                                            (slug CMS) ; texte = libellé affiché
 //                                            (nom CMS)
+//       img[data-select-option-image]        (option) photo liée au CMS : vignette
+//                                            dans le menu et le bouton
+//                                            (custom-select.js, data-image)
 // OPTIONS (sur le select) :
 //   data-select-preset="page"                choisit l'option dont la valeur est
 //                                            le dernier segment de l'adresse
@@ -49,6 +52,7 @@ function fillSelect(select) {
     .map((el) => ({
       value: el.getAttribute("data-select-option").trim(),
       text: (el.getAttribute("data-select-label") || el.textContent).trim(),
+      image: thumbSrc(el.querySelector("img[data-select-option-image]")),
     }))
     .filter(({ value, text }) => value && text && !seen.has(value) && seen.add(value));
   if (!items.length) return;
@@ -59,7 +63,11 @@ function fillSelect(select) {
   if (empty && /^select one/i.test(empty.text.trim())) empty.text = t("select.choose");
   select.innerHTML = "";
   if (empty) select.add(empty);
-  items.forEach(({ value, text }) => select.add(new Option(text, value)));
+  items.forEach(({ value, text, image }) => {
+    const option = new Option(text, value);
+    if (image) option.dataset.image = image;
+    select.add(option);
+  });
 
   const extra = select.getAttribute("data-select-extra");
   if (extra) {
@@ -74,4 +82,18 @@ function fillSelect(select) {
     const slug = location.pathname.replace(/\/$/, "").split("/").pop();
     if (items.some((i) => i.value === slug)) select.value = slug;
   }
+}
+
+// Vignette : la plus petite version de l'image d'au moins THUMB_WIDTH px de
+// large (srcset Webflow : -p-500, -p-800…), sinon l'image d'origine
+const THUMB_WIDTH = 160;
+function thumbSrc(img) {
+  if (!img) return "";
+  const versions = (img.getAttribute("srcset") || "")
+    .split(",")
+    .map((part) => part.trim().split(/\s+/))
+    .map(([url, w]) => ({ url, width: parseInt(w, 10) || 0 }))
+    .filter((v) => v.url && v.width >= THUMB_WIDTH)
+    .sort((a, b) => a.width - b.width);
+  return versions[0]?.url || img.getAttribute("src") || "";
 }

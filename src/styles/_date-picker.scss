@@ -266,16 +266,20 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 // Calendrier ouvert en permanence (data-date-inline) : carte blanche dans le
-// formulaire, à la place du bouton
+// formulaire, à la place du bouton, sur toute la largeur du champ
 .date-picker_panel.is-inline {
   position: static;
-  max-width: 420px;
+  width: 100%;
+  max-width: none;
+  padding: 16px;
   border: 1px solid rgba(18, 20, 4, 0.12);
   border-radius: 16px;
   background-color: #fff;
   animation: none;
 
+  // Pastilles qui suivent la largeur des colonnes, sans devenir énormes
   .date-picker_day {
-    width: 44px;
+    width: 100%;
+    max-width: 48px;
   }
 }
