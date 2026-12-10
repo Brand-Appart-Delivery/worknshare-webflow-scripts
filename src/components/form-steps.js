@@ -30,6 +30,9 @@
 // Continuer vérifie les champs de l'étape (message du navigateur sinon).
 // Entrée dans un champ : étape suivante.
 //
+// Événement « formsteps:change » sur le form à chaque étape affichée
+// (detail : name, index, blocks), ex. adresse mise à jour (contact-form.js).
+//
 // Classes créées : form-steps_head, form-steps_back,
 // form-steps_progress, form-steps_bar, form-steps_nav, form-steps_recap.
 // Styles : _form-steps.scss. Textes : t("steps.*").
@@ -195,6 +198,9 @@ function initForm(form) {
     head.hidden = flow.length < 2;
     segments.forEach((seg, j) => seg.classList.toggle("is-done", j <= i));
     form.dataset.formStepCurrent = flow[i].name; // pour le style ou le suivi
+    form.dispatchEvent(
+      new CustomEvent("formsteps:change", { detail: { name: flow[i].name, index: i, blocks: flow[i].blocks } }),
+    );
     if (!moveFocus) return;
     scrollToForm();
     const target = flow[i].blocks.map((b) => b.querySelector(FOCUSABLE)).find(Boolean);

@@ -103,6 +103,25 @@ function initContactForm(form) {
   // Choix multiple : la liste n'est pas encore multiple ici (custom-select.js
   // la transforme ensuite en gardant l'option choisie)
   if (espace && select && [...select.options].some((o) => o.value === espace)) select.value = espace;
+  // Espace choisi reporté dans l'adresse (?espace=clichy), sans recharger la
+  // page (lien partagé ou page rechargée : même espace). Formulaire en étapes
+  // (form-steps.js) : ajouté au clic sur Continuer (pas au choix dans la liste),
+  // retiré en revenant à l'étape du choix d'espace. Sinon : dès le choix.
+  // Choix multiple : adresse inchangée.
+  const setEspaceParam = (value) => {
+    if (!select || select.multiple) return;
+    const url = new URL(window.location.href);
+    if (value) url.searchParams.set("espace", value);
+    else url.searchParams.delete("espace");
+    history.replaceState(history.state, "", url.pathname + url.search + url.hash);
+  };
+  select?.addEventListener("change", () => {
+    if (!form.hasAttribute("data-form-steps")) setEspaceParam(select.value);
+  });
+  form.addEventListener("formsteps:change", (e) => {
+    const onEspaceStep = e.detail.blocks.some((b) => b.contains(select));
+    setEspaceParam(onEspaceStep ? "" : select?.value);
+  });
 
   update();
 
