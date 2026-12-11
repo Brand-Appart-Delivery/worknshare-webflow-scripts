@@ -40,6 +40,7 @@
 import { getLenis } from "../core/core.js";
 import { prefersReducedMotion } from "../utils/motion.js";
 import { t } from "../utils/i18n.js";
+import { labelText } from "../utils/form-labels.js";
 
 const HEADER_OFFSET = 120; // px : marge sous la barre de navigation au scroll
 
@@ -157,7 +158,8 @@ function initForm(form) {
     el.className = "form-steps_recap";
     const label = document.createElement("span");
     label.className = "form-steps_recap-label";
-    label.textContent = (field?.labels?.[0] || step.blocks[0].querySelector("label"))?.textContent.trim() || "";
+    // Sans l'astérisque des champs obligatoires
+    label.textContent = labelText(field?.labels?.[0] || step.blocks[0].querySelector("label"));
     const value = document.createElement("span");
     value.className = "form-steps_recap-value";
     value.id = `form-steps-recap-${Math.random().toString(36).slice(2, 8)}`;

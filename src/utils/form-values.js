@@ -9,6 +9,7 @@
 //   - case à cocher : « Oui » ; date : en toutes lettres (« 3 décembre 2026 »).
 
 import { getLocale } from "./i18n.js";
+import { labelText } from "./form-labels.js";
 
 // Jetons anti-spam ajoutés par Webflow (Turnstile de Cloudflare, reCAPTCHA, hCaptcha) :
 // jamais affichés dans les récaps ni envoyés à HubSpot
@@ -66,7 +67,7 @@ function labelOf(form, name) {
   }
   for (let node = el?.parentElement; node && node !== form; node = node.parentElement) {
     const label = [...node.querySelectorAll("label")].find((l) => !l.contains(el) && !l.querySelector("input"));
-    if (label) return label.textContent.trim();
+    if (label) return labelText(label); // sans l'astérisque des champs obligatoires
   }
   return name;
 }

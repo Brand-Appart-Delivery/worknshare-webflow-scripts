@@ -25,6 +25,8 @@
 //   form[data-track="Nom"]    remplace le nom de l'événement du formulaire
 //   [data-404]                sur la page 404 : événement « 404 » (prop path)
 
+import { labelText } from "./form-labels.js";
+
 // Champs de formulaire envoyés en props (choix dans des listes, jamais saisis)
 const FORM_PROPS = ["motif", "besoin", "espace", "lieu", "format"];
 
@@ -101,7 +103,7 @@ function readChoice(form, name) {
   const values = fields.flatMap((f) => {
     if (f.tagName === "SELECT") return [...f.selectedOptions].filter((o) => o.value).map((o) => o.text.trim());
     if (f.type === "radio" || f.type === "checkbox") {
-      return f.checked ? [f.closest("label")?.textContent.trim() || f.value] : [];
+      return f.checked ? [labelText(f.closest("label")) || f.value] : [];
     }
     return f.type === "hidden" || f.type === "text" ? [f.value.trim()] : [];
   });
